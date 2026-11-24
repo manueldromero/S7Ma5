@@ -236,6 +236,7 @@ window.__ELPX_MANIFEST__={
     "content/resources/Infografía sobre números complejos y plano de Argand-Gauss.jpg",
     "content/resources/Infografía de ecuaciones de la recta en R³.jpg",
     "content/resources/Ecuaciones del plano en R³.jpg",
+    "content/resources/Posición relativa de recta y plano.png",
     "libs/elpx-manifest.js"
   ],
   "projectTitle": "S7 - Matemáticas 5p"

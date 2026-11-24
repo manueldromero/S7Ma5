@@ -56,7 +56,7 @@
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1794988758175</value>
+    <value>1795491815726</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -209,7 +209,7 @@
     <odePagStructure>
       <odePageId>page-mqkx76g1-naemd3isy</odePageId>
       <odeBlockId>block-mqkx76g6-6u1i3mrxl</odeBlockId>
-      <blockName>Syllabus oficial de la materia</blockName>
+      <blockName>Syllabus oficial de la materia y booklet</blockName>
       <iconName>udl_eng_objetivos</iconName>
       <odePagStructureOrder>1</odePagStructureOrder>
       <odePagStructureProperties>
@@ -243,10 +243,11 @@
           <htmlView><![CDATA[<div class="exe-text-template">
     <p>Puedes descargar el syllabus oficial de la materia en el siguiente enlace:</p>
 <p><a href="https://www.eursc.eu/Syllabuses/2021-01-D-53-en-3.pdf" target="_blank" title="" rel="noopener">2021-01-D-53-en-3.pdf</a></p>
-<p><br /></p>
+<p>Y el booklet de fórmulas oficial en este otro:</p>
+<p><a href="https://www.eursc.eu/Syllabuses/2021-10-D-23-de-en-fr-3.pdf" target="_blank" title="" rel="noopener">2021-10-D-23-de-en-fr-3.pdf</a></p>
 <p><br /></p>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-mqkx76g6-a2utus356","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Puedes descargar el syllabus oficial de la materia en el siguiente enlace:</p>\n<p><a href=\"https://www.eursc.eu/Syllabuses/2021-01-D-53-en-3.pdf\" target=\"_blank\" title=\"\" rel=\"noopener\">2021-01-D-53-en-3.pdf</a></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mqkx76g6-a2utus356","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Puedes descargar el syllabus oficial de la materia en el siguiente enlace:</p>\n<p><a href=\"https://www.eursc.eu/Syllabuses/2021-01-D-53-en-3.pdf\" target=\"_blank\" title=\"\" rel=\"noopener\">2021-01-D-53-en-3.pdf</a></p>\n<p>Y el booklet de fórmulas oficial en este otro:</p>\n<p><a href=\"https://www.eursc.eu/Syllabuses/2021-10-D-23-de-en-fr-3.pdf\" target=\"_blank\" title=\"\" rel=\"noopener\">2021-10-D-23-de-en-fr-3.pdf</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>1</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -10437,9 +10438,10 @@ El límite se reduce a comparar las exponenciales dominantes:
     <ul>
 <li><a href="https://mediateca.educa.madrid.org/lista/L8l3tfdndswb3u991" target="_blank" title="" rel="noopener">Listado de vídeos sobre Geometría Afín</a></li>
 <li><a href="https://mediateca.educa.madrid.org/lista/Lbhqzvymb7e6netd9" target="_blank" title="" rel="noopener">Listado de vídeos sobre Geometría Euclídea</a></li>
+<li><a href="https://cloud.educa.madrid.org/s/wsED4pNgKACpAFr" target="_blank" title="" rel="noopener">Hoja de problemas BAC y PREBAC</a></li>
 </ul>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-mqov9m7f-vp5vsxajx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><a href=\"https://mediateca.educa.madrid.org/lista/L8l3tfdndswb3u991\" target=\"_blank\" title=\"\" rel=\"noopener\">Listado de vídeos sobre Geometría Afín</a></li>\n<li><a href=\"https://mediateca.educa.madrid.org/lista/Lbhqzvymb7e6netd9\" target=\"_blank\" title=\"\" rel=\"noopener\">Listado de vídeos sobre Geometría Euclídea</a></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mqov9m7f-vp5vsxajx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><a href=\"https://mediateca.educa.madrid.org/lista/L8l3tfdndswb3u991\" target=\"_blank\" title=\"\" rel=\"noopener\">Listado de vídeos sobre Geometría Afín</a></li>\n<li><a href=\"https://mediateca.educa.madrid.org/lista/Lbhqzvymb7e6netd9\" target=\"_blank\" title=\"\" rel=\"noopener\">Listado de vídeos sobre Geometría Euclídea</a></li>\n<li><a href=\"https://cloud.educa.madrid.org/s/wsED4pNgKACpAFr\" target=\"_blank\" title=\"\" rel=\"noopener\">Hoja de problemas BAC y PREBAC</a></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>0</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -12585,66 +12587,10 @@ El límite se reduce a comparar las exponenciales dominantes:
   <odePagStructures>
     <odePagStructure>
       <odePageId>page-mw038n2u-o7hhtelns</odePageId>
-      <odeBlockId>block-mw03brzv-i1jmoata1</odeBlockId>
-      <blockName>Dos rectas</blockName>
-      <iconName>udl_exp_lee</iconName>
-      <odePagStructureOrder>0</odePagStructureOrder>
-      <odePagStructureProperties>
-        <odePagStructureProperty>
-          <key>visibility</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>teacherOnly</key>
-          <value>false</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>allowToggle</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>minimized</key>
-          <value>true</value>
-        </odePagStructureProperty>
-        <odePagStructureProperty>
-          <key>cssClass</key>
-          <value></value>
-        </odePagStructureProperty>
-      </odePagStructureProperties>
-      <odeComponents>
-        <odeComponent>
-          <odePageId>page-mw038n2u-o7hhtelns</odePageId>
-          <odeBlockId>block-mw03brzv-i1jmoata1</odeBlockId>
-          <odeIdeviceId>idevice-mw03brzv-bduf2hnqe</odeIdeviceId>
-          <odeIdeviceTypeName>text</odeIdeviceTypeName>
-          <htmlView><![CDATA[<div class="exe-text-template">
-    <p>sdv</p>
-</div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-mw03brzv-bduf2hnqe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>sdv</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
-          <odeComponentsOrder>0</odeComponentsOrder>
-          <odeComponentsProperties>
-            <odeComponentsProperty>
-              <key>visibility</key>
-              <value>true</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>teacherOnly</key>
-              <value>false</value>
-            </odeComponentsProperty>
-            <odeComponentsProperty>
-              <key>cssClass</key>
-              <value></value>
-            </odeComponentsProperty>
-          </odeComponentsProperties>
-        </odeComponent>
-      </odeComponents>
-    </odePagStructure>
-    <odePagStructure>
-      <odePageId>page-mw038n2u-o7hhtelns</odePageId>
       <odeBlockId>block-mwbtayil-ndj9le7bh</odeBlockId>
       <blockName>Recta y plano</blockName>
       <iconName>udl_exp_lee</iconName>
-      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureOrder>0</odePagStructureOrder>
       <odePagStructureProperties>
         <odePagStructureProperty>
           <key>visibility</key>
@@ -12674,9 +12620,74 @@ El límite se reduce a comparar las exponenciales dominantes:
           <odeIdeviceId>idevice-1794382992956-yg7v5pqua</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
           <htmlView><![CDATA[<div class="exe-text-template">
-    
+    <p style="text-align: center;"><iframe width="420" height="236" style="border: 0; overflow: hidden;" src="https://mediateca.educa.madrid.org/video/s9kgdo7g31i3uada/fs" frameborder="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p>Una recta \(r\) y un plano \(\pi\) en \(\mathbb{R}^3\) pueden tener tres posiciones relativas: <strong>secantes</strong> (se cortan en un punto), <strong>paralelos</strong> (no se cortan) o <strong>la recta está contenida en el plano</strong> (se cortan en todos los puntos de la recta).</p>
+<div style="text-align: center; margin-bottom: 15px;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 200" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;" role="img" aria-label="Tres posiciones de una recta y un plano: secantes, paralelos y recta contenida"> <!-- Secante --> <g transform="translate(0,0)"> <polygon points="20,130 150,130 185,80 55,80" fill="#dbeafe" fill-opacity="0.7" stroke="#888888" stroke-width="1.5"></polygon> <line x1="60" y1="165" x2="150" y2="30" stroke="#d62828" stroke-width="3" stroke-linecap="round"></line> <circle cx="98" cy="105" r="4.5" fill="#000000"></circle> <text x="192" y="76" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#555555">π</text> <text x="150" y="42" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#d62828">r</text> <text x="100" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#000000">Secantes: un punto</text> </g> <!-- Paralela --> <g transform="translate(200,0)"> <polygon points="20,130 150,130 185,80 55,80" fill="#dbeafe" fill-opacity="0.7" stroke="#888888" stroke-width="1.5"></polygon> <line x1="30" y1="55" x2="170" y2="55" stroke="#d62828" stroke-width="3" stroke-linecap="round"></line> <line x1="100" y1="55" x2="100" y2="105" stroke="#888888" stroke-width="1.5" stroke-dasharray="5,4"></line> <text x="192" y="76" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#555555">π</text> <text x="176" y="52" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#d62828">r</text> <text x="100" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#000000">Paralelos: ningún punto</text> </g> <!-- Contenida --> <g transform="translate(400,0)"> <polygon points="20,130 150,130 185,80 55,80" fill="#dbeafe" fill-opacity="0.7" stroke="#888888" stroke-width="1.5"></polygon> <line x1="50" y1="125" x2="165" y2="85" stroke="#d62828" stroke-width="3" stroke-linecap="round"></line> <text x="192" y="76" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#555555">π</text> <text x="168" y="104" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#d62828">r</text> <text x="100" y="188" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#000000">Contenida: todos los puntos</text> </g> </svg></div>
+<h3>Método: sustitución de las paramétricas en el plano</h3>
+<p>Escribimos la recta en forma paramétrica y el plano en forma general:</p>
+<p>\[ r:\begin{cases} x=x_0+\lambda u_1\\ y=y_0+\lambda u_2\\ z=z_0+\lambda u_3 \end{cases} \qquad\qquad \pi:\; Ax+By+Cz+D=0 \]</p>
+<p>Sustituimos \(x,y,z\) en la ecuación del plano. Finalmente quedará una ecuación del tipo </p>
+<p>\[a\cdot \lambda +b=0\]</p>
+<p>Aquí \(a=\vec{n}\cdot\vec{u}\), con \(\vec{n}=(A,B,C)\) el vector normal del plano, y \(b\) es el resultado de evaluar el plano en el punto \(P\) de la recta. Según los valores de \(a\) y \(b\):</p>
+<table style="border-collapse: collapse; margin: 10px auto; text-align: center;">
+<tbody>
+<tr style="background: #f1f1f1;">
+<th style="border: 1px solid #999; padding: 6px 14px;">Ecuación en \(\lambda\)</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Soluciones</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Posición</th>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(a\neq0\): \(\lambda=-b/a\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Una</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Secantes (un punto)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(a=0,\; b\neq0\): \(b=0\) (absurdo)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Ninguna</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Paralelos</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(a=0,\; b=0\): \(0=0\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Todas</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Recta contenida en el plano</td>
+</tr>
+</tbody>
+</table>
+<h3>Ejemplos</h3>
+<p>En los tres casos, el plano es \(\pi:\; 2x-y+z-3=0\), con vector normal \(\vec{n}=(2,-1,1)\).</p>
+<div class="exe-fx exe-tabs">
+<h2>1. Secantes</h2>
+<p>Recta \(r:\;(x,y,z)=(1,0,0)+\lambda(1,2,-1)\).</p>
+<p>\[ r:\begin{cases} x=1+\lambda\\ y=2\lambda\\ z=-\lambda \end{cases} \]</p>
+<p><strong>Sustituimos en el plano:</strong></p>
+<p>\[ 2(1+\lambda)-2\lambda+(-\lambda)-3=0 \]</p>
+<p>\[ 2+2\lambda-2\lambda-\lambda-3=0 \;\Rightarrow\; -1-\lambda=0 \;\Rightarrow\; \lambda=-1 \]</p>
+<p>La ecuación tiene <strong>una única solución</strong>, luego la recta y el plano son <strong>secantes</strong>. El punto de corte se obtiene con \(\lambda=-1\):</p>
+<p>\[ (x,y,z)=(1-1,\;-2,\;1)=(0,-2,1) \]</p>
+<h2>2. Paralelos</h2>
+<p>Recta \(r:\;(x,y,z)=(1,0,0)+\lambda(1,1,-1)\).</p>
+<p>\[ r:\begin{cases} x=1+\lambda\\ y=\lambda\\ z=-\lambda \end{cases} \]</p>
+<p><strong>Sustituimos en el plano:</strong></p>
+<p>\[ 2(1+\lambda)-\lambda+(-\lambda)-3=0 \]</p>
+<p>\[ 2+2\lambda-\lambda-\lambda-3=0 \;\Rightarrow\; -1=0 \]</p>
+<p>Los términos en \(\lambda\) se cancelan y queda una <strong>igualdad imposible</strong>. No hay ningún valor de \(\lambda\) que dé un punto del plano, luego la recta y el plano son <strong>paralelos</strong> (sin puntos en común).</p>
+<h2>3. Recta contenida</h2>
+<p>Recta \(r:\;(x,y,z)=(1,1,2)+\lambda(1,1,-1)\).</p>
+<p>\[ r:\begin{cases} x=1+\lambda\\ y=1+\lambda\\ z=2-\lambda \end{cases} \]</p>
+<p><strong>Sustituimos en el plano:</strong></p>
+<p>\[ 2(1+\lambda)-(1+\lambda)+(2-\lambda)-3=0 \]</p>
+<p>\[ 2+2\lambda-1-\lambda+2-\lambda-3=0 \;\Rightarrow\; 0=0 \]</p>
+<p>La igualdad se cumple <strong>para todo \(\lambda\)</strong>, luego todos los puntos de la recta pertenecen al plano: la recta está <strong>contenida en el plano</strong>.</p>
+</div>
+<p><br /></p>
+<div style="border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;">
+<p style="margin: 0 0 6px 0;"><strong style="color: #c62828;">Idea clave</strong></p>
+<p style="margin: 0 0 8px 0;"><strong>Datos:</strong> la recta \(r\equiv P+\lambda\,\vec{u}\) (con \(\vec{u}\) vector director de \(r\)) y el plano \(\pi\) con vector normal \(\vec{n}\).</p>
+<p style="margin: 0 0 8px 0;"><img src="{{context_path}}/content/resources/Posición relativa de recta y plano.png" title="Posición recta - plano" width="600" height="450" alt="Posición recta - plano" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<div style="text-align: center;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 262" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;" role="img" aria-label="Diagrama de decisión para la posición relativa de una recta y un plano"> <defs> <marker id="rpDFlecha" markerwidth="10" markerheight="8" refx="9" refy="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#555555"></path></marker> </defs> <!-- Conexiones --> <g stroke="#555555" stroke-width="1.8" fill="none" marker-end="url(#rpDFlecha)"> <line x1="270" y1="55" x2="130" y2="104"></line> <line x1="330" y1="55" x2="448" y2="106"></line> <line x1="425" y1="152" x2="382" y2="196"></line> <line x1="475" y1="152" x2="518" y2="196"></line> </g> <!-- Etiquetas Sí / No --> <g font-family="Georgia, serif" font-size="15" font-weight="bold"> <text x="186" y="74" fill="#c62828">No</text> <text x="388" y="74" fill="#2e9e1f">Sí</text> <text x="384" y="178" fill="#2e9e1f">Sí</text> <text x="494" y="178" fill="#c62828">No</text> </g> <!-- Decisiones --> <g font-family="Georgia, serif" font-size="14" fill="#000000" text-anchor="middle"> <rect x="150" y="10" width="300" height="45" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="300" y="28">¿Es cero el producto escalar</text> <text x="300" y="45">u · n ? (¿u ⊥ n?)</text> <rect x="340" y="108" width="220" height="45" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="450" y="126">¿El punto P de r</text> <text x="450" y="143">pertenece a π?</text> </g> <!-- Resultados --> <g font-family="Georgia, serif" text-anchor="middle" fill="#000000"> <rect x="20" y="104" width="220" height="74" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"></rect> <text x="130" y="127" font-size="16" font-weight="bold">Secantes</text> <text x="130" y="146" font-size="12">π ∩ r = un punto</text> <text x="130" y="165" font-size="12">r ⊥ π si u × n = 0 (u y n proporcionales)</text> <rect x="320" y="198" width="120" height="52" rx="8" fill="#dcfce7" stroke="#2e9e1f" stroke-width="2"></rect> <text x="380" y="221" font-size="16" font-weight="bold">Incidente</text> <text x="380" y="240" font-size="12">r ⊂ π</text> <rect x="460" y="198" width="120" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"></rect> <text x="520" y="221" font-size="16" font-weight="bold">Paralelos</text> <text x="520" y="240" font-size="12">P ∉ π</text> </g> </svg></div>
+</div>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794382992956-yg7v5pqua","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794382992956-yg7v5pqua","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><iframe width=\"420\" height=\"236\" style=\"border: 0; overflow: hidden;\" src=\"https://mediateca.educa.madrid.org/video/s9kgdo7g31i3uada/fs\" frameborder=\"0\" scrolling=\"no\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p>Una recta \\(r\\) y un plano \\(\\pi\\) en \\(\\mathbb{R}^3\\) pueden tener tres posiciones relativas: <strong>secantes</strong> (se cortan en un punto), <strong>paralelos</strong> (no se cortan) o <strong>la recta está contenida en el plano</strong> (se cortan en todos los puntos de la recta).</p>\n<div style=\"text-align: center; margin-bottom: 15px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 200\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;\" role=\"img\" aria-label=\"Tres posiciones de una recta y un plano: secantes, paralelos y recta contenida\"> <!-- Secante --> <g transform=\"translate(0,0)\"> <polygon points=\"20,130 150,130 185,80 55,80\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"#888888\" stroke-width=\"1.5\"></polygon> <line x1=\"60\" y1=\"165\" x2=\"150\" y2=\"30\" stroke=\"#d62828\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <circle cx=\"98\" cy=\"105\" r=\"4.5\" fill=\"#000000\"></circle> <text x=\"192\" y=\"76\" font-family=\"Georgia, serif\" font-size=\"18\" font-style=\"italic\" fill=\"#555555\">π</text> <text x=\"150\" y=\"42\" font-family=\"Georgia, serif\" font-size=\"18\" font-style=\"italic\" fill=\"#d62828\">r</text> <text x=\"100\" y=\"188\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"15\" fill=\"#000000\">Secantes: un punto</text> </g> <!-- Paralela --> <g transform=\"translate(200,0)\"> <polygon points=\"20,130 150,130 185,80 55,80\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"#888888\" stroke-width=\"1.5\"></polygon> <line x1=\"30\" y1=\"55\" x2=\"170\" y2=\"55\" stroke=\"#d62828\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"105\" stroke=\"#888888\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"></line> <text x=\"192\" y=\"76\" font-family=\"Georgia, serif\" font-size=\"18\" font-style=\"italic\" fill=\"#555555\">π</text> <text x=\"176\" y=\"52\" font-family=\"Georgia, serif\" font-size=\"18\" font-style=\"italic\" fill=\"#d62828\">r</text> <text x=\"100\" y=\"188\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"15\" fill=\"#000000\">Paralelos: ningún punto</text> </g> <!-- Contenida --> <g transform=\"translate(400,0)\"> <polygon points=\"20,130 150,130 185,80 55,80\" fill=\"#dbeafe\" fill-opacity=\"0.7\" stroke=\"#888888\" stroke-width=\"1.5\"></polygon> <line x1=\"50\" y1=\"125\" x2=\"165\" y2=\"85\" stroke=\"#d62828\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <text x=\"192\" y=\"76\" font-family=\"Georgia, serif\" font-size=\"18\" font-style=\"italic\" fill=\"#555555\">π</text> <text x=\"168\" y=\"104\" font-family=\"Georgia, serif\" font-size=\"18\" font-style=\"italic\" fill=\"#d62828\">r</text> <text x=\"100\" y=\"188\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"15\" fill=\"#000000\">Contenida: todos los puntos</text> </g> </svg></div>\n<h3>Método: sustitución de las paramétricas en el plano</h3>\n<p>Escribimos la recta en forma paramétrica y el plano en forma general:</p>\n<p>\\[ r:\\begin{cases} x=x_0+\\lambda u_1\\\\ y=y_0+\\lambda u_2\\\\ z=z_0+\\lambda u_3 \\end{cases} \\qquad\\qquad \\pi:\\; Ax+By+Cz+D=0 \\]</p>\n<p>Sustituimos \\(x,y,z\\) en la ecuación del plano. Finalmente quedará una ecuación del tipo </p>\n<p>\\[a\\cdot \\lambda +b=0\\]</p>\n<p>Aquí \\(a=\\vec{n}\\cdot\\vec{u}\\), con \\(\\vec{n}=(A,B,C)\\) el vector normal del plano, y \\(b\\) es el resultado de evaluar el plano en el punto \\(P\\) de la recta. Según los valores de \\(a\\) y \\(b\\):</p>\n<table style=\"border-collapse: collapse; margin: 10px auto; text-align: center;\">\n<tbody>\n<tr style=\"background: #f1f1f1;\">\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Ecuación en \\(\\lambda\\)</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Soluciones</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Posición</th>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(a\\neq0\\): \\(\\lambda=-b/a\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Una</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Secantes (un punto)</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(a=0,\\; b\\neq0\\): \\(b=0\\) (absurdo)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Ninguna</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Paralelos</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(a=0,\\; b=0\\): \\(0=0\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Todas</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Recta contenida en el plano</td>\n</tr>\n</tbody>\n</table>\n<h3>Ejemplos</h3>\n<p>En los tres casos, el plano es \\(\\pi:\\; 2x-y+z-3=0\\), con vector normal \\(\\vec{n}=(2,-1,1)\\).</p>\n<div class=\"exe-fx exe-tabs\">\n<h2>1. Secantes</h2>\n<p>Recta \\(r:\\;(x,y,z)=(1,0,0)+\\lambda(1,2,-1)\\).</p>\n<p>\\[ r:\\begin{cases} x=1+\\lambda\\\\ y=2\\lambda\\\\ z=-\\lambda \\end{cases} \\]</p>\n<p><strong>Sustituimos en el plano:</strong></p>\n<p>\\[ 2(1+\\lambda)-2\\lambda+(-\\lambda)-3=0 \\]</p>\n<p>\\[ 2+2\\lambda-2\\lambda-\\lambda-3=0 \\;\\Rightarrow\\; -1-\\lambda=0 \\;\\Rightarrow\\; \\lambda=-1 \\]</p>\n<p>La ecuación tiene <strong>una única solución</strong>, luego la recta y el plano son <strong>secantes</strong>. El punto de corte se obtiene con \\(\\lambda=-1\\):</p>\n<p>\\[ (x,y,z)=(1-1,\\;-2,\\;1)=(0,-2,1) \\]</p>\n<h2>2. Paralelos</h2>\n<p>Recta \\(r:\\;(x,y,z)=(1,0,0)+\\lambda(1,1,-1)\\).</p>\n<p>\\[ r:\\begin{cases} x=1+\\lambda\\\\ y=\\lambda\\\\ z=-\\lambda \\end{cases} \\]</p>\n<p><strong>Sustituimos en el plano:</strong></p>\n<p>\\[ 2(1+\\lambda)-\\lambda+(-\\lambda)-3=0 \\]</p>\n<p>\\[ 2+2\\lambda-\\lambda-\\lambda-3=0 \\;\\Rightarrow\\; -1=0 \\]</p>\n<p>Los términos en \\(\\lambda\\) se cancelan y queda una <strong>igualdad imposible</strong>. No hay ningún valor de \\(\\lambda\\) que dé un punto del plano, luego la recta y el plano son <strong>paralelos</strong> (sin puntos en común).</p>\n<h2>3. Recta contenida</h2>\n<p>Recta \\(r:\\;(x,y,z)=(1,1,2)+\\lambda(1,1,-1)\\).</p>\n<p>\\[ r:\\begin{cases} x=1+\\lambda\\\\ y=1+\\lambda\\\\ z=2-\\lambda \\end{cases} \\]</p>\n<p><strong>Sustituimos en el plano:</strong></p>\n<p>\\[ 2(1+\\lambda)-(1+\\lambda)+(2-\\lambda)-3=0 \\]</p>\n<p>\\[ 2+2\\lambda-1-\\lambda+2-\\lambda-3=0 \\;\\Rightarrow\\; 0=0 \\]</p>\n<p>La igualdad se cumple <strong>para todo \\(\\lambda\\)</strong>, luego todos los puntos de la recta pertenecen al plano: la recta está <strong>contenida en el plano</strong>.</p>\n</div>\n<p><br /></p>\n<div style=\"border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;\">\n<p style=\"margin: 0 0 6px 0;\"><strong style=\"color: #c62828;\">Idea clave</strong></p>\n<p style=\"margin: 0 0 8px 0;\"><strong>Datos:</strong> la recta \\(r\\equiv P+\\lambda\\,\\vec{u}\\) (con \\(\\vec{u}\\) vector director de \\(r\\)) y el plano \\(\\pi\\) con vector normal \\(\\vec{n}\\).</p>\n<p style=\"margin: 0 0 8px 0;\"><img src=\"{{context_path}}/content/resources/Posición relativa de recta y plano.png\" title=\"Posición recta - plano\" width=\"600\" height=\"450\" alt=\"Posición recta - plano\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<div style=\"text-align: center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 262\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;\" role=\"img\" aria-label=\"Diagrama de decisión para la posición relativa de una recta y un plano\"> <defs> <marker id=\"rpDFlecha\" markerwidth=\"10\" markerheight=\"8\" refx=\"9\" refy=\"4\" orient=\"auto\"><path d=\"M0,0 L10,4 L0,8 Z\" fill=\"#555555\"></path></marker> </defs> <!-- Conexiones --> <g stroke=\"#555555\" stroke-width=\"1.8\" fill=\"none\" marker-end=\"url(#rpDFlecha)\"> <line x1=\"270\" y1=\"55\" x2=\"130\" y2=\"104\"></line> <line x1=\"330\" y1=\"55\" x2=\"448\" y2=\"106\"></line> <line x1=\"425\" y1=\"152\" x2=\"382\" y2=\"196\"></line> <line x1=\"475\" y1=\"152\" x2=\"518\" y2=\"196\"></line> </g> <!-- Etiquetas Sí / No --> <g font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\"> <text x=\"186\" y=\"74\" fill=\"#c62828\">No</text> <text x=\"388\" y=\"74\" fill=\"#2e9e1f\">Sí</text> <text x=\"384\" y=\"178\" fill=\"#2e9e1f\">Sí</text> <text x=\"494\" y=\"178\" fill=\"#c62828\">No</text> </g> <!-- Decisiones --> <g font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\" text-anchor=\"middle\"> <rect x=\"150\" y=\"10\" width=\"300\" height=\"45\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"300\" y=\"28\">¿Es cero el producto escalar</text> <text x=\"300\" y=\"45\">u · n ? (¿u ⊥ n?)</text> <rect x=\"340\" y=\"108\" width=\"220\" height=\"45\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"450\" y=\"126\">¿El punto P de r</text> <text x=\"450\" y=\"143\">pertenece a π?</text> </g> <!-- Resultados --> <g font-family=\"Georgia, serif\" text-anchor=\"middle\" fill=\"#000000\"> <rect x=\"20\" y=\"104\" width=\"220\" height=\"74\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></rect> <text x=\"130\" y=\"127\" font-size=\"16\" font-weight=\"bold\">Secantes</text> <text x=\"130\" y=\"146\" font-size=\"12\">π ∩ r = un punto</text> <text x=\"130\" y=\"165\" font-size=\"12\">r ⊥ π si u × n = 0 (u y n proporcionales)</text> <rect x=\"320\" y=\"198\" width=\"120\" height=\"52\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#2e9e1f\" stroke-width=\"2\"></rect> <text x=\"380\" y=\"221\" font-size=\"16\" font-weight=\"bold\">Incidente</text> <text x=\"380\" y=\"240\" font-size=\"12\">r ⊂ π</text> <rect x=\"460\" y=\"198\" width=\"120\" height=\"52\" rx=\"8\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"></rect> <text x=\"520\" y=\"221\" font-size=\"16\" font-weight=\"bold\">Paralelos</text> <text x=\"520\" y=\"240\" font-size=\"12\">P ∉ π</text> </g> </svg></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>0</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -12697,10 +12708,660 @@ El límite se reduce a comparar las exponenciales dominantes:
     </odePagStructure>
     <odePagStructure>
       <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+      <odeBlockId>block-mwu5zsst-pcgza4jzh</odeBlockId>
+      <blockName>Practica: posición relativa de una recta y un plano</blockName>
+      <iconName>udl_sup_escribe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+          <odeBlockId>block-mwu5zsst-pcgza4jzh</odeBlockId>
+          <odeIdeviceId>idevice-1795492698507-2jy8pjfx7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estudia la posición relativa de la recta \(r\) y el plano \(\pi\) en cada ejercicio. Justifica tu respuesta mediante cálculos y, si son secantes, determina el punto de intersección.</p>
+<ol>
+<li>
+<p><strong>Ejercicio 1. Recta paramétrica y plano general</strong></p>
+<p>\[ r:\begin{cases} x=1+2t\\ y=-1+t\\ z=3-t \end{cases} \qquad \pi:\ x+y+z-5=0 \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>Sustituimos las ecuaciones paramétricas en el plano:</p>
+<p>\[ (1+2t)+(-1+t)+(3-t)-5=0 \]</p>
+<p>\[ 2t-2=0\Rightarrow t=1 \]</p>
+<p>Hay una única solución, por tanto son <strong>secantes</strong>.</p>
+<p>Sustituyendo \(t=1\) en la recta:</p>
+<p>\[ x=3,\quad y=0,\quad z=2 \]</p>
+<p><strong>Punto de intersección:</strong> \(P=(3,0,2)\).</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 2. Recta continua y plano general</strong></p>
+<p>\[ r:\ \frac{x-2}{1}=\frac{y+1}{2}=\frac{z-3}{-1} \]</p>
+<p>\[ \pi:\ 2x-y+z-4=0 \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>Igualamos las tres expresiones a un parámetro \(t\):</p>
+<p>\[ x=2+t,\quad y=-1+2t,\quad z=3-t \]</p>
+<p>Sustituimos en el plano:</p>
+<p>\[ 2(2+t)-(-1+2t)+(3-t)-4=0 \]</p>
+<p>\[ 4-t=0\Rightarrow t=4 \]</p>
+<p>La recta y el plano son <strong>secantes</strong>.</p>
+<p>\[ P=(2+4,-1+8,3-4)=(6,7,-1) \]</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 3. Recta vectorial y plano punto-normal</strong></p>
+<p>\[ r:\ (x,y,z)=(0,2,1)+t(1,-2,3) \]</p>
+<p>El plano \(\pi\) pasa por \(Q=(1,0,2)\) y tiene vector normal \(\vec n=(2,1,0)\).</p>
+<details>
+<summary>Ver solución</summary>
+<p>Primero escribimos la ecuación del plano:</p>
+<p>\[ 2(x-1)+(y-0)+0(z-2)=0 \]</p>
+<p>\[ \pi:\ 2x+y-2=0 \]</p>
+<p>Las paramétricas de la recta son:</p>
+<p>\[ x=t,\quad y=2-2t,\quad z=1+3t \]</p>
+<p>Sustituimos:</p>
+<p>\[ 2t+(2-2t)-2=0 \]</p>
+<p>\[ 0=0 \]</p>
+<p>La igualdad se cumple para cualquier \(t\).</p>
+<p><strong>La recta está contenida en el plano.</strong></p>
+</details></li>
+<li>
+<p><strong>Ejercicio 4. Recta como intersección de dos planos</strong></p>
+<p>\[ r:\begin{cases} x+y=2\\ z-x=1 \end{cases} \]</p>
+<p>\[ \pi:\ x+y+z=0 \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>Para parametrizar la recta, elegimos \(x=t\).</p>
+<p>De las ecuaciones obtenemos:</p>
+<p>\[ y=2-t,\qquad z=1+t \]</p>
+<p>Sustituimos en \(\pi\):</p>
+<p>\[ t+(2-t)+(1+t)=0 \]</p>
+<p>\[ 3+t=0\Rightarrow t=-3 \]</p>
+<p>Existe una única solución: son <strong>secantes</strong>.</p>
+<p>\[ P=(-3,5,-2) \]</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 5. Recta paramétrica y plano paramétrico</strong></p>
+<p>\[ r:\begin{cases} x=1+t\\ y=2-t\\ z=-1+2t \end{cases} \]</p>
+<p>\[ \pi:\begin{cases} x=s\\ y=1+s+u\\ z=1+u \end{cases} \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>Podemos obtener una ecuación general del plano.</p>
+<p>De las paramétricas:</p>
+<p>\[ s=x,\qquad u=z-1 \]</p>
+<p>Sustituimos en la ecuación de \(y\):</p>
+<p>\[ y=1+x+z-1=x+z \]</p>
+<p>Por tanto:</p>
+<p>\[ \pi:\ x-y+z=0 \]</p>
+<p>Sustituimos las paramétricas de la recta:</p>
+<p>\[ (1+t)-(2-t)+(-1+2t)=0 \]</p>
+<p>\[ 4t-2=0\Rightarrow t=\frac12 \]</p>
+<p>Son <strong>secantes</strong>.</p>
+<p>\[ P=\left(\frac32,\frac32,0\right) \]</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 6. Recta continua y plano definido por tres puntos</strong></p>
+<p>\[ r:\ \frac{x-1}{2}=\frac{y+2}{-1}=\frac{z}{3} \]</p>
+<p>El plano \(\pi\) pasa por los puntos:</p>
+<p>\[ A=(5,0,0),\quad B=(3,1,0),\quad C=(5,0,2) \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>Construimos dos vectores del plano:</p>
+<p>\[ \overrightarrow{AB}=(-2,1,0), \qquad \overrightarrow{AC}=(0,0,2) \]</p>
+<p>Un vector normal perpendicular a ambos es:</p>
+<p>\[ \vec n=(1,2,0) \]</p>
+<p>El plano tiene por ecuación:</p>
+<p>\[ (x-5)+2y=0 \]</p>
+<p>\[ \pi:\ x+2y-5=0 \]</p>
+<p>Parametrizamos la recta:</p>
+<p>\[ x=1+2t,\quad y=-2-t,\quad z=3t \]</p>
+<p>Sustituimos:</p>
+<p>\[ (1+2t)+2(-2-t)-5=0 \]</p>
+<p>\[ -8=0 \]</p>
+<p>La igualdad es imposible.</p>
+<p><strong>La recta y el plano son paralelos</strong> y no tienen puntos comunes.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 7. Recta definida por dos puntos y plano segmentario</strong></p>
+<p>La recta \(r\) pasa por los puntos:</p>
+<p>\[ P=(1,0,2),\qquad Q=(3,1,1) \]</p>
+<p>El plano tiene ecuación:</p>
+<p>\[ \pi:\ \frac{x}{2}+\frac{y}{3}+\frac{z}{6}=1 \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>El vector director de la recta es:</p>
+<p>\[ \vec u=\overrightarrow{PQ}=(2,1,-1) \]</p>
+<p>Por tanto:</p>
+<p>\[ r:\begin{cases} x=1+2t\\ y=t\\ z=2-t \end{cases} \]</p>
+<p>Multiplicamos la ecuación del plano por 6:</p>
+<p>\[ 3x+2y+z=6 \]</p>
+<p>Sustituimos:</p>
+<p>\[ 3(1+2t)+2t+(2-t)=6 \]</p>
+<p>\[ 5+7t=6 \]</p>
+<p>\[ t=\frac17 \]</p>
+<p>La recta y el plano son <strong>secantes</strong>.</p>
+<p>\[ P_{\text{corte}}= \left(\frac97,\frac17,\frac{13}{7}\right) \]</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 8. Recta como intersección de planos y plano paramétrico</strong></p>
+<p>\[ r:\begin{cases} x-y=1\\ y+z=3 \end{cases} \]</p>
+<p>El plano \(\pi\) está dado por:</p>
+<p>\[ (x,y,z)=(1,1,1)+s(1,0,1)+u(0,1,-1) \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>Parametrizamos la recta tomando \(y=t\):</p>
+<p>\[ x=1+t,\quad y=t,\quad z=3-t \]</p>
+<p>Para obtener la ecuación del plano, utilizamos sus vectores directores:</p>
+<p>\[ \vec v=(1,0,1),\quad \vec w=(0,1,-1) \]</p>
+<p>Su producto vectorial es:</p>
+<p>\[ \vec n=\vec v\times\vec w=(-1,1,1) \]</p>
+<p>Así, la ecuación del plano es:</p>
+<p>\[ -(x-1)+(y-1)+(z-1)=0 \]</p>
+<p>\[ -x+y+z=1 \]</p>
+<p>Sustituimos la recta:</p>
+<p>\[ -(1+t)+t+(3-t)=1 \]</p>
+<p>\[ 2-t=1\Rightarrow t=1 \]</p>
+<p>Son <strong>secantes</strong>.</p>
+<p>\[ P=(2,1,2) \]</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 9. Recta vectorial y plano punto-normal</strong></p>
+<p>\[ r:\ (x,y,z)=(-2,1,3)+t(1,2,-1) \]</p>
+<p>El plano \(\pi\) pasa por el origen y tiene vector normal \(\vec n=(2,-1,0)\).</p>
+<details>
+<summary>Ver solución</summary>
+<p>La ecuación del plano es:</p>
+<p>\[ \pi:\ 2x-y=0 \]</p>
+<p>Las paramétricas de la recta son:</p>
+<p>\[ x=-2+t,\quad y=1+2t,\quad z=3-t \]</p>
+<p>Sustituimos:</p>
+<p>\[ 2(-2+t)-(1+2t)=0 \]</p>
+<p>\[ -5=0 \]</p>
+<p>La ecuación es imposible.</p>
+<p><strong>Recta y plano paralelos</strong>, sin puntos comunes.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 10. Recta dada como intersección de planos</strong></p>
+<p>\[ r:\begin{cases} x+y=2\\ x-z=1 \end{cases} \]</p>
+<p>\[ \pi:\ x+y-2=0 \]</p>
+<details>
+<summary>Ver solución</summary>
+<p>Elegimos \(x=t\) para parametrizar la recta:</p>
+<p>\[ x=t,\quad y=2-t,\quad z=t-1 \]</p>
+<p>Sustituimos en el plano:</p>
+<p>\[ t+(2-t)-2=0 \]</p>
+<p>\[ 0=0 \]</p>
+<p>La igualdad es cierta para cualquier valor del parámetro.</p>
+<p><strong>La recta está contenida en el plano.</strong></p>
+<p>En este caso, una de las ecuaciones que definen la recta coincide con la ecuación del plano.</p>
+</details></li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795492698507-2jy8pjfx7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estudia la posición relativa de la recta \\(r\\) y el plano \\(\\pi\\) en cada ejercicio. Justifica tu respuesta mediante cálculos y, si son secantes, determina el punto de intersección.</p>\n<ol>\n<li>\n<p><strong>Ejercicio 1. Recta paramétrica y plano general</strong></p>\n<p>\\[ r:\\begin{cases} x=1+2t\\\\ y=-1+t\\\\ z=3-t \\end{cases} \\qquad \\pi:\\ x+y+z-5=0 \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>Sustituimos las ecuaciones paramétricas en el plano:</p>\n<p>\\[ (1+2t)+(-1+t)+(3-t)-5=0 \\]</p>\n<p>\\[ 2t-2=0\\Rightarrow t=1 \\]</p>\n<p>Hay una única solución, por tanto son <strong>secantes</strong>.</p>\n<p>Sustituyendo \\(t=1\\) en la recta:</p>\n<p>\\[ x=3,\\quad y=0,\\quad z=2 \\]</p>\n<p><strong>Punto de intersección:</strong> \\(P=(3,0,2)\\).</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 2. Recta continua y plano general</strong></p>\n<p>\\[ r:\\ \\frac{x-2}{1}=\\frac{y+1}{2}=\\frac{z-3}{-1} \\]</p>\n<p>\\[ \\pi:\\ 2x-y+z-4=0 \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>Igualamos las tres expresiones a un parámetro \\(t\\):</p>\n<p>\\[ x=2+t,\\quad y=-1+2t,\\quad z=3-t \\]</p>\n<p>Sustituimos en el plano:</p>\n<p>\\[ 2(2+t)-(-1+2t)+(3-t)-4=0 \\]</p>\n<p>\\[ 4-t=0\\Rightarrow t=4 \\]</p>\n<p>La recta y el plano son <strong>secantes</strong>.</p>\n<p>\\[ P=(2+4,-1+8,3-4)=(6,7,-1) \\]</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 3. Recta vectorial y plano punto-normal</strong></p>\n<p>\\[ r:\\ (x,y,z)=(0,2,1)+t(1,-2,3) \\]</p>\n<p>El plano \\(\\pi\\) pasa por \\(Q=(1,0,2)\\) y tiene vector normal \\(\\vec n=(2,1,0)\\).</p>\n<details>\n<summary>Ver solución</summary>\n<p>Primero escribimos la ecuación del plano:</p>\n<p>\\[ 2(x-1)+(y-0)+0(z-2)=0 \\]</p>\n<p>\\[ \\pi:\\ 2x+y-2=0 \\]</p>\n<p>Las paramétricas de la recta son:</p>\n<p>\\[ x=t,\\quad y=2-2t,\\quad z=1+3t \\]</p>\n<p>Sustituimos:</p>\n<p>\\[ 2t+(2-2t)-2=0 \\]</p>\n<p>\\[ 0=0 \\]</p>\n<p>La igualdad se cumple para cualquier \\(t\\).</p>\n<p><strong>La recta está contenida en el plano.</strong></p>\n</details></li>\n<li>\n<p><strong>Ejercicio 4. Recta como intersección de dos planos</strong></p>\n<p>\\[ r:\\begin{cases} x+y=2\\\\ z-x=1 \\end{cases} \\]</p>\n<p>\\[ \\pi:\\ x+y+z=0 \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>Para parametrizar la recta, elegimos \\(x=t\\).</p>\n<p>De las ecuaciones obtenemos:</p>\n<p>\\[ y=2-t,\\qquad z=1+t \\]</p>\n<p>Sustituimos en \\(\\pi\\):</p>\n<p>\\[ t+(2-t)+(1+t)=0 \\]</p>\n<p>\\[ 3+t=0\\Rightarrow t=-3 \\]</p>\n<p>Existe una única solución: son <strong>secantes</strong>.</p>\n<p>\\[ P=(-3,5,-2) \\]</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 5. Recta paramétrica y plano paramétrico</strong></p>\n<p>\\[ r:\\begin{cases} x=1+t\\\\ y=2-t\\\\ z=-1+2t \\end{cases} \\]</p>\n<p>\\[ \\pi:\\begin{cases} x=s\\\\ y=1+s+u\\\\ z=1+u \\end{cases} \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>Podemos obtener una ecuación general del plano.</p>\n<p>De las paramétricas:</p>\n<p>\\[ s=x,\\qquad u=z-1 \\]</p>\n<p>Sustituimos en la ecuación de \\(y\\):</p>\n<p>\\[ y=1+x+z-1=x+z \\]</p>\n<p>Por tanto:</p>\n<p>\\[ \\pi:\\ x-y+z=0 \\]</p>\n<p>Sustituimos las paramétricas de la recta:</p>\n<p>\\[ (1+t)-(2-t)+(-1+2t)=0 \\]</p>\n<p>\\[ 4t-2=0\\Rightarrow t=\\frac12 \\]</p>\n<p>Son <strong>secantes</strong>.</p>\n<p>\\[ P=\\left(\\frac32,\\frac32,0\\right) \\]</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 6. Recta continua y plano definido por tres puntos</strong></p>\n<p>\\[ r:\\ \\frac{x-1}{2}=\\frac{y+2}{-1}=\\frac{z}{3} \\]</p>\n<p>El plano \\(\\pi\\) pasa por los puntos:</p>\n<p>\\[ A=(5,0,0),\\quad B=(3,1,0),\\quad C=(5,0,2) \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>Construimos dos vectores del plano:</p>\n<p>\\[ \\overrightarrow{AB}=(-2,1,0), \\qquad \\overrightarrow{AC}=(0,0,2) \\]</p>\n<p>Un vector normal perpendicular a ambos es:</p>\n<p>\\[ \\vec n=(1,2,0) \\]</p>\n<p>El plano tiene por ecuación:</p>\n<p>\\[ (x-5)+2y=0 \\]</p>\n<p>\\[ \\pi:\\ x+2y-5=0 \\]</p>\n<p>Parametrizamos la recta:</p>\n<p>\\[ x=1+2t,\\quad y=-2-t,\\quad z=3t \\]</p>\n<p>Sustituimos:</p>\n<p>\\[ (1+2t)+2(-2-t)-5=0 \\]</p>\n<p>\\[ -8=0 \\]</p>\n<p>La igualdad es imposible.</p>\n<p><strong>La recta y el plano son paralelos</strong> y no tienen puntos comunes.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 7. Recta definida por dos puntos y plano segmentario</strong></p>\n<p>La recta \\(r\\) pasa por los puntos:</p>\n<p>\\[ P=(1,0,2),\\qquad Q=(3,1,1) \\]</p>\n<p>El plano tiene ecuación:</p>\n<p>\\[ \\pi:\\ \\frac{x}{2}+\\frac{y}{3}+\\frac{z}{6}=1 \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>El vector director de la recta es:</p>\n<p>\\[ \\vec u=\\overrightarrow{PQ}=(2,1,-1) \\]</p>\n<p>Por tanto:</p>\n<p>\\[ r:\\begin{cases} x=1+2t\\\\ y=t\\\\ z=2-t \\end{cases} \\]</p>\n<p>Multiplicamos la ecuación del plano por 6:</p>\n<p>\\[ 3x+2y+z=6 \\]</p>\n<p>Sustituimos:</p>\n<p>\\[ 3(1+2t)+2t+(2-t)=6 \\]</p>\n<p>\\[ 5+7t=6 \\]</p>\n<p>\\[ t=\\frac17 \\]</p>\n<p>La recta y el plano son <strong>secantes</strong>.</p>\n<p>\\[ P_{\\text{corte}}= \\left(\\frac97,\\frac17,\\frac{13}{7}\\right) \\]</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 8. Recta como intersección de planos y plano paramétrico</strong></p>\n<p>\\[ r:\\begin{cases} x-y=1\\\\ y+z=3 \\end{cases} \\]</p>\n<p>El plano \\(\\pi\\) está dado por:</p>\n<p>\\[ (x,y,z)=(1,1,1)+s(1,0,1)+u(0,1,-1) \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>Parametrizamos la recta tomando \\(y=t\\):</p>\n<p>\\[ x=1+t,\\quad y=t,\\quad z=3-t \\]</p>\n<p>Para obtener la ecuación del plano, utilizamos sus vectores directores:</p>\n<p>\\[ \\vec v=(1,0,1),\\quad \\vec w=(0,1,-1) \\]</p>\n<p>Su producto vectorial es:</p>\n<p>\\[ \\vec n=\\vec v\\times\\vec w=(-1,1,1) \\]</p>\n<p>Así, la ecuación del plano es:</p>\n<p>\\[ -(x-1)+(y-1)+(z-1)=0 \\]</p>\n<p>\\[ -x+y+z=1 \\]</p>\n<p>Sustituimos la recta:</p>\n<p>\\[ -(1+t)+t+(3-t)=1 \\]</p>\n<p>\\[ 2-t=1\\Rightarrow t=1 \\]</p>\n<p>Son <strong>secantes</strong>.</p>\n<p>\\[ P=(2,1,2) \\]</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 9. Recta vectorial y plano punto-normal</strong></p>\n<p>\\[ r:\\ (x,y,z)=(-2,1,3)+t(1,2,-1) \\]</p>\n<p>El plano \\(\\pi\\) pasa por el origen y tiene vector normal \\(\\vec n=(2,-1,0)\\).</p>\n<details>\n<summary>Ver solución</summary>\n<p>La ecuación del plano es:</p>\n<p>\\[ \\pi:\\ 2x-y=0 \\]</p>\n<p>Las paramétricas de la recta son:</p>\n<p>\\[ x=-2+t,\\quad y=1+2t,\\quad z=3-t \\]</p>\n<p>Sustituimos:</p>\n<p>\\[ 2(-2+t)-(1+2t)=0 \\]</p>\n<p>\\[ -5=0 \\]</p>\n<p>La ecuación es imposible.</p>\n<p><strong>Recta y plano paralelos</strong>, sin puntos comunes.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 10. Recta dada como intersección de planos</strong></p>\n<p>\\[ r:\\begin{cases} x+y=2\\\\ x-z=1 \\end{cases} \\]</p>\n<p>\\[ \\pi:\\ x+y-2=0 \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p>Elegimos \\(x=t\\) para parametrizar la recta:</p>\n<p>\\[ x=t,\\quad y=2-t,\\quad z=t-1 \\]</p>\n<p>Sustituimos en el plano:</p>\n<p>\\[ t+(2-t)-2=0 \\]</p>\n<p>\\[ 0=0 \\]</p>\n<p>La igualdad es cierta para cualquier valor del parámetro.</p>\n<p><strong>La recta está contenida en el plano.</strong></p>\n<p>En este caso, una de las ecuaciones que definen la recta coincide con la ecuación del plano.</p>\n</details></li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+      <odeBlockId>block-mw03brzv-i1jmoata1</odeBlockId>
+      <blockName>Dos rectas</blockName>
+      <iconName>udl_exp_lee</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+          <odeBlockId>block-mw03brzv-i1jmoata1</odeBlockId>
+          <odeIdeviceId>idevice-mw03brzv-bduf2hnqe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><iframe width="420" height="236" style="border: 0; overflow: hidden;" src="https://mediateca.educa.madrid.org/video/cdxjr4o5mosqoz8r/fs" frameborder="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p>Dos rectas \(r\) y \(s\) en \(\mathbb{R}^3\) pueden estar en cuatro posiciones: <strong>secantes</strong> (se cortan en un punto), <strong>coincidentes</strong> (son la misma recta), <strong>paralelas</strong> (misma dirección y sin puntos comunes) o <strong>se cruzan</strong> (no son paralelas y tampoco se cortan; solo es posible en \(\mathbb{R}^3\)).</p>
+<div style="text-align: center; margin-bottom: 15px;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 175" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;" role="img" aria-label="Cuatro posiciones de dos rectas: secantes, coincidentes, paralelas y que se cruzan"> <!-- Secantes --> <g transform="translate(0,0)"> <line x1="15" y1="120" x2="135" y2="40" stroke="#d62828" stroke-width="3" stroke-linecap="round"></line> <line x1="20" y1="40" x2="130" y2="125" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"></line> <circle cx="73" cy="81" r="4.5" fill="#000000"></circle> <text x="138" y="36" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#d62828">r</text> <text x="6" y="36" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1d4ed8">s</text> <text x="75" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Secantes</text> </g> <!-- Coincidentes --> <g transform="translate(150,0)"> <line x1="15" y1="115" x2="135" y2="45" stroke="#d62828" stroke-width="6" stroke-linecap="round"></line> <line x1="15" y1="115" x2="135" y2="45" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6,5"></line> <text x="75" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#000000">r = s</text> <text x="75" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Coincidentes</text> </g> <!-- Paralelas --> <g transform="translate(300,0)"> <line x1="15" y1="100" x2="135" y2="50" stroke="#d62828" stroke-width="3" stroke-linecap="round"></line> <line x1="15" y1="130" x2="135" y2="80" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"></line> <text x="138" y="50" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#d62828">r</text> <text x="138" y="84" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1d4ed8">s</text> <text x="75" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Paralelas</text> </g> <!-- Se cruzan --> <g transform="translate(450,0)"> <line x1="20" y1="50" x2="68" y2="80.5" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"></line> <line x1="82" y1="89.5" x2="130" y2="120" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"></line> <line x1="15" y1="110" x2="135" y2="60" stroke="#d62828" stroke-width="3" stroke-linecap="round"></line> <text x="138" y="58" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#d62828">r</text> <text x="132" y="132" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1d4ed8">s</text> <text x="75" y="162" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Se cruzan</text> </g> </svg></div>
+<h3>Método</h3>
+<p>Escribimos las dos rectas en forma paramétrica:</p>
+<p>\[ r:\;(x,y,z)=P+\lambda\,\vec{u} \qquad\qquad s:\;(x,y,z)=Q+\mu\,\vec{v} \]</p>
+<div style="border: 1px solid #333; border-radius: 6px; padding: 8px 14px; margin: 10px 0;">
+<p style="margin: 0;"><strong>Importante:</strong> hay que usar <strong>distintos parámetros</strong> (\(\lambda\) y \(\mu\)) para las dos rectas, porque el punto donde se cortan, si existe, no tiene por qué corresponder al mismo valor del parámetro en ambas.</p>
+</div>
+<p><strong>Paso 1.</strong> Comparamos los vectores directores \(\vec{u}\) y \(\vec{v}\): ¿son proporcionales?</p>
+<ul>
+<li><strong>No proporcionales:</strong> las rectas son secantes o se cruzan. Igualamos las coordenadas de \(r\) y \(s\): obtenemos un sistema de 3 ecuaciones con 2 incógnitas, \(\lambda\) y \(\mu\).</li>
+<li><strong>Proporcionales</strong> (\(\vec{u}=k\,\vec{v}\)): las rectas son paralelas o coincidentes. Comprobamos si el punto \(P\) pertenece a \(s\).</li>
+</ul>
+<table style="border-collapse: collapse; margin: 10px auto; text-align: center;">
+<tbody>
+<tr style="background: #f1f1f1;">
+<th style="border: 1px solid #999; padding: 6px 14px;">Vectores directores</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Comprobación</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Posición</th>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">No proporcionales</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Sistema compatible (solución única)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Secantes</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">No proporcionales</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Sistema incompatible</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Se cruzan</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">Proporcionales</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(P\in s\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Coincidentes</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">Proporcionales</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(P\notin s\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Paralelas</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Caso particular:</strong> dos rectas secantes son <strong>perpendiculares</strong> si además \(\vec{u}\cdot\vec{v}=0\).</p>
+<h3>Ejemplos</h3>
+<div class="exe-fx exe-tabs">
+<h2>1. Secantes</h2>
+<p>\[ r:\begin{cases} x=1+\lambda\\ y=2+\lambda\\ z=\lambda \end{cases} \qquad\qquad s:\begin{cases} x=1+\mu\\ y=3\\ z=2-\mu \end{cases} \]</p>
+<p><strong>Vectores directores:</strong> \(\vec{u}=(1,1,1)\) y \(\vec{v}=(1,0,-1)\). No son proporcionales (por ejemplo, la segunda componente de \(\vec{v}\) es 0 y la de \(\vec{u}\) no).</p>
+<p><strong>Igualamos las coordenadas:</strong></p>
+<p>\[ \begin{cases} 1+\lambda=1+\mu\\ 2+\lambda=3\\ \lambda=2-\mu \end{cases} \]</p>
+<p>De la segunda, \(\lambda=1\). De la primera, \(\mu=\lambda=1\). En la tercera: \(1=2-1\). ✓</p>
+<p>El sistema es <strong>compatible</strong> con solución única, luego las rectas son <strong>secantes</strong>. El punto de corte es el valor \(\lambda=1\) en \(r\):</p>
+<p>\[ R=(2,3,1) \]</p>
+<p><em>Comprobación:</em> con \(\mu=1\) en \(s\) se obtiene también \((2,3,1)\). ✓</p>
+<h2>2. Coincidentes</h2>
+<p>\[ r:\;(x,y,z)=(1,2,3)+\lambda(1,-1,2) \qquad\qquad s:\;(x,y,z)=(2,1,5)+\mu(-2,2,-4) \]</p>
+<p><strong>Vectores directores:</strong> \(\vec{v}=(-2,2,-4)=-2\,(1,-1,2)=-2\,\vec{u}\). Son proporcionales.</p>
+<p><strong>¿\(P=(1,2,3)\in s\)?</strong> Lo sustituimos en las ecuaciones de \(s\):</p>
+<p>\[ \begin{cases} 1=2-2\mu\\ 2=1+2\mu\\ 3=5-4\mu \end{cases} \qquad\Rightarrow\qquad \mu=\tfrac12,\quad \mu=\tfrac12,\quad \mu=\tfrac12 \]</p>
+<p>Las tres ecuaciones dan el mismo valor de \(\mu\), luego \(P\in s\). Las rectas tienen la misma dirección y comparten un punto: son <strong>coincidentes</strong>.</p>
+<h2>3. Paralelas</h2>
+<p>\[ r:\begin{cases} x=1-\lambda\\ y=2+\lambda\\ z=3-\lambda \end{cases} \qquad\qquad s:\begin{cases} x=1+2\mu\\ y=-2\mu\\ z=3+2\mu \end{cases} \]</p>
+<p><strong>Vectores directores:</strong> \(\vec{u}=(-1,1,-1)\) y \(\vec{v}=(2,-2,2)=-2\,\vec{u}\). Son proporcionales.</p>
+<p><strong>¿\(P=(1,2,3)\in s\)?</strong> Lo sustituimos en las ecuaciones de \(s\):</p>
+<p>\[ \begin{cases} 1=1+2\mu\\ 2=-2\mu\\ 3=3+2\mu \end{cases} \qquad\Rightarrow\qquad \mu=0,\quad \mu=-1,\quad \mu=0 \]</p>
+<p>No existe ningún valor de \(\mu\) que cumpla las tres ecuaciones a la vez, luego \(P\notin s\). Las rectas tienen la misma dirección y ningún punto común: son <strong>paralelas</strong>.</p>
+<h2>4. Se cruzan</h2>
+<p>\[ r:\begin{cases} x=1+\lambda\\ y=2\lambda\\ z=1 \end{cases} \qquad\qquad s:\begin{cases} x=\mu\\ y=1\\ z=\mu \end{cases} \]</p>
+<p><strong>Vectores directores:</strong> \(\vec{u}=(1,2,0)\) y \(\vec{v}=(1,0,1)\). No son proporcionales.</p>
+<p><strong>Igualamos las coordenadas:</strong></p>
+<p>\[ \begin{cases} 1+\lambda=\mu\\ 2\lambda=1\\ 1=\mu \end{cases} \]</p>
+<p>De la segunda, \(\lambda=\tfrac12\); de la tercera, \(\mu=1\). Pero en la primera: \(1+\tfrac12=\tfrac32\neq1\).</p>
+<p>El sistema es <strong>incompatible</strong>. Como las rectas no son paralelas y no se cortan, <strong>se cruzan</strong>.</p>
+<h2>5. Perpendiculares</h2>
+<p>\[ r:\begin{cases} x=\lambda\\ y=\lambda\\ z=1 \end{cases} \qquad\qquad s:\begin{cases} x=\mu\\ y=2-\mu\\ z=-1+2\mu \end{cases} \]</p>
+<p><strong>Vectores directores:</strong> \(\vec{u}=(1,1,0)\) y \(\vec{v}=(1,-1,2)\). No son proporcionales.</p>
+<p><strong>Igualamos las coordenadas:</strong></p>
+<p>\[ \begin{cases} \lambda=\mu\\ \lambda=2-\mu\\ 1=-1+2\mu \end{cases} \]</p>
+<p>De las dos primeras, \(\mu=1\) y \(\lambda=1\). En la tercera: \(1=-1+2=1\). ✓ Son <strong>secantes</strong> en \(R=(1,1,1)\).</p>
+<p><strong>¿Son perpendiculares?</strong> Calculamos el producto escalar de los vectores directores:</p>
+<p>\[ \vec{u}\cdot\vec{v}=1\cdot1+1\cdot(-1)+0\cdot2=0 \]</p>
+<p>Como \(\vec{u}\cdot\vec{v}=0\), las rectas son <strong>secantes perpendiculares</strong>.</p>
+</div>
+<p><br /></p>
+<div style="border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;">
+<p style="margin: 0 0 8px 0;"><strong style="color: #c62828;">Idea clave</strong></p>
+<div style="text-align: center;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 280" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;" role="img" aria-label="Diagrama de decisión para la posición relativa de dos rectas"> <defs> <marker id="dcFlecha" markerwidth="10" markerheight="8" refx="9" refy="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#555555"></path></marker> </defs> <!-- Conexiones --> <g stroke="#555555" stroke-width="1.8" fill="none" marker-end="url(#dcFlecha)"> <line x1="270" y1="57" x2="152" y2="106"></line> <line x1="330" y1="57" x2="448" y2="106"></line> <line x1="125" y1="152" x2="82" y2="208"></line> <line x1="175" y1="152" x2="218" y2="208"></line> <line x1="425" y1="152" x2="382" y2="208"></line> <line x1="475" y1="152" x2="518" y2="208"></line> </g> <!-- Etiquetas Sí / No --> <g font-family="Georgia, serif" font-size="15" font-weight="bold"> <text x="196" y="76" fill="#c62828">No</text> <text x="388" y="76" fill="#2e9e1f">Sí</text> <text x="88" y="184" fill="#2e9e1f">Sí</text> <text x="196" y="184" fill="#c62828">No</text> <text x="388" y="184" fill="#2e9e1f">Sí</text> <text x="496" y="184" fill="#c62828">No</text> </g> <!-- Decisiones --> <g font-family="Georgia, serif" font-size="14" fill="#000000" text-anchor="middle"> <rect x="150" y="12" width="300" height="45" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="300" y="30">¿Los vectores directores</text> <text x="300" y="47">son proporcionales?</text> <rect x="40" y="108" width="220" height="45" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="150" y="126">Se resuelve el sistema con λ y μ:</text> <text x="150" y="143">¿es compatible?</text> <rect x="340" y="108" width="220" height="45" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="450" y="126">¿El punto P de r</text> <text x="450" y="143">pertenece a s?</text> </g> <!-- Resultados --> <g font-family="Georgia, serif" text-anchor="middle" fill="#000000"> <rect x="20" y="210" width="120" height="52" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"></rect> <text x="80" y="232" font-size="16" font-weight="bold">Secantes</text> <text x="80" y="251" font-size="12">un punto</text> <rect x="160" y="210" width="120" height="52" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"></rect> <text x="220" y="232" font-size="16" font-weight="bold">Se cruzan</text> <text x="220" y="251" font-size="12">ningún punto</text> <rect x="320" y="210" width="120" height="52" rx="8" fill="#dcfce7" stroke="#2e9e1f" stroke-width="2"></rect> <text x="380" y="232" font-size="16" font-weight="bold">Coincidentes</text> <text x="380" y="251" font-size="12">todos los puntos</text> <rect x="460" y="210" width="120" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"></rect> <text x="520" y="232" font-size="16" font-weight="bold">Paralelas</text> <text x="520" y="251" font-size="12">ningún punto</text> </g> </svg></div>
+<p style="margin: 8px 0 0 0;">Si las rectas son secantes y además \(\vec{u}\cdot\vec{v}=0\), son <strong>perpendiculares</strong>.</p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mw03brzv-bduf2hnqe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><iframe width=\"420\" height=\"236\" style=\"border: 0; overflow: hidden;\" src=\"https://mediateca.educa.madrid.org/video/cdxjr4o5mosqoz8r/fs\" frameborder=\"0\" scrolling=\"no\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p>Dos rectas \\(r\\) y \\(s\\) en \\(\\mathbb{R}^3\\) pueden estar en cuatro posiciones: <strong>secantes</strong> (se cortan en un punto), <strong>coincidentes</strong> (son la misma recta), <strong>paralelas</strong> (misma dirección y sin puntos comunes) o <strong>se cruzan</strong> (no son paralelas y tampoco se cortan; solo es posible en \\(\\mathbb{R}^3\\)).</p>\n<div style=\"text-align: center; margin-bottom: 15px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 175\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;\" role=\"img\" aria-label=\"Cuatro posiciones de dos rectas: secantes, coincidentes, paralelas y que se cruzan\"> <!-- Secantes --> <g transform=\"translate(0,0)\"> <line x1=\"15\" y1=\"120\" x2=\"135\" y2=\"40\" stroke=\"#d62828\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <line x1=\"20\" y1=\"40\" x2=\"130\" y2=\"125\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <circle cx=\"73\" cy=\"81\" r=\"4.5\" fill=\"#000000\"></circle> <text x=\"138\" y=\"36\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#d62828\">r</text> <text x=\"6\" y=\"36\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#1d4ed8\">s</text> <text x=\"75\" y=\"162\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Secantes</text> </g> <!-- Coincidentes --> <g transform=\"translate(150,0)\"> <line x1=\"15\" y1=\"115\" x2=\"135\" y2=\"45\" stroke=\"#d62828\" stroke-width=\"6\" stroke-linecap=\"round\"></line> <line x1=\"15\" y1=\"115\" x2=\"135\" y2=\"45\" stroke=\"#1d4ed8\" stroke-width=\"2\" stroke-dasharray=\"6,5\"></line> <text x=\"75\" y=\"34\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#000000\">r = s</text> <text x=\"75\" y=\"162\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Coincidentes</text> </g> <!-- Paralelas --> <g transform=\"translate(300,0)\"> <line x1=\"15\" y1=\"100\" x2=\"135\" y2=\"50\" stroke=\"#d62828\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <line x1=\"15\" y1=\"130\" x2=\"135\" y2=\"80\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <text x=\"138\" y=\"50\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#d62828\">r</text> <text x=\"138\" y=\"84\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#1d4ed8\">s</text> <text x=\"75\" y=\"162\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Paralelas</text> </g> <!-- Se cruzan --> <g transform=\"translate(450,0)\"> <line x1=\"20\" y1=\"50\" x2=\"68\" y2=\"80.5\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <line x1=\"82\" y1=\"89.5\" x2=\"130\" y2=\"120\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <line x1=\"15\" y1=\"110\" x2=\"135\" y2=\"60\" stroke=\"#d62828\" stroke-width=\"3\" stroke-linecap=\"round\"></line> <text x=\"138\" y=\"58\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#d62828\">r</text> <text x=\"132\" y=\"132\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#1d4ed8\">s</text> <text x=\"75\" y=\"162\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Se cruzan</text> </g> </svg></div>\n<h3>Método</h3>\n<p>Escribimos las dos rectas en forma paramétrica:</p>\n<p>\\[ r:\\;(x,y,z)=P+\\lambda\\,\\vec{u} \\qquad\\qquad s:\\;(x,y,z)=Q+\\mu\\,\\vec{v} \\]</p>\n<div style=\"border: 1px solid #333; border-radius: 6px; padding: 8px 14px; margin: 10px 0;\">\n<p style=\"margin: 0;\"><strong>Importante:</strong> hay que usar <strong>distintos parámetros</strong> (\\(\\lambda\\) y \\(\\mu\\)) para las dos rectas, porque el punto donde se cortan, si existe, no tiene por qué corresponder al mismo valor del parámetro en ambas.</p>\n</div>\n<p><strong>Paso 1.</strong> Comparamos los vectores directores \\(\\vec{u}\\) y \\(\\vec{v}\\): ¿son proporcionales?</p>\n<ul>\n<li><strong>No proporcionales:</strong> las rectas son secantes o se cruzan. Igualamos las coordenadas de \\(r\\) y \\(s\\): obtenemos un sistema de 3 ecuaciones con 2 incógnitas, \\(\\lambda\\) y \\(\\mu\\).</li>\n<li><strong>Proporcionales</strong> (\\(\\vec{u}=k\\,\\vec{v}\\)): las rectas son paralelas o coincidentes. Comprobamos si el punto \\(P\\) pertenece a \\(s\\).</li>\n</ul>\n<table style=\"border-collapse: collapse; margin: 10px auto; text-align: center;\">\n<tbody>\n<tr style=\"background: #f1f1f1;\">\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Vectores directores</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Comprobación</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Posición</th>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">No proporcionales</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Sistema compatible (solución única)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Secantes</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">No proporcionales</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Sistema incompatible</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Se cruzan</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Proporcionales</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(P\\in s\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Coincidentes</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Proporcionales</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(P\\notin s\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Paralelas</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Caso particular:</strong> dos rectas secantes son <strong>perpendiculares</strong> si además \\(\\vec{u}\\cdot\\vec{v}=0\\).</p>\n<h3>Ejemplos</h3>\n<div class=\"exe-fx exe-tabs\">\n<h2>1. Secantes</h2>\n<p>\\[ r:\\begin{cases} x=1+\\lambda\\\\ y=2+\\lambda\\\\ z=\\lambda \\end{cases} \\qquad\\qquad s:\\begin{cases} x=1+\\mu\\\\ y=3\\\\ z=2-\\mu \\end{cases} \\]</p>\n<p><strong>Vectores directores:</strong> \\(\\vec{u}=(1,1,1)\\) y \\(\\vec{v}=(1,0,-1)\\). No son proporcionales (por ejemplo, la segunda componente de \\(\\vec{v}\\) es 0 y la de \\(\\vec{u}\\) no).</p>\n<p><strong>Igualamos las coordenadas:</strong></p>\n<p>\\[ \\begin{cases} 1+\\lambda=1+\\mu\\\\ 2+\\lambda=3\\\\ \\lambda=2-\\mu \\end{cases} \\]</p>\n<p>De la segunda, \\(\\lambda=1\\). De la primera, \\(\\mu=\\lambda=1\\). En la tercera: \\(1=2-1\\). ✓</p>\n<p>El sistema es <strong>compatible</strong> con solución única, luego las rectas son <strong>secantes</strong>. El punto de corte es el valor \\(\\lambda=1\\) en \\(r\\):</p>\n<p>\\[ R=(2,3,1) \\]</p>\n<p><em>Comprobación:</em> con \\(\\mu=1\\) en \\(s\\) se obtiene también \\((2,3,1)\\). ✓</p>\n<h2>2. Coincidentes</h2>\n<p>\\[ r:\\;(x,y,z)=(1,2,3)+\\lambda(1,-1,2) \\qquad\\qquad s:\\;(x,y,z)=(2,1,5)+\\mu(-2,2,-4) \\]</p>\n<p><strong>Vectores directores:</strong> \\(\\vec{v}=(-2,2,-4)=-2\\,(1,-1,2)=-2\\,\\vec{u}\\). Son proporcionales.</p>\n<p><strong>¿\\(P=(1,2,3)\\in s\\)?</strong> Lo sustituimos en las ecuaciones de \\(s\\):</p>\n<p>\\[ \\begin{cases} 1=2-2\\mu\\\\ 2=1+2\\mu\\\\ 3=5-4\\mu \\end{cases} \\qquad\\Rightarrow\\qquad \\mu=\\tfrac12,\\quad \\mu=\\tfrac12,\\quad \\mu=\\tfrac12 \\]</p>\n<p>Las tres ecuaciones dan el mismo valor de \\(\\mu\\), luego \\(P\\in s\\). Las rectas tienen la misma dirección y comparten un punto: son <strong>coincidentes</strong>.</p>\n<h2>3. Paralelas</h2>\n<p>\\[ r:\\begin{cases} x=1-\\lambda\\\\ y=2+\\lambda\\\\ z=3-\\lambda \\end{cases} \\qquad\\qquad s:\\begin{cases} x=1+2\\mu\\\\ y=-2\\mu\\\\ z=3+2\\mu \\end{cases} \\]</p>\n<p><strong>Vectores directores:</strong> \\(\\vec{u}=(-1,1,-1)\\) y \\(\\vec{v}=(2,-2,2)=-2\\,\\vec{u}\\). Son proporcionales.</p>\n<p><strong>¿\\(P=(1,2,3)\\in s\\)?</strong> Lo sustituimos en las ecuaciones de \\(s\\):</p>\n<p>\\[ \\begin{cases} 1=1+2\\mu\\\\ 2=-2\\mu\\\\ 3=3+2\\mu \\end{cases} \\qquad\\Rightarrow\\qquad \\mu=0,\\quad \\mu=-1,\\quad \\mu=0 \\]</p>\n<p>No existe ningún valor de \\(\\mu\\) que cumpla las tres ecuaciones a la vez, luego \\(P\\notin s\\). Las rectas tienen la misma dirección y ningún punto común: son <strong>paralelas</strong>.</p>\n<h2>4. Se cruzan</h2>\n<p>\\[ r:\\begin{cases} x=1+\\lambda\\\\ y=2\\lambda\\\\ z=1 \\end{cases} \\qquad\\qquad s:\\begin{cases} x=\\mu\\\\ y=1\\\\ z=\\mu \\end{cases} \\]</p>\n<p><strong>Vectores directores:</strong> \\(\\vec{u}=(1,2,0)\\) y \\(\\vec{v}=(1,0,1)\\). No son proporcionales.</p>\n<p><strong>Igualamos las coordenadas:</strong></p>\n<p>\\[ \\begin{cases} 1+\\lambda=\\mu\\\\ 2\\lambda=1\\\\ 1=\\mu \\end{cases} \\]</p>\n<p>De la segunda, \\(\\lambda=\\tfrac12\\); de la tercera, \\(\\mu=1\\). Pero en la primera: \\(1+\\tfrac12=\\tfrac32\\neq1\\).</p>\n<p>El sistema es <strong>incompatible</strong>. Como las rectas no son paralelas y no se cortan, <strong>se cruzan</strong>.</p>\n<h2>5. Perpendiculares</h2>\n<p>\\[ r:\\begin{cases} x=\\lambda\\\\ y=\\lambda\\\\ z=1 \\end{cases} \\qquad\\qquad s:\\begin{cases} x=\\mu\\\\ y=2-\\mu\\\\ z=-1+2\\mu \\end{cases} \\]</p>\n<p><strong>Vectores directores:</strong> \\(\\vec{u}=(1,1,0)\\) y \\(\\vec{v}=(1,-1,2)\\). No son proporcionales.</p>\n<p><strong>Igualamos las coordenadas:</strong></p>\n<p>\\[ \\begin{cases} \\lambda=\\mu\\\\ \\lambda=2-\\mu\\\\ 1=-1+2\\mu \\end{cases} \\]</p>\n<p>De las dos primeras, \\(\\mu=1\\) y \\(\\lambda=1\\). En la tercera: \\(1=-1+2=1\\). ✓ Son <strong>secantes</strong> en \\(R=(1,1,1)\\).</p>\n<p><strong>¿Son perpendiculares?</strong> Calculamos el producto escalar de los vectores directores:</p>\n<p>\\[ \\vec{u}\\cdot\\vec{v}=1\\cdot1+1\\cdot(-1)+0\\cdot2=0 \\]</p>\n<p>Como \\(\\vec{u}\\cdot\\vec{v}=0\\), las rectas son <strong>secantes perpendiculares</strong>.</p>\n</div>\n<p><br /></p>\n<div style=\"border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;\">\n<p style=\"margin: 0 0 8px 0;\"><strong style=\"color: #c62828;\">Idea clave</strong></p>\n<div style=\"text-align: center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 280\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;\" role=\"img\" aria-label=\"Diagrama de decisión para la posición relativa de dos rectas\"> <defs> <marker id=\"dcFlecha\" markerwidth=\"10\" markerheight=\"8\" refx=\"9\" refy=\"4\" orient=\"auto\"><path d=\"M0,0 L10,4 L0,8 Z\" fill=\"#555555\"></path></marker> </defs> <!-- Conexiones --> <g stroke=\"#555555\" stroke-width=\"1.8\" fill=\"none\" marker-end=\"url(#dcFlecha)\"> <line x1=\"270\" y1=\"57\" x2=\"152\" y2=\"106\"></line> <line x1=\"330\" y1=\"57\" x2=\"448\" y2=\"106\"></line> <line x1=\"125\" y1=\"152\" x2=\"82\" y2=\"208\"></line> <line x1=\"175\" y1=\"152\" x2=\"218\" y2=\"208\"></line> <line x1=\"425\" y1=\"152\" x2=\"382\" y2=\"208\"></line> <line x1=\"475\" y1=\"152\" x2=\"518\" y2=\"208\"></line> </g> <!-- Etiquetas Sí / No --> <g font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\"> <text x=\"196\" y=\"76\" fill=\"#c62828\">No</text> <text x=\"388\" y=\"76\" fill=\"#2e9e1f\">Sí</text> <text x=\"88\" y=\"184\" fill=\"#2e9e1f\">Sí</text> <text x=\"196\" y=\"184\" fill=\"#c62828\">No</text> <text x=\"388\" y=\"184\" fill=\"#2e9e1f\">Sí</text> <text x=\"496\" y=\"184\" fill=\"#c62828\">No</text> </g> <!-- Decisiones --> <g font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\" text-anchor=\"middle\"> <rect x=\"150\" y=\"12\" width=\"300\" height=\"45\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"300\" y=\"30\">¿Los vectores directores</text> <text x=\"300\" y=\"47\">son proporcionales?</text> <rect x=\"40\" y=\"108\" width=\"220\" height=\"45\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"150\" y=\"126\">Se resuelve el sistema con λ y μ:</text> <text x=\"150\" y=\"143\">¿es compatible?</text> <rect x=\"340\" y=\"108\" width=\"220\" height=\"45\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"450\" y=\"126\">¿El punto P de r</text> <text x=\"450\" y=\"143\">pertenece a s?</text> </g> <!-- Resultados --> <g font-family=\"Georgia, serif\" text-anchor=\"middle\" fill=\"#000000\"> <rect x=\"20\" y=\"210\" width=\"120\" height=\"52\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></rect> <text x=\"80\" y=\"232\" font-size=\"16\" font-weight=\"bold\">Secantes</text> <text x=\"80\" y=\"251\" font-size=\"12\">un punto</text> <rect x=\"160\" y=\"210\" width=\"120\" height=\"52\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"></rect> <text x=\"220\" y=\"232\" font-size=\"16\" font-weight=\"bold\">Se cruzan</text> <text x=\"220\" y=\"251\" font-size=\"12\">ningún punto</text> <rect x=\"320\" y=\"210\" width=\"120\" height=\"52\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#2e9e1f\" stroke-width=\"2\"></rect> <text x=\"380\" y=\"232\" font-size=\"16\" font-weight=\"bold\">Coincidentes</text> <text x=\"380\" y=\"251\" font-size=\"12\">todos los puntos</text> <rect x=\"460\" y=\"210\" width=\"120\" height=\"52\" rx=\"8\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"></rect> <text x=\"520\" y=\"232\" font-size=\"16\" font-weight=\"bold\">Paralelas</text> <text x=\"520\" y=\"251\" font-size=\"12\">ningún punto</text> </g> </svg></div>\n<p style=\"margin: 8px 0 0 0;\">Si las rectas son secantes y además \\(\\vec{u}\\cdot\\vec{v}=0\\), son <strong>perpendiculares</strong>.</p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+      <odeBlockId>block-mwu68ho4-vtoicbaoi</odeBlockId>
+      <blockName>Practica: posición relativa de dos rectas</blockName>
+      <iconName>udl_sup_escribe</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+          <odeBlockId>block-mwu68ho4-vtoicbaoi</odeBlockId>
+          <odeIdeviceId>idevice-1795493103986-xq5x3t827</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estudia la posición relativa de las rectas \(r\) y \(s\) en cada ejercicio. Justifica tu respuesta mediante cálculos.</p>
+<p>Si las rectas son secantes, determina el punto de corte e indica si son perpendiculares.</p>
+<p><strong>Recuerda:</strong> utiliza parámetros diferentes, \(\lambda\) y \(\mu\), para las dos rectas.</p>
+<ol>
+<li>
+<p><strong>Ejercicio 1. Dos rectas paramétricas</strong></p>
+<p>\[ r:\begin{cases} x=1+\lambda\\ y=\lambda\\ z=2+\lambda \end{cases} \qquad s:\begin{cases} x=2\\ y=3-2\mu\\ z=1+2\mu \end{cases} \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Vectores directores:</strong></p>
+<p>\[ \vec u=(1,1,1),\qquad \vec v=(0,-2,2) \]</p>
+<p>No son proporcionales.</p>
+<p><strong>2. Igualamos coordenadas:</strong></p>
+<p>\[ \begin{cases} 1+\lambda=2\\ \lambda=3-2\mu\\ 2+\lambda=1+2\mu \end{cases} \]</p>
+<p>De la primera ecuación:</p>
+<p>\[\lambda=1\]</p>
+<p>De la segunda:</p>
+<p>\[1=3-2\mu\Rightarrow\mu=1\]</p>
+<p>Comprobamos la tercera:</p>
+<p>\[2+1=1+2(1)\Rightarrow 3=3\]</p>
+<p>Las rectas son <strong>secantes</strong>.</p>
+<p><strong>Punto de corte:</strong></p>
+<p>\[P=(2,1,3)\]</p>
+<p>Comprobamos si son perpendiculares:</p>
+<p>\[ \vec u\cdot\vec v =1\cdot0+1(-2)+1\cdot2=0 \]</p>
+<p><strong>Conclusión:</strong> son secantes perpendiculares.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 2. Dos rectas vectoriales</strong></p>
+<p>\[ r:\ (x,y,z)=(1,2,0)+\lambda(2,-1,3) \]</p>
+<p>\[ s:\ (x,y,z)=(0,1,1)+\mu(-4,2,-6) \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Comparamos los vectores directores:</strong></p>
+<p>\[ \vec u=(2,-1,3),\qquad \vec v=(-4,2,-6) \]</p>
+<p>\[\vec v=-2\vec u\]</p>
+<p>Son proporcionales. Las rectas son paralelas o coincidentes.</p>
+<p><strong>2. Comprobamos si \(P=(1,2,0)\) pertenece a \(s\):</strong></p>
+<p>\[ \begin{cases} 1=-4\mu\\ 2=1+2\mu\\ 0=1-6\mu \end{cases} \]</p>
+<p>De la primera:</p>
+<p>\[\mu=-\frac14\]</p>
+<p>De la segunda:</p>
+<p>\[\mu=\frac12\]</p>
+<p>No existe un valor común de \(\mu\).</p>
+<p><strong>Conclusión:</strong> las rectas son <strong>paralelas distintas</strong>.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 3. Recta continua y recta vectorial</strong></p>
+<p>\[ r:\ \frac{x-1}{2} =\frac{y+1}{-1} =\frac{z-2}{3} \]</p>
+<p>\[ s:\ (x,y,z)=(3,-2,5)+\mu(-4,2,-6) \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Obtenemos los vectores directores:</strong></p>
+<p>\[ \vec u=(2,-1,3),\qquad \vec v=(-4,2,-6) \]</p>
+<p>\[\vec v=-2\vec u\]</p>
+<p>Son proporcionales.</p>
+<p><strong>2. Comprobamos si el punto \(Q=(3,-2,5)\) pertenece a \(r\):</strong></p>
+<p>Parametrizamos \(r\):</p>
+<p>\[ \begin{cases} x=1+2\lambda\\ y=-1-\lambda\\ z=2+3\lambda \end{cases} \]</p>
+<p>Sustituimos \(Q\):</p>
+<p>\[ \begin{cases} 3=1+2\lambda\\ -2=-1-\lambda\\ 5=2+3\lambda \end{cases} \]</p>
+<p>Las tres ecuaciones dan:</p>
+<p>\[\lambda=1\]</p>
+<p>Por tanto, \(Q\in r\).</p>
+<p><strong>Conclusión:</strong> las rectas son <strong>coincidentes</strong>.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 4. Dos rectas que no se cortan</strong></p>
+<p>\[ r:\begin{cases} x=\lambda\\ y=1+\lambda\\ z=0 \end{cases} \qquad s:\begin{cases} x=1+\mu\\ y=2\\ z=1+\mu \end{cases} \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Vectores directores:</strong></p>
+<p>\[ \vec u=(1,1,0),\qquad \vec v=(1,0,1) \]</p>
+<p>No son proporcionales.</p>
+<p><strong>2. Igualamos las coordenadas:</strong></p>
+<p>\[ \begin{cases} \lambda=1+\mu\\ 1+\lambda=2\\ 0=1+\mu \end{cases} \]</p>
+<p>De la segunda ecuación:</p>
+<p>\[\lambda=1\]</p>
+<p>De la tercera:</p>
+<p>\[\mu=-1\]</p>
+<p>Comprobamos la primera:</p>
+<p>\[1=1+(-1)\Rightarrow 1=0\]</p>
+<p>La igualdad es imposible.</p>
+<p><strong>Conclusión:</strong> las rectas <strong>se cruzan</strong>, ya que no son paralelas y no tienen ningún punto común.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 5. Recta definida por dos puntos</strong></p>
+<p>La recta \(r\) pasa por los puntos:</p>
+<p>\[ A=(0,1,2),\qquad B=(2,1,2) \]</p>
+<p>La recta \(s\) tiene ecuación:</p>
+<p>\[ s:\ (x,y,z)=(1,0,1)+\mu(0,1,1) \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Obtenemos el vector director de \(r\):</strong></p>
+<p>\[ \vec u=\overrightarrow{AB}=(2,0,0) \]</p>
+<p>Las ecuaciones paramétricas de \(r\) son:</p>
+<p>\[ r:\begin{cases} x=2\lambda\\ y=1\\ z=2 \end{cases} \]</p>
+<p>Las de \(s\):</p>
+<p>\[ s:\begin{cases} x=1\\ y=\mu\\ z=1+\mu \end{cases} \]</p>
+<p><strong>2. Igualamos coordenadas:</strong></p>
+<p>\[ \begin{cases} 2\lambda=1\\ 1=\mu\\ 2=1+\mu \end{cases} \]</p>
+<p>Obtenemos:</p>
+<p>\[\lambda=\frac12,\qquad\mu=1\]</p>
+<p>La tercera ecuación se cumple.</p>
+<p>Las rectas son <strong>secantes</strong> en:</p>
+<p>\[P=(1,1,2)\]</p>
+<p><strong>3. Perpendicularidad:</strong></p>
+<p>\[ \vec u\cdot\vec v =(2,0,0)\cdot(0,1,1)=0 \]</p>
+<p><strong>Conclusión:</strong> son secantes perpendiculares.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 6. Recta definida como intersección de dos planos</strong></p>
+<p>\[ r:\begin{cases} x+y=3\\ z-y=1 \end{cases} \]</p>
+<p>\[ s:\ (x,y,z)=(1,1,3)+\mu(1,0,-1) \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Parametrizamos \(r\):</strong></p>
+<p>Elegimos \(y=\lambda\).</p>
+<p>Entonces:</p>
+<p>\[ x=3-\lambda,\qquad y=\lambda,\qquad z=1+\lambda \]</p>
+<p>Su vector director es:</p>
+<p>\[\vec u=(-1,1,1)\]</p>
+<p>El vector director de \(s\) es:</p>
+<p>\[\vec v=(1,0,-1)\]</p>
+<p>No son proporcionales.</p>
+<p><strong>2. Igualamos coordenadas:</strong></p>
+<p>\[ \begin{cases} 3-\lambda=1+\mu\\ \lambda=1\\ 1+\lambda=3-\mu \end{cases} \]</p>
+<p>De la segunda:</p>
+<p>\[\lambda=1\]</p>
+<p>De la primera:</p>
+<p>\[2=1+\mu\Rightarrow\mu=1\]</p>
+<p>La tercera queda:</p>
+<p>\[2=3-1\]</p>
+<p>Por tanto, son <strong>secantes</strong>.</p>
+<p><strong>Punto de corte:</strong></p>
+<p>\[P=(2,1,2)\]</p>
+<p>Además:</p>
+<p>\[ \vec u\cdot\vec v =(-1)(1)+1(0)+1(-1)=-2 \]</p>
+<p>No son perpendiculares.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 7. Recta continua y recta como intersección de planos</strong></p>
+<p>\[ r:\begin{cases} x=2+\lambda\\ y=1\\ z=-1+2\lambda \end{cases} \]</p>
+<p>\[ s:\begin{cases} x-z=1\\ y+z=2 \end{cases} \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Parametrizamos la segunda recta.</strong></p>
+<p>Elegimos \(z=\mu\).</p>
+<p>\[ s:\begin{cases} x=1+\mu\\ y=2-\mu\\ z=\mu \end{cases} \]</p>
+<p>Los vectores directores son:</p>
+<p>\[ \vec u=(1,0,2),\qquad \vec v=(1,-1,1) \]</p>
+<p>No son proporcionales.</p>
+<p><strong>2. Igualamos coordenadas:</strong></p>
+<p>\[ \begin{cases} 2+\lambda=1+\mu\\ 1=2-\mu\\ -1+2\lambda=\mu \end{cases} \]</p>
+<p>De la segunda:</p>
+<p>\[\mu=1\]</p>
+<p>De la primera:</p>
+<p>\[2+\lambda=2\Rightarrow\lambda=0\]</p>
+<p>Comprobamos la tercera:</p>
+<p>\[-1+2(0)=1\Rightarrow -1=1\]</p>
+<p>El sistema es incompatible.</p>
+<p><strong>Conclusión:</strong> las rectas <strong>se cruzan</strong>.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 8. Dos rectas como intersección de planos</strong></p>
+<p>\[ r:\begin{cases} x+y=2\\ z-x=1 \end{cases} \]</p>
+<p>\[ s:\begin{cases} x+y=2\\ y+z=3 \end{cases} \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Parametrizamos \(r\):</strong></p>
+<p>Tomamos \(x=\lambda\).</p>
+<p>\[ r:\begin{cases} x=\lambda\\ y=2-\lambda\\ z=1+\lambda \end{cases} \]</p>
+<p>Por tanto:</p>
+<p>\[ \vec u=(1,-1,1) \]</p>
+<p><strong>2. Parametrizamos \(s\):</strong></p>
+<p>Tomamos \(y=\mu\).</p>
+<p>\[ s:\begin{cases} x=2-\mu\\ y=\mu\\ z=3-\mu \end{cases} \]</p>
+<p>Su vector director es:</p>
+<p>\[ \vec v=(-1,1,-1)=-\vec u \]</p>
+<p>Los vectores directores son proporcionales.</p>
+<p><strong>3. Comprobamos un punto común:</strong></p>
+<p>Para \(\lambda=0\), en \(r\) obtenemos:</p>
+<p>\[P=(0,2,1)\]</p>
+<p>Sustituimos en las ecuaciones de \(s\):</p>
+<p>\[ \begin{cases} 0+2=2\\ 2+1=3 \end{cases} \]</p>
+<p>Las dos ecuaciones se cumplen.</p>
+<p><strong>Conclusión:</strong> las rectas <strong>coinciden</strong>.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 9. Recta vectorial y recta continua</strong></p>
+<p>\[ r:\ (x,y,z)=(2,-1,0)+\lambda(1,2,1) \]</p>
+<p>\[ s:\ \frac{x-4}{-1} =\frac{y-3}{1} =\frac{z-2}{2} \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Vectores directores:</strong></p>
+<p>\[ \vec u=(1,2,1),\qquad \vec v=(-1,1,2) \]</p>
+<p>No son proporcionales.</p>
+<p><strong>2. Parametrizamos \(s\):</strong></p>
+<p>\[ s:\begin{cases} x=4-\mu\\ y=3+\mu\\ z=2+2\mu \end{cases} \]</p>
+<p>Igualamos coordenadas:</p>
+<p>\[ \begin{cases} 2+\lambda=4-\mu\\ -1+2\lambda=3+\mu\\ \lambda=2+2\mu \end{cases} \]</p>
+<p>De la primera:</p>
+<p>\[\lambda+\mu=2\]</p>
+<p>De la segunda:</p>
+<p>\[2\lambda-\mu=4\]</p>
+<p>Sumando ambas:</p>
+<p>\[3\lambda=6\Rightarrow\lambda=2\]</p>
+<p>Entonces:</p>
+<p>\[\mu=0\]</p>
+<p>Comprobamos la tercera:</p>
+<p>\[2=2+2(0)\]</p>
+<p>Las rectas son <strong>secantes</strong>.</p>
+<p><strong>Punto de corte:</strong></p>
+<p>\[P=(4,3,2)\]</p>
+<p>El producto escalar de sus vectores es:</p>
+<p>\[ \vec u\cdot\vec v =-1+2+2=3\ne0 \]</p>
+<p>No son perpendiculares.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 10. Dos rectas en formas diferentes</strong></p>
+<p>\[ r:\ \frac{x}{1} =\frac{y-1}{2} =\frac{z+1}{-1} \]</p>
+<p>\[ s:\ (x,y,z)=(2,5,-2)+\mu(2,4,-2) \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Vectores directores:</strong></p>
+<p>\[ \vec u=(1,2,-1),\qquad \vec v=(2,4,-2) \]</p>
+<p>\[\vec v=2\vec u\]</p>
+<p>Las rectas son paralelas o coincidentes.</p>
+<p><strong>2. Comprobamos si \(Q=(2,5,-2)\) pertenece a \(r\):</strong></p>
+<p>Parametrizamos la recta \(r\):</p>
+<p>\[ r:\begin{cases} x=\lambda\\ y=1+2\lambda\\ z=-1-\lambda \end{cases} \]</p>
+<p>Sustituimos \(Q\):</p>
+<p>\[ \begin{cases} 2=\lambda\\ 5=1+2\lambda\\ -2=-1-\lambda \end{cases} \]</p>
+<p>De la primera y segunda:</p>
+<p>\[\lambda=2\]</p>
+<p>Pero en la tercera:</p>
+<p>\[-2=-1-2=-3\]</p>
+<p>La igualdad es falsa.</p>
+<p>Por tanto, \(Q\notin r\).</p>
+<p><strong>Conclusión:</strong> las rectas son <strong>paralelas distintas</strong>.</p>
+</details></li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795493103986-xq5x3t827","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estudia la posición relativa de las rectas \\(r\\) y \\(s\\) en cada ejercicio. Justifica tu respuesta mediante cálculos.</p>\n<p>Si las rectas son secantes, determina el punto de corte e indica si son perpendiculares.</p>\n<p><strong>Recuerda:</strong> utiliza parámetros diferentes, \\(\\lambda\\) y \\(\\mu\\), para las dos rectas.</p>\n<ol>\n<li>\n<p><strong>Ejercicio 1. Dos rectas paramétricas</strong></p>\n<p>\\[ r:\\begin{cases} x=1+\\lambda\\\\ y=\\lambda\\\\ z=2+\\lambda \\end{cases} \\qquad s:\\begin{cases} x=2\\\\ y=3-2\\mu\\\\ z=1+2\\mu \\end{cases} \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Vectores directores:</strong></p>\n<p>\\[ \\vec u=(1,1,1),\\qquad \\vec v=(0,-2,2) \\]</p>\n<p>No son proporcionales.</p>\n<p><strong>2. Igualamos coordenadas:</strong></p>\n<p>\\[ \\begin{cases} 1+\\lambda=2\\\\ \\lambda=3-2\\mu\\\\ 2+\\lambda=1+2\\mu \\end{cases} \\]</p>\n<p>De la primera ecuación:</p>\n<p>\\[\\lambda=1\\]</p>\n<p>De la segunda:</p>\n<p>\\[1=3-2\\mu\\Rightarrow\\mu=1\\]</p>\n<p>Comprobamos la tercera:</p>\n<p>\\[2+1=1+2(1)\\Rightarrow 3=3\\]</p>\n<p>Las rectas son <strong>secantes</strong>.</p>\n<p><strong>Punto de corte:</strong></p>\n<p>\\[P=(2,1,3)\\]</p>\n<p>Comprobamos si son perpendiculares:</p>\n<p>\\[ \\vec u\\cdot\\vec v =1\\cdot0+1(-2)+1\\cdot2=0 \\]</p>\n<p><strong>Conclusión:</strong> son secantes perpendiculares.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 2. Dos rectas vectoriales</strong></p>\n<p>\\[ r:\\ (x,y,z)=(1,2,0)+\\lambda(2,-1,3) \\]</p>\n<p>\\[ s:\\ (x,y,z)=(0,1,1)+\\mu(-4,2,-6) \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Comparamos los vectores directores:</strong></p>\n<p>\\[ \\vec u=(2,-1,3),\\qquad \\vec v=(-4,2,-6) \\]</p>\n<p>\\[\\vec v=-2\\vec u\\]</p>\n<p>Son proporcionales. Las rectas son paralelas o coincidentes.</p>\n<p><strong>2. Comprobamos si \\(P=(1,2,0)\\) pertenece a \\(s\\):</strong></p>\n<p>\\[ \\begin{cases} 1=-4\\mu\\\\ 2=1+2\\mu\\\\ 0=1-6\\mu \\end{cases} \\]</p>\n<p>De la primera:</p>\n<p>\\[\\mu=-\\frac14\\]</p>\n<p>De la segunda:</p>\n<p>\\[\\mu=\\frac12\\]</p>\n<p>No existe un valor común de \\(\\mu\\).</p>\n<p><strong>Conclusión:</strong> las rectas son <strong>paralelas distintas</strong>.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 3. Recta continua y recta vectorial</strong></p>\n<p>\\[ r:\\ \\frac{x-1}{2} =\\frac{y+1}{-1} =\\frac{z-2}{3} \\]</p>\n<p>\\[ s:\\ (x,y,z)=(3,-2,5)+\\mu(-4,2,-6) \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Obtenemos los vectores directores:</strong></p>\n<p>\\[ \\vec u=(2,-1,3),\\qquad \\vec v=(-4,2,-6) \\]</p>\n<p>\\[\\vec v=-2\\vec u\\]</p>\n<p>Son proporcionales.</p>\n<p><strong>2. Comprobamos si el punto \\(Q=(3,-2,5)\\) pertenece a \\(r\\):</strong></p>\n<p>Parametrizamos \\(r\\):</p>\n<p>\\[ \\begin{cases} x=1+2\\lambda\\\\ y=-1-\\lambda\\\\ z=2+3\\lambda \\end{cases} \\]</p>\n<p>Sustituimos \\(Q\\):</p>\n<p>\\[ \\begin{cases} 3=1+2\\lambda\\\\ -2=-1-\\lambda\\\\ 5=2+3\\lambda \\end{cases} \\]</p>\n<p>Las tres ecuaciones dan:</p>\n<p>\\[\\lambda=1\\]</p>\n<p>Por tanto, \\(Q\\in r\\).</p>\n<p><strong>Conclusión:</strong> las rectas son <strong>coincidentes</strong>.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 4. Dos rectas que no se cortan</strong></p>\n<p>\\[ r:\\begin{cases} x=\\lambda\\\\ y=1+\\lambda\\\\ z=0 \\end{cases} \\qquad s:\\begin{cases} x=1+\\mu\\\\ y=2\\\\ z=1+\\mu \\end{cases} \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Vectores directores:</strong></p>\n<p>\\[ \\vec u=(1,1,0),\\qquad \\vec v=(1,0,1) \\]</p>\n<p>No son proporcionales.</p>\n<p><strong>2. Igualamos las coordenadas:</strong></p>\n<p>\\[ \\begin{cases} \\lambda=1+\\mu\\\\ 1+\\lambda=2\\\\ 0=1+\\mu \\end{cases} \\]</p>\n<p>De la segunda ecuación:</p>\n<p>\\[\\lambda=1\\]</p>\n<p>De la tercera:</p>\n<p>\\[\\mu=-1\\]</p>\n<p>Comprobamos la primera:</p>\n<p>\\[1=1+(-1)\\Rightarrow 1=0\\]</p>\n<p>La igualdad es imposible.</p>\n<p><strong>Conclusión:</strong> las rectas <strong>se cruzan</strong>, ya que no son paralelas y no tienen ningún punto común.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 5. Recta definida por dos puntos</strong></p>\n<p>La recta \\(r\\) pasa por los puntos:</p>\n<p>\\[ A=(0,1,2),\\qquad B=(2,1,2) \\]</p>\n<p>La recta \\(s\\) tiene ecuación:</p>\n<p>\\[ s:\\ (x,y,z)=(1,0,1)+\\mu(0,1,1) \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Obtenemos el vector director de \\(r\\):</strong></p>\n<p>\\[ \\vec u=\\overrightarrow{AB}=(2,0,0) \\]</p>\n<p>Las ecuaciones paramétricas de \\(r\\) son:</p>\n<p>\\[ r:\\begin{cases} x=2\\lambda\\\\ y=1\\\\ z=2 \\end{cases} \\]</p>\n<p>Las de \\(s\\):</p>\n<p>\\[ s:\\begin{cases} x=1\\\\ y=\\mu\\\\ z=1+\\mu \\end{cases} \\]</p>\n<p><strong>2. Igualamos coordenadas:</strong></p>\n<p>\\[ \\begin{cases} 2\\lambda=1\\\\ 1=\\mu\\\\ 2=1+\\mu \\end{cases} \\]</p>\n<p>Obtenemos:</p>\n<p>\\[\\lambda=\\frac12,\\qquad\\mu=1\\]</p>\n<p>La tercera ecuación se cumple.</p>\n<p>Las rectas son <strong>secantes</strong> en:</p>\n<p>\\[P=(1,1,2)\\]</p>\n<p><strong>3. Perpendicularidad:</strong></p>\n<p>\\[ \\vec u\\cdot\\vec v =(2,0,0)\\cdot(0,1,1)=0 \\]</p>\n<p><strong>Conclusión:</strong> son secantes perpendiculares.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 6. Recta definida como intersección de dos planos</strong></p>\n<p>\\[ r:\\begin{cases} x+y=3\\\\ z-y=1 \\end{cases} \\]</p>\n<p>\\[ s:\\ (x,y,z)=(1,1,3)+\\mu(1,0,-1) \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Parametrizamos \\(r\\):</strong></p>\n<p>Elegimos \\(y=\\lambda\\).</p>\n<p>Entonces:</p>\n<p>\\[ x=3-\\lambda,\\qquad y=\\lambda,\\qquad z=1+\\lambda \\]</p>\n<p>Su vector director es:</p>\n<p>\\[\\vec u=(-1,1,1)\\]</p>\n<p>El vector director de \\(s\\) es:</p>\n<p>\\[\\vec v=(1,0,-1)\\]</p>\n<p>No son proporcionales.</p>\n<p><strong>2. Igualamos coordenadas:</strong></p>\n<p>\\[ \\begin{cases} 3-\\lambda=1+\\mu\\\\ \\lambda=1\\\\ 1+\\lambda=3-\\mu \\end{cases} \\]</p>\n<p>De la segunda:</p>\n<p>\\[\\lambda=1\\]</p>\n<p>De la primera:</p>\n<p>\\[2=1+\\mu\\Rightarrow\\mu=1\\]</p>\n<p>La tercera queda:</p>\n<p>\\[2=3-1\\]</p>\n<p>Por tanto, son <strong>secantes</strong>.</p>\n<p><strong>Punto de corte:</strong></p>\n<p>\\[P=(2,1,2)\\]</p>\n<p>Además:</p>\n<p>\\[ \\vec u\\cdot\\vec v =(-1)(1)+1(0)+1(-1)=-2 \\]</p>\n<p>No son perpendiculares.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 7. Recta continua y recta como intersección de planos</strong></p>\n<p>\\[ r:\\begin{cases} x=2+\\lambda\\\\ y=1\\\\ z=-1+2\\lambda \\end{cases} \\]</p>\n<p>\\[ s:\\begin{cases} x-z=1\\\\ y+z=2 \\end{cases} \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Parametrizamos la segunda recta.</strong></p>\n<p>Elegimos \\(z=\\mu\\).</p>\n<p>\\[ s:\\begin{cases} x=1+\\mu\\\\ y=2-\\mu\\\\ z=\\mu \\end{cases} \\]</p>\n<p>Los vectores directores son:</p>\n<p>\\[ \\vec u=(1,0,2),\\qquad \\vec v=(1,-1,1) \\]</p>\n<p>No son proporcionales.</p>\n<p><strong>2. Igualamos coordenadas:</strong></p>\n<p>\\[ \\begin{cases} 2+\\lambda=1+\\mu\\\\ 1=2-\\mu\\\\ -1+2\\lambda=\\mu \\end{cases} \\]</p>\n<p>De la segunda:</p>\n<p>\\[\\mu=1\\]</p>\n<p>De la primera:</p>\n<p>\\[2+\\lambda=2\\Rightarrow\\lambda=0\\]</p>\n<p>Comprobamos la tercera:</p>\n<p>\\[-1+2(0)=1\\Rightarrow -1=1\\]</p>\n<p>El sistema es incompatible.</p>\n<p><strong>Conclusión:</strong> las rectas <strong>se cruzan</strong>.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 8. Dos rectas como intersección de planos</strong></p>\n<p>\\[ r:\\begin{cases} x+y=2\\\\ z-x=1 \\end{cases} \\]</p>\n<p>\\[ s:\\begin{cases} x+y=2\\\\ y+z=3 \\end{cases} \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Parametrizamos \\(r\\):</strong></p>\n<p>Tomamos \\(x=\\lambda\\).</p>\n<p>\\[ r:\\begin{cases} x=\\lambda\\\\ y=2-\\lambda\\\\ z=1+\\lambda \\end{cases} \\]</p>\n<p>Por tanto:</p>\n<p>\\[ \\vec u=(1,-1,1) \\]</p>\n<p><strong>2. Parametrizamos \\(s\\):</strong></p>\n<p>Tomamos \\(y=\\mu\\).</p>\n<p>\\[ s:\\begin{cases} x=2-\\mu\\\\ y=\\mu\\\\ z=3-\\mu \\end{cases} \\]</p>\n<p>Su vector director es:</p>\n<p>\\[ \\vec v=(-1,1,-1)=-\\vec u \\]</p>\n<p>Los vectores directores son proporcionales.</p>\n<p><strong>3. Comprobamos un punto común:</strong></p>\n<p>Para \\(\\lambda=0\\), en \\(r\\) obtenemos:</p>\n<p>\\[P=(0,2,1)\\]</p>\n<p>Sustituimos en las ecuaciones de \\(s\\):</p>\n<p>\\[ \\begin{cases} 0+2=2\\\\ 2+1=3 \\end{cases} \\]</p>\n<p>Las dos ecuaciones se cumplen.</p>\n<p><strong>Conclusión:</strong> las rectas <strong>coinciden</strong>.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 9. Recta vectorial y recta continua</strong></p>\n<p>\\[ r:\\ (x,y,z)=(2,-1,0)+\\lambda(1,2,1) \\]</p>\n<p>\\[ s:\\ \\frac{x-4}{-1} =\\frac{y-3}{1} =\\frac{z-2}{2} \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Vectores directores:</strong></p>\n<p>\\[ \\vec u=(1,2,1),\\qquad \\vec v=(-1,1,2) \\]</p>\n<p>No son proporcionales.</p>\n<p><strong>2. Parametrizamos \\(s\\):</strong></p>\n<p>\\[ s:\\begin{cases} x=4-\\mu\\\\ y=3+\\mu\\\\ z=2+2\\mu \\end{cases} \\]</p>\n<p>Igualamos coordenadas:</p>\n<p>\\[ \\begin{cases} 2+\\lambda=4-\\mu\\\\ -1+2\\lambda=3+\\mu\\\\ \\lambda=2+2\\mu \\end{cases} \\]</p>\n<p>De la primera:</p>\n<p>\\[\\lambda+\\mu=2\\]</p>\n<p>De la segunda:</p>\n<p>\\[2\\lambda-\\mu=4\\]</p>\n<p>Sumando ambas:</p>\n<p>\\[3\\lambda=6\\Rightarrow\\lambda=2\\]</p>\n<p>Entonces:</p>\n<p>\\[\\mu=0\\]</p>\n<p>Comprobamos la tercera:</p>\n<p>\\[2=2+2(0)\\]</p>\n<p>Las rectas son <strong>secantes</strong>.</p>\n<p><strong>Punto de corte:</strong></p>\n<p>\\[P=(4,3,2)\\]</p>\n<p>El producto escalar de sus vectores es:</p>\n<p>\\[ \\vec u\\cdot\\vec v =-1+2+2=3\\ne0 \\]</p>\n<p>No son perpendiculares.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 10. Dos rectas en formas diferentes</strong></p>\n<p>\\[ r:\\ \\frac{x}{1} =\\frac{y-1}{2} =\\frac{z+1}{-1} \\]</p>\n<p>\\[ s:\\ (x,y,z)=(2,5,-2)+\\mu(2,4,-2) \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Vectores directores:</strong></p>\n<p>\\[ \\vec u=(1,2,-1),\\qquad \\vec v=(2,4,-2) \\]</p>\n<p>\\[\\vec v=2\\vec u\\]</p>\n<p>Las rectas son paralelas o coincidentes.</p>\n<p><strong>2. Comprobamos si \\(Q=(2,5,-2)\\) pertenece a \\(r\\):</strong></p>\n<p>Parametrizamos la recta \\(r\\):</p>\n<p>\\[ r:\\begin{cases} x=\\lambda\\\\ y=1+2\\lambda\\\\ z=-1-\\lambda \\end{cases} \\]</p>\n<p>Sustituimos \\(Q\\):</p>\n<p>\\[ \\begin{cases} 2=\\lambda\\\\ 5=1+2\\lambda\\\\ -2=-1-\\lambda \\end{cases} \\]</p>\n<p>De la primera y segunda:</p>\n<p>\\[\\lambda=2\\]</p>\n<p>Pero en la tercera:</p>\n<p>\\[-2=-1-2=-3\\]</p>\n<p>La igualdad es falsa.</p>\n<p>Por tanto, \\(Q\\notin r\\).</p>\n<p><strong>Conclusión:</strong> las rectas son <strong>paralelas distintas</strong>.</p>\n</details></li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw038n2u-o7hhtelns</odePageId>
       <odeBlockId>block-mwbtbpwj-pli1aicpo</odeBlockId>
       <blockName>Dos planos</blockName>
       <iconName>udl_exp_lee</iconName>
-      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureOrder>4</odePagStructureOrder>
       <odePagStructureProperties>
         <odePagStructureProperty>
           <key>visibility</key>
@@ -12730,9 +13391,92 @@ El límite se reduce a comparar las exponenciales dominantes:
           <odeIdeviceId>idevice-mwbtbpwj-elmk3pew7</odeIdeviceId>
           <odeIdeviceTypeName>text</odeIdeviceTypeName>
           <htmlView><![CDATA[<div class="exe-text-template">
-    
+    <p style="text-align: center;"><iframe width="420" height="236" style="border: 0; overflow: hidden;" src="https://mediateca.educa.madrid.org/video/hb3hpp57zddxhmrk/fs" frameborder="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<p>Dos planos \(\pi_1\) y \(\pi_2\) en \(\mathbb{R}^3\) pueden ser <strong>paralelos</strong> (no tienen puntos comunes), <strong>coincidentes</strong> (son el mismo plano) o <strong>secantes</strong> (se cortan en una recta).</p>
+<div style="text-align: center; margin-bottom: 15px;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 180" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;" role="img" aria-label="Tres posiciones de dos planos: paralelos, secantes y coincidentes"> <!-- Paralelos --> <g transform="translate(0,0)"> <polygon points="20,135 150,135 185,105 55,105" fill="#dbeafe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="1.5"></polygon> <polygon points="20,85 150,85 185,55 55,55" fill="#fde68a" fill-opacity="0.7" stroke="#d97706" stroke-width="1.5"></polygon> <text x="192" y="118" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1d4ed8">π₁</text> <text x="192" y="68" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#d97706">π₂</text> <text x="100" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Paralelos</text> </g> <!-- Secantes --> <g transform="translate(200,0)"> <polygon points="20,130 150,130 185,95 55,95" fill="#dbeafe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="1.5"></polygon> <polygon points="40,112 165,112 190,45 65,45" fill="#fde68a" fill-opacity="0.7" stroke="#d97706" stroke-width="1.5"></polygon> <line x1="40" y1="112" x2="165" y2="112" stroke="#d62828" stroke-width="3.5" stroke-linecap="round"></line> <text x="192" y="118" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#1d4ed8">π₁</text> <text x="170" y="40" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#d97706">π₂</text> <text x="100" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#d62828" dy="22">r</text> <text x="100" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Secantes: una recta</text> </g> <!-- Coincidentes --> <g transform="translate(400,0)"> <polygon points="20,125 150,125 185,95 55,95" fill="#dbeafe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="1.5"></polygon> <polygon points="20,125 150,125 185,95 55,95" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="6,5"></polygon> <text x="100" y="75" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#000000">π₁ = π₂</text> <text x="100" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Coincidentes</text> </g> </svg></div>
+<h3>Método</h3>
+<p>Escribimos los dos planos en forma general y miramos sus vectores normales:</p>
+<p>\[ \pi_1:\; Ax+By+Cz=D \qquad\qquad \pi_2:\; A'x+B'y+C'z=D' \]</p>
+<p>\[ \vec{n}_1=(A,B,C) \qquad\qquad \vec{n}_2=(A',B',C') \]</p>
+<table style="border-collapse: collapse; margin: 10px auto; text-align: center;">
+<tbody>
+<tr style="background: #f1f1f1;">
+<th style="border: 1px solid #999; padding: 6px 14px;">Condición</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Posición</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Intersección</th>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(\dfrac{A}{A'}=\dfrac{B}{B'}=\dfrac{C}{C'}\neq\dfrac{D}{D'}\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Paralelos</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Vacía</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(\dfrac{A}{A'}=\dfrac{B}{B'}=\dfrac{C}{C'}=\dfrac{D}{D'}\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Coincidentes</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Un plano</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(\vec{n}_1\) y \(\vec{n}_2\) no proporcionales</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Secantes</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Una recta</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Observación:</strong> si algún coeficiente es 0, se comparan los vectores: \(\vec{n}_2\) es proporcional a \(\vec{n}_1\) si \(\vec{n}_2=k\,\vec{n}_1\).</p>
+<p>Cuando los planos son secantes, su intersección es una recta \(r\) y nos puede interesar calcular su <strong>vector director \(\vec{v}_r\)</strong> y un <strong>punto \(P_r\)</strong>. Hay dos formas:</p>
+<ul>
+<li><strong>Forma 1: parametrizar.</strong> Se toma una variable como parámetro (por ejemplo, \(z=t\)) y se resuelve el sistema para las otras dos.</li>
+<li><strong>Forma 2: producto vectorial.</strong> Como \(\vec{v}_r\) está contenido en los dos planos, es perpendicular a \(\vec{n}_1\) y a \(\vec{n}_2\), luego \(\vec{v}_r\parallel\vec{n}_1\times\vec{n}_2\). Después se busca un punto de la recta.</li>
+</ul>
+<h3>Ejemplos</h3>
+<div class="exe-fx exe-tabs">
+<h2>1. Paralelos</h2>
+<p>\[ \pi_1:\; 2x+y+z=3 \qquad\qquad \pi_2:\; 4x+2y+2z=7 \]</p>
+<p><strong>Vectores normales:</strong> \(\vec{n}_1=(2,1,1)\) y \(\vec{n}_2=(4,2,2)=2\,\vec{n}_1\). Son proporcionales.</p>
+<p><strong>Comparamos con los términos independientes:</strong></p>
+<p>\[ \frac{2}{4}=\frac{1}{2}=\frac{1}{2}\;\neq\;\frac{3}{7} \]</p>
+<p>Si multiplicamos \(\pi_1\) por 2 obtenemos \(4x+2y+2z=6\), que contradice a \(4x+2y+2z=7\). El sistema es incompatible.</p>
+<p>Los vectores normales son paralelos, pero los planos no son el mismo: \(\pi_1\) y \(\pi_2\) son <strong>paralelos</strong>.</p>
+<h2>2. Coincidentes</h2>
+<p>\[ \pi_1:\; 2x+y+z=3 \qquad\qquad \pi_2:\; 4x+2y+2z=6 \]</p>
+<p><strong>Comparamos los coeficientes:</strong></p>
+<p>\[ \frac{2}{4}=\frac{1}{2}=\frac{1}{2}=\frac{3}{6} \]</p>
+<p>Todas las razones son iguales: la segunda ecuación es la primera multiplicada por 2, luego representan el mismo plano. \(\pi_1\) y \(\pi_2\) son <strong>coincidentes</strong>.</p>
+<h2>3. Secantes: parametrizar</h2>
+<p>\[ \pi_1:\; 2x+y+z=6 \qquad\qquad \pi_2:\; 6x+5y+7z=4 \]</p>
+<p><strong>Vectores normales:</strong> \(\vec{n}_1=(2,1,1)\) y \(\vec{n}_2=(6,5,7)\). No son proporcionales, así que los planos son <strong>secantes</strong> y su intersección es una recta \(r\).</p>
+<p><strong>Forma 1.</strong> Tomamos \(z=t\) como parámetro y pasamos \(t\) al segundo miembro:</p>
+<p>\[ \begin{cases} 2x+y=6-t\\ 6x+5y=4-7t \end{cases} \]</p>
+<p>Multiplicamos la primera ecuación por \(-5\) y sumamos para eliminar \(y\):</p>
+<p>\[ \begin{array}{r} -10x-5y=-30+5t\\ 6x+5y=4-7t\\ \hline -4x=-26-2t \end{array} \qquad\Rightarrow\qquad x=\frac{26+2t}{4}=\frac{13+t}{2} \]</p>
+<p>Despejamos \(y\) de la primera ecuación:</p>
+<p>\[ y=6-t-2x=6-t-(13+t)=-7-2t \]</p>
+<p>La recta de intersección es:</p>
+<p>\[ r:\begin{cases} x=\dfrac{13}{2}+\dfrac{1}{2}t\\ y=-7-2t\\ z=t \end{cases} \qquad\Rightarrow\qquad P_r=\left(\tfrac{13}{2},-7,0\right),\quad \vec{v}_r=\left(\tfrac12,-2,1\right) \]</p>
+<p><em>Comprobación:</em> en \(\pi_1\): \(13+t-7-2t+t=6\) ✓. En \(\pi_2\): \(39+3t-35-10t+7t=4\) ✓.</p>
+<h2>4. Secantes: producto vectorial</h2>
+<p>Con los mismos planos: \(\pi_1:\; 2x+y+z=6\) y \(\pi_2:\; 6x+5y+7z=4\).</p>
+<p><strong>Forma 2. Vector director.</strong> \(\vec{v}_r\) es perpendicular a \(\vec{n}_1\) y a \(\vec{n}_2\), porque la recta está contenida en los dos planos. Por tanto:</p>
+<p>\[ \vec{v}_r\parallel\vec{n}_1\times\vec{n}_2=\begin{vmatrix} \vec{i} &amp; \vec{j} &amp; \vec{k}\\ 2 &amp; 1 &amp; 1\\ 6 &amp; 5 &amp; 7 \end{vmatrix}=(2,-8,4) \]</p>
+<p><strong>Un punto de la recta.</strong> Damos a una coordenada un valor sencillo, por ejemplo \(x=0\), y resolvemos el sistema:</p>
+<p>\[ \begin{cases} y+z=6\\ 5y+7z=4 \end{cases} \]</p>
+<p>De la primera, \(y=6-z\). En la segunda: \(30-5z+7z=4\Rightarrow z=-13\) e \(y=19\). El punto es \(P_r=(0,19,-13)\).</p>
+<p>\[ r:\;(x,y,z)=(0,19,-13)+\lambda(2,-8,4) \]</p>
+<p><em>Comprobación:</em> \(19-13=6\) ✓ y \(95-91=4\) ✓.</p>
+<p><strong>Observaciones:</strong></p>
+<ul>
+<li>Es la misma recta que en la pestaña anterior: \((2,-8,4)=4\,(\tfrac12,-2,1)\) y el punto \((0,19,-13)\) se obtiene con \(t=-13\).</li>
+<li>Geométricamente, buscamos dónde corta la recta al plano \(x=0\). Si el sistema no tuviera solución (la recta es paralela a ese plano), probaríamos con \(y=0\) o \(z=0\).</li>
+</ul>
+</div>
+<p><br /></p>
+<div style="border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;">
+<p style="margin: 0 0 8px 0;"><strong style="color: #c62828;">Idea clave</strong></p>
+<div style="text-align: center;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 250" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;" role="img" aria-label="Diagrama de decisión para la posición relativa de dos planos"> <defs> <marker id="dpFlecha" markerwidth="10" markerheight="8" refx="9" refy="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#555555"></path></marker> </defs> <!-- Conexiones --> <g stroke="#555555" stroke-width="1.8" fill="none" marker-end="url(#dpFlecha)"> <line x1="270" y1="55" x2="130" y2="106"></line> <line x1="330" y1="55" x2="448" y2="106"></line> <line x1="425" y1="152" x2="382" y2="192"></line> <line x1="475" y1="152" x2="518" y2="192"></line> </g> <!-- Etiquetas Sí / No --> <g font-family="Georgia, serif" font-size="15" font-weight="bold"> <text x="186" y="74" fill="#c62828">No</text> <text x="388" y="74" fill="#2e9e1f">Sí</text> <text x="384" y="172" fill="#2e9e1f">Sí</text> <text x="494" y="172" fill="#c62828">No</text> </g> <!-- Decisiones --> <g font-family="Georgia, serif" font-size="14" fill="#000000" text-anchor="middle"> <rect x="150" y="10" width="300" height="45" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="300" y="28">¿Los vectores normales</text> <text x="300" y="45">son proporcionales?</text> <rect x="340" y="108" width="220" height="45" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="450" y="126">¿También lo son los</text> <text x="450" y="143">términos independientes?</text> </g> <!-- Resultados --> <g font-family="Georgia, serif" text-anchor="middle" fill="#000000"> <rect x="30" y="106" width="200" height="56" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"></rect> <text x="130" y="129" font-size="16" font-weight="bold">Secantes</text> <text x="130" y="148" font-size="12">recta: v = n₁ × n₂</text> <rect x="320" y="194" width="120" height="50" rx="8" fill="#dcfce7" stroke="#2e9e1f" stroke-width="2"></rect> <text x="380" y="216" font-size="16" font-weight="bold">Coincidentes</text> <text x="380" y="234" font-size="12">mismo plano</text> <rect x="460" y="194" width="120" height="50" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"></rect> <text x="520" y="216" font-size="16" font-weight="bold">Paralelos</text> <text x="520" y="234" font-size="12">ningún punto común</text> </g> </svg></div>
+</div>
+<p><br /></p>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794382992956-yg7v5pqua","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwbtbpwj-elmk3pew7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><iframe width=\"420\" height=\"236\" style=\"border: 0; overflow: hidden;\" src=\"https://mediateca.educa.madrid.org/video/hb3hpp57zddxhmrk/fs\" frameborder=\"0\" scrolling=\"no\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p>Dos planos \\(\\pi_1\\) y \\(\\pi_2\\) en \\(\\mathbb{R}^3\\) pueden ser <strong>paralelos</strong> (no tienen puntos comunes), <strong>coincidentes</strong> (son el mismo plano) o <strong>secantes</strong> (se cortan en una recta).</p>\n<div style=\"text-align: center; margin-bottom: 15px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 180\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;\" role=\"img\" aria-label=\"Tres posiciones de dos planos: paralelos, secantes y coincidentes\"> <!-- Paralelos --> <g transform=\"translate(0,0)\"> <polygon points=\"20,135 150,135 185,105 55,105\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></polygon> <polygon points=\"20,85 150,85 185,55 55,55\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#d97706\" stroke-width=\"1.5\"></polygon> <text x=\"192\" y=\"118\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#1d4ed8\">π₁</text> <text x=\"192\" y=\"68\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#d97706\">π₂</text> <text x=\"100\" y=\"168\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Paralelos</text> </g> <!-- Secantes --> <g transform=\"translate(200,0)\"> <polygon points=\"20,130 150,130 185,95 55,95\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></polygon> <polygon points=\"40,112 165,112 190,45 65,45\" fill=\"#fde68a\" fill-opacity=\"0.7\" stroke=\"#d97706\" stroke-width=\"1.5\"></polygon> <line x1=\"40\" y1=\"112\" x2=\"165\" y2=\"112\" stroke=\"#d62828\" stroke-width=\"3.5\" stroke-linecap=\"round\"></line> <text x=\"192\" y=\"118\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#1d4ed8\">π₁</text> <text x=\"170\" y=\"40\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#d97706\">π₂</text> <text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"15\" font-style=\"italic\" fill=\"#d62828\" dy=\"22\">r</text> <text x=\"100\" y=\"168\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Secantes: una recta</text> </g> <!-- Coincidentes --> <g transform=\"translate(400,0)\"> <polygon points=\"20,125 150,125 185,95 55,95\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></polygon> <polygon points=\"20,125 150,125 185,95 55,95\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"6,5\"></polygon> <text x=\"100\" y=\"75\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"17\" font-style=\"italic\" fill=\"#000000\">π₁ = π₂</text> <text x=\"100\" y=\"168\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Coincidentes</text> </g> </svg></div>\n<h3>Método</h3>\n<p>Escribimos los dos planos en forma general y miramos sus vectores normales:</p>\n<p>\\[ \\pi_1:\\; Ax+By+Cz=D \\qquad\\qquad \\pi_2:\\; A'x+B'y+C'z=D' \\]</p>\n<p>\\[ \\vec{n}_1=(A,B,C) \\qquad\\qquad \\vec{n}_2=(A',B',C') \\]</p>\n<table style=\"border-collapse: collapse; margin: 10px auto; text-align: center;\">\n<tbody>\n<tr style=\"background: #f1f1f1;\">\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Condición</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Posición</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Intersección</th>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(\\dfrac{A}{A'}=\\dfrac{B}{B'}=\\dfrac{C}{C'}\\neq\\dfrac{D}{D'}\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Paralelos</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Vacía</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(\\dfrac{A}{A'}=\\dfrac{B}{B'}=\\dfrac{C}{C'}=\\dfrac{D}{D'}\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Coincidentes</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Un plano</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(\\vec{n}_1\\) y \\(\\vec{n}_2\\) no proporcionales</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Secantes</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Una recta</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Observación:</strong> si algún coeficiente es 0, se comparan los vectores: \\(\\vec{n}_2\\) es proporcional a \\(\\vec{n}_1\\) si \\(\\vec{n}_2=k\\,\\vec{n}_1\\).</p>\n<p>Cuando los planos son secantes, su intersección es una recta \\(r\\) y nos puede interesar calcular su <strong>vector director \\(\\vec{v}_r\\)</strong> y un <strong>punto \\(P_r\\)</strong>. Hay dos formas:</p>\n<ul>\n<li><strong>Forma 1: parametrizar.</strong> Se toma una variable como parámetro (por ejemplo, \\(z=t\\)) y se resuelve el sistema para las otras dos.</li>\n<li><strong>Forma 2: producto vectorial.</strong> Como \\(\\vec{v}_r\\) está contenido en los dos planos, es perpendicular a \\(\\vec{n}_1\\) y a \\(\\vec{n}_2\\), luego \\(\\vec{v}_r\\parallel\\vec{n}_1\\times\\vec{n}_2\\). Después se busca un punto de la recta.</li>\n</ul>\n<h3>Ejemplos</h3>\n<div class=\"exe-fx exe-tabs\">\n<h2>1. Paralelos</h2>\n<p>\\[ \\pi_1:\\; 2x+y+z=3 \\qquad\\qquad \\pi_2:\\; 4x+2y+2z=7 \\]</p>\n<p><strong>Vectores normales:</strong> \\(\\vec{n}_1=(2,1,1)\\) y \\(\\vec{n}_2=(4,2,2)=2\\,\\vec{n}_1\\). Son proporcionales.</p>\n<p><strong>Comparamos con los términos independientes:</strong></p>\n<p>\\[ \\frac{2}{4}=\\frac{1}{2}=\\frac{1}{2}\\;\\neq\\;\\frac{3}{7} \\]</p>\n<p>Si multiplicamos \\(\\pi_1\\) por 2 obtenemos \\(4x+2y+2z=6\\), que contradice a \\(4x+2y+2z=7\\). El sistema es incompatible.</p>\n<p>Los vectores normales son paralelos, pero los planos no son el mismo: \\(\\pi_1\\) y \\(\\pi_2\\) son <strong>paralelos</strong>.</p>\n<h2>2. Coincidentes</h2>\n<p>\\[ \\pi_1:\\; 2x+y+z=3 \\qquad\\qquad \\pi_2:\\; 4x+2y+2z=6 \\]</p>\n<p><strong>Comparamos los coeficientes:</strong></p>\n<p>\\[ \\frac{2}{4}=\\frac{1}{2}=\\frac{1}{2}=\\frac{3}{6} \\]</p>\n<p>Todas las razones son iguales: la segunda ecuación es la primera multiplicada por 2, luego representan el mismo plano. \\(\\pi_1\\) y \\(\\pi_2\\) son <strong>coincidentes</strong>.</p>\n<h2>3. Secantes: parametrizar</h2>\n<p>\\[ \\pi_1:\\; 2x+y+z=6 \\qquad\\qquad \\pi_2:\\; 6x+5y+7z=4 \\]</p>\n<p><strong>Vectores normales:</strong> \\(\\vec{n}_1=(2,1,1)\\) y \\(\\vec{n}_2=(6,5,7)\\). No son proporcionales, así que los planos son <strong>secantes</strong> y su intersección es una recta \\(r\\).</p>\n<p><strong>Forma 1.</strong> Tomamos \\(z=t\\) como parámetro y pasamos \\(t\\) al segundo miembro:</p>\n<p>\\[ \\begin{cases} 2x+y=6-t\\\\ 6x+5y=4-7t \\end{cases} \\]</p>\n<p>Multiplicamos la primera ecuación por \\(-5\\) y sumamos para eliminar \\(y\\):</p>\n<p>\\[ \\begin{array}{r} -10x-5y=-30+5t\\\\ 6x+5y=4-7t\\\\ \\hline -4x=-26-2t \\end{array} \\qquad\\Rightarrow\\qquad x=\\frac{26+2t}{4}=\\frac{13+t}{2} \\]</p>\n<p>Despejamos \\(y\\) de la primera ecuación:</p>\n<p>\\[ y=6-t-2x=6-t-(13+t)=-7-2t \\]</p>\n<p>La recta de intersección es:</p>\n<p>\\[ r:\\begin{cases} x=\\dfrac{13}{2}+\\dfrac{1}{2}t\\\\ y=-7-2t\\\\ z=t \\end{cases} \\qquad\\Rightarrow\\qquad P_r=\\left(\\tfrac{13}{2},-7,0\\right),\\quad \\vec{v}_r=\\left(\\tfrac12,-2,1\\right) \\]</p>\n<p><em>Comprobación:</em> en \\(\\pi_1\\): \\(13+t-7-2t+t=6\\) ✓. En \\(\\pi_2\\): \\(39+3t-35-10t+7t=4\\) ✓.</p>\n<h2>4. Secantes: producto vectorial</h2>\n<p>Con los mismos planos: \\(\\pi_1:\\; 2x+y+z=6\\) y \\(\\pi_2:\\; 6x+5y+7z=4\\).</p>\n<p><strong>Forma 2. Vector director.</strong> \\(\\vec{v}_r\\) es perpendicular a \\(\\vec{n}_1\\) y a \\(\\vec{n}_2\\), porque la recta está contenida en los dos planos. Por tanto:</p>\n<p>\\[ \\vec{v}_r\\parallel\\vec{n}_1\\times\\vec{n}_2=\\begin{vmatrix} \\vec{i} &amp; \\vec{j} &amp; \\vec{k}\\\\ 2 &amp; 1 &amp; 1\\\\ 6 &amp; 5 &amp; 7 \\end{vmatrix}=(2,-8,4) \\]</p>\n<p><strong>Un punto de la recta.</strong> Damos a una coordenada un valor sencillo, por ejemplo \\(x=0\\), y resolvemos el sistema:</p>\n<p>\\[ \\begin{cases} y+z=6\\\\ 5y+7z=4 \\end{cases} \\]</p>\n<p>De la primera, \\(y=6-z\\). En la segunda: \\(30-5z+7z=4\\Rightarrow z=-13\\) e \\(y=19\\). El punto es \\(P_r=(0,19,-13)\\).</p>\n<p>\\[ r:\\;(x,y,z)=(0,19,-13)+\\lambda(2,-8,4) \\]</p>\n<p><em>Comprobación:</em> \\(19-13=6\\) ✓ y \\(95-91=4\\) ✓.</p>\n<p><strong>Observaciones:</strong></p>\n<ul>\n<li>Es la misma recta que en la pestaña anterior: \\((2,-8,4)=4\\,(\\tfrac12,-2,1)\\) y el punto \\((0,19,-13)\\) se obtiene con \\(t=-13\\).</li>\n<li>Geométricamente, buscamos dónde corta la recta al plano \\(x=0\\). Si el sistema no tuviera solución (la recta es paralela a ese plano), probaríamos con \\(y=0\\) o \\(z=0\\).</li>\n</ul>\n</div>\n<p><br /></p>\n<div style=\"border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;\">\n<p style=\"margin: 0 0 8px 0;\"><strong style=\"color: #c62828;\">Idea clave</strong></p>\n<div style=\"text-align: center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 250\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;\" role=\"img\" aria-label=\"Diagrama de decisión para la posición relativa de dos planos\"> <defs> <marker id=\"dpFlecha\" markerwidth=\"10\" markerheight=\"8\" refx=\"9\" refy=\"4\" orient=\"auto\"><path d=\"M0,0 L10,4 L0,8 Z\" fill=\"#555555\"></path></marker> </defs> <!-- Conexiones --> <g stroke=\"#555555\" stroke-width=\"1.8\" fill=\"none\" marker-end=\"url(#dpFlecha)\"> <line x1=\"270\" y1=\"55\" x2=\"130\" y2=\"106\"></line> <line x1=\"330\" y1=\"55\" x2=\"448\" y2=\"106\"></line> <line x1=\"425\" y1=\"152\" x2=\"382\" y2=\"192\"></line> <line x1=\"475\" y1=\"152\" x2=\"518\" y2=\"192\"></line> </g> <!-- Etiquetas Sí / No --> <g font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\"> <text x=\"186\" y=\"74\" fill=\"#c62828\">No</text> <text x=\"388\" y=\"74\" fill=\"#2e9e1f\">Sí</text> <text x=\"384\" y=\"172\" fill=\"#2e9e1f\">Sí</text> <text x=\"494\" y=\"172\" fill=\"#c62828\">No</text> </g> <!-- Decisiones --> <g font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\" text-anchor=\"middle\"> <rect x=\"150\" y=\"10\" width=\"300\" height=\"45\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"300\" y=\"28\">¿Los vectores normales</text> <text x=\"300\" y=\"45\">son proporcionales?</text> <rect x=\"340\" y=\"108\" width=\"220\" height=\"45\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"450\" y=\"126\">¿También lo son los</text> <text x=\"450\" y=\"143\">términos independientes?</text> </g> <!-- Resultados --> <g font-family=\"Georgia, serif\" text-anchor=\"middle\" fill=\"#000000\"> <rect x=\"30\" y=\"106\" width=\"200\" height=\"56\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></rect> <text x=\"130\" y=\"129\" font-size=\"16\" font-weight=\"bold\">Secantes</text> <text x=\"130\" y=\"148\" font-size=\"12\">recta: v = n₁ × n₂</text> <rect x=\"320\" y=\"194\" width=\"120\" height=\"50\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#2e9e1f\" stroke-width=\"2\"></rect> <text x=\"380\" y=\"216\" font-size=\"16\" font-weight=\"bold\">Coincidentes</text> <text x=\"380\" y=\"234\" font-size=\"12\">mismo plano</text> <rect x=\"460\" y=\"194\" width=\"120\" height=\"50\" rx=\"8\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"></rect> <text x=\"520\" y=\"216\" font-size=\"16\" font-weight=\"bold\">Paralelos</text> <text x=\"520\" y=\"234\" font-size=\"12\">ningún punto común</text> </g> </svg></div>\n</div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>0</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -12747,6 +13491,312 @@ El límite se reduce a comparar las exponenciales dominantes:
               <key>cssClass</key>
               <value></value>
             </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+      <odeBlockId>block-mwu6fj3f-gmg6ybri1</odeBlockId>
+      <blockName>Practica: posición relativa de dos planos</blockName>
+      <iconName>udl_sup_escribe</iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+          <odeBlockId>block-mwu6fj3f-gmg6ybri1</odeBlockId>
+          <odeIdeviceId>idevice-1795493432426-yf7m2z3sf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estudia la posición relativa de los planos \(\pi_1\) y \(\pi_2\) en cada ejercicio. Justifica tu respuesta mediante cálculos.</p>
+<p>Si los planos son secantes, determina la recta de intersección en forma paramétrica o vectorial, según se indique.</p>
+<ol>
+<li>
+<p><strong>Ejercicio 1. Planos en forma general</strong></p>
+<p>Estudia la posición relativa de los planos:</p>
+<p>\[ \pi_1:\; 2x-y+3z=5 \qquad \pi_2:\; 4x-2y+6z=7 \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Comparamos los vectores normales:</strong></p>
+<p>\[ \vec n_1=(2,-1,3),\qquad \vec n_2=(4,-2,6)=2\vec n_1 \]</p>
+<p>Son proporcionales.</p>
+<p><strong>2. Comparamos los términos independientes:</strong></p>
+<p>Si multiplicamos la primera ecuación por 2:</p>
+<p>\[ 4x-2y+6z=10 \]</p>
+<p>Pero la segunda ecuación exige:</p>
+<p>\[ 4x-2y+6z=7 \]</p>
+<p>Las ecuaciones son incompatibles.</p>
+<p><strong>Conclusión:</strong> los planos son <strong>paralelos distintos</strong>, sin puntos comunes.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 2. Plano general y plano punto-normal</strong></p>
+<p>Se consideran:</p>
+<p>\[ \pi_1:\; 3x+2y-z=4 \]</p>
+<p>El plano \(\pi_2\) pasa por \(P=(2,0,2)\) y tiene como vector normal \(\vec n=(6,4,-2)\).</p>
+<p>Estudia la posición relativa de ambos planos.</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Obtenemos la ecuación de \(\pi_2\):</strong></p>
+<p>\[ 6(x-2)+4(y-0)-2(z-2)=0 \]</p>
+<p>Desarrollamos:</p>
+<p>\[ 6x-12+4y-2z+4=0 \]</p>
+<p>\[ \pi_2:\;6x+4y-2z=8 \]</p>
+<p><strong>2. Comparamos las ecuaciones:</strong></p>
+<p>\[ 2(3x+2y-z)=2\cdot4 \]</p>
+<p>\[ 6x+4y-2z=8 \]</p>
+<p>La segunda ecuación es exactamente el doble de la primera.</p>
+<p><strong>Conclusión:</strong> los planos son <strong>coincidentes</strong>.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 3. Dos planos secantes</strong></p>
+<p>Determina la posición relativa de los planos y, si son secantes, halla la recta de intersección en forma paramétrica.</p>
+<p>\[ \pi_1:\;x+y+z=4 \]</p>
+<p>\[ \pi_2:\;2x-y+z=2 \]</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Vectores normales:</strong></p>
+<p>\[ \vec n_1=(1,1,1),\qquad \vec n_2=(2,-1,1) \]</p>
+<p>No son proporcionales.</p>
+<p>Por tanto, los planos son <strong>secantes</strong> y se cortan en una recta.</p>
+<p><strong>2. Calculamos la recta de intersección.</strong></p>
+<p>Tomamos \(z=t\).</p>
+<p>El sistema queda:</p>
+<p>\[ \begin{cases} x+y=4-t\\ 2x-y=2-t \end{cases} \]</p>
+<p>Sumamos ambas ecuaciones:</p>
+<p>\[ 3x=6-2t \]</p>
+<p>\[ x=2-\frac23t \]</p>
+<p>Despejamos \(y\):</p>
+<p>\[ y=4-t-\left(2-\frac23t\right) \]</p>
+<p>\[ y=2-\frac13t \]</p>
+<p><strong>Recta de intersección:</strong></p>
+<p>\[ r:\begin{cases} x=2-\dfrac23t\\ y=2-\dfrac13t\\ z=t \end{cases} \]</p>
+<p>Un punto de la recta es \(P=(2,2,0)\) y un vector director proporcional al obtenido es:</p>
+<p>\[ \vec v=(-2,-1,3) \]</p>
+<p>También podemos escribir:</p>
+<p>\[ r:\;(x,y,z)=(2,2,0)+\lambda(-2,-1,3) \]</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 4. Plano general y plano paramétrico</strong></p>
+<p>Estudia la posición relativa de:</p>
+<p>\[ \pi_1:\;x+2y-z=3 \]</p>
+<p>\[ \pi_2:\;(x,y,z)= (1,0,2)+s(1,1,0)+t(0,1,2) \]</p>
+<p>Si son secantes, determina la recta de intersección.</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Obtenemos un vector normal de \(\pi_2\).</strong></p>
+<p>Sus vectores directores son:</p>
+<p>\[ \vec u=(1,1,0),\qquad \vec v=(0,1,2) \]</p>
+<p>Calculamos el producto vectorial:</p>
+<p>\[ \vec n_2=\vec u\times\vec v =(2,-2,1) \]</p>
+<p>La ecuación de \(\pi_2\) es:</p>
+<p>\[ 2(x-1)-2y+(z-2)=0 \]</p>
+<p>\[ \pi_2:\;2x-2y+z=4 \]</p>
+<p><strong>2. Posición relativa:</strong></p>
+<p>\[ \vec n_1=(1,2,-1),\qquad \vec n_2=(2,-2,1) \]</p>
+<p>Los vectores normales no son proporcionales.</p>
+<p>Por tanto, los planos son <strong>secantes</strong>.</p>
+<p><strong>3. Hallamos la recta de intersección.</strong></p>
+<p>Tomamos \(y=t\).</p>
+<p>\[ \begin{cases} x-z=3-2t\\ 2x+z=4+2t \end{cases} \]</p>
+<p>Sumamos:</p>
+<p>\[ 3x=7 \Rightarrow x=\frac73 \]</p>
+<p>De la primera ecuación:</p>
+<p>\[ z=\frac73-3+2t =-\frac23+2t \]</p>
+<p><strong>Recta de intersección:</strong></p>
+<p>\[ r:\begin{cases} x=\dfrac73\\ y=t\\ z=-\dfrac23+2t \end{cases} \]</p>
+<p>En forma vectorial:</p>
+<p>\[ r:\;(x,y,z)= \left(\frac73,0,-\frac23\right) +t(0,1,2) \]</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 5. Plano definido por tres puntos</strong></p>
+<p>El plano \(\pi_1\) pasa por los puntos:</p>
+<p>\[ A=(1,0,1),\quad B=(2,1,1),\quad C=(1,1,2) \]</p>
+<p>El segundo plano tiene ecuación:</p>
+<p>\[ \pi_2:\;x-y+z=1 \]</p>
+<p>Estudia la posición relativa de los dos planos. Si son secantes, determina la recta de intersección.</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>1. Calculamos la ecuación de \(\pi_1\).</strong></p>
+<p>Construimos dos vectores del plano:</p>
+<p>\[ \overrightarrow{AB}=(1,1,0) \]</p>
+<p>\[ \overrightarrow{AC}=(0,1,1) \]</p>
+<p>Su producto vectorial es:</p>
+<p>\[ \vec n_1= \overrightarrow{AB}\times\overrightarrow{AC} =(1,-1,1) \]</p>
+<p>Utilizamos el punto \(A=(1,0,1)\):</p>
+<p>\[ (x-1)-y+(z-1)=0 \]</p>
+<p>\[ \pi_1:\;x-y+z=2 \]</p>
+<p><strong>2. Comparamos con el segundo plano:</strong></p>
+<p>\[ \pi_1:\;x-y+z=2 \]</p>
+<p>\[ \pi_2:\;x-y+z=1 \]</p>
+<p>Los dos planos tienen el mismo vector normal:</p>
+<p>\[ \vec n_1=\vec n_2=(1,-1,1) \]</p>
+<p>Sin embargo, los términos independientes son diferentes.</p>
+<p><strong>Conclusión:</strong> los planos son <strong>paralelos distintos</strong>.</p>
+<p>No existe recta de intersección.</p>
+</details></li>
+<li>
+<p><strong>Ejercicio 6. Recta de intersección mediante producto vectorial</strong></p>
+<p>Se consideran los planos:</p>
+<p>\[ \pi_1:\;x+y+z=3 \]</p>
+<p>\[ \pi_2:\;2x-y+z=0 \]</p>
+<p>a) Estudia su posición relativa.</p>
+<p>b) Si son secantes, calcula un vector director de la recta de intersección mediante el producto vectorial de los vectores normales.</p>
+<p>c) Encuentra un punto común y escribe la ecuación vectorial de la recta de intersección.</p>
+<details>
+<summary>Ver solución</summary>
+<p><strong>a) Posición relativa</strong></p>
+<p>Los vectores normales son:</p>
+<p>\[ \vec n_1=(1,1,1),\qquad \vec n_2=(2,-1,1) \]</p>
+<p>No son proporcionales.</p>
+<p>Los planos son <strong>secantes</strong>.</p>
+<p><strong>b) Vector director de la intersección</strong></p>
+<p>\[ \vec v_r=\vec n_1\times\vec n_2 \]</p>
+<p>\[ \vec v_r= \begin{vmatrix} \vec i&amp;\vec j&amp;\vec k\\ 1&amp;1&amp;1\\ 2&amp;-1&amp;1 \end{vmatrix} =(2,1,-3) \]</p>
+<p><strong>c) Buscamos un punto común.</strong></p>
+<p>Tomamos \(z=0\).</p>
+<p>\[ \begin{cases} x+y=3\\ 2x-y=0 \end{cases} \]</p>
+<p>Sumando:</p>
+<p>\[ 3x=3\Rightarrow x=1 \]</p>
+<p>\[ y=2 \]</p>
+<p>Un punto común es:</p>
+<p>\[ P=(1,2,0) \]</p>
+<p>Por tanto, la recta de intersección es:</p>
+<p>\[ \boxed{ r:\;(x,y,z)=(1,2,0)+t(2,1,-3) } \]</p>
+<p><strong>Comprobación:</strong> el vector director es perpendicular a ambos vectores normales:</p>
+<p>\[ (2,1,-3)\cdot(1,1,1)=0 \]</p>
+<p>\[ (2,1,-3)\cdot(2,-1,1)=0 \]</p>
+</details></li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795493432426-yf7m2z3sf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estudia la posición relativa de los planos \\(\\pi_1\\) y \\(\\pi_2\\) en cada ejercicio. Justifica tu respuesta mediante cálculos.</p>\n<p>Si los planos son secantes, determina la recta de intersección en forma paramétrica o vectorial, según se indique.</p>\n<ol>\n<li>\n<p><strong>Ejercicio 1. Planos en forma general</strong></p>\n<p>Estudia la posición relativa de los planos:</p>\n<p>\\[ \\pi_1:\\; 2x-y+3z=5 \\qquad \\pi_2:\\; 4x-2y+6z=7 \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Comparamos los vectores normales:</strong></p>\n<p>\\[ \\vec n_1=(2,-1,3),\\qquad \\vec n_2=(4,-2,6)=2\\vec n_1 \\]</p>\n<p>Son proporcionales.</p>\n<p><strong>2. Comparamos los términos independientes:</strong></p>\n<p>Si multiplicamos la primera ecuación por 2:</p>\n<p>\\[ 4x-2y+6z=10 \\]</p>\n<p>Pero la segunda ecuación exige:</p>\n<p>\\[ 4x-2y+6z=7 \\]</p>\n<p>Las ecuaciones son incompatibles.</p>\n<p><strong>Conclusión:</strong> los planos son <strong>paralelos distintos</strong>, sin puntos comunes.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 2. Plano general y plano punto-normal</strong></p>\n<p>Se consideran:</p>\n<p>\\[ \\pi_1:\\; 3x+2y-z=4 \\]</p>\n<p>El plano \\(\\pi_2\\) pasa por \\(P=(2,0,2)\\) y tiene como vector normal \\(\\vec n=(6,4,-2)\\).</p>\n<p>Estudia la posición relativa de ambos planos.</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Obtenemos la ecuación de \\(\\pi_2\\):</strong></p>\n<p>\\[ 6(x-2)+4(y-0)-2(z-2)=0 \\]</p>\n<p>Desarrollamos:</p>\n<p>\\[ 6x-12+4y-2z+4=0 \\]</p>\n<p>\\[ \\pi_2:\\;6x+4y-2z=8 \\]</p>\n<p><strong>2. Comparamos las ecuaciones:</strong></p>\n<p>\\[ 2(3x+2y-z)=2\\cdot4 \\]</p>\n<p>\\[ 6x+4y-2z=8 \\]</p>\n<p>La segunda ecuación es exactamente el doble de la primera.</p>\n<p><strong>Conclusión:</strong> los planos son <strong>coincidentes</strong>.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 3. Dos planos secantes</strong></p>\n<p>Determina la posición relativa de los planos y, si son secantes, halla la recta de intersección en forma paramétrica.</p>\n<p>\\[ \\pi_1:\\;x+y+z=4 \\]</p>\n<p>\\[ \\pi_2:\\;2x-y+z=2 \\]</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Vectores normales:</strong></p>\n<p>\\[ \\vec n_1=(1,1,1),\\qquad \\vec n_2=(2,-1,1) \\]</p>\n<p>No son proporcionales.</p>\n<p>Por tanto, los planos son <strong>secantes</strong> y se cortan en una recta.</p>\n<p><strong>2. Calculamos la recta de intersección.</strong></p>\n<p>Tomamos \\(z=t\\).</p>\n<p>El sistema queda:</p>\n<p>\\[ \\begin{cases} x+y=4-t\\\\ 2x-y=2-t \\end{cases} \\]</p>\n<p>Sumamos ambas ecuaciones:</p>\n<p>\\[ 3x=6-2t \\]</p>\n<p>\\[ x=2-\\frac23t \\]</p>\n<p>Despejamos \\(y\\):</p>\n<p>\\[ y=4-t-\\left(2-\\frac23t\\right) \\]</p>\n<p>\\[ y=2-\\frac13t \\]</p>\n<p><strong>Recta de intersección:</strong></p>\n<p>\\[ r:\\begin{cases} x=2-\\dfrac23t\\\\ y=2-\\dfrac13t\\\\ z=t \\end{cases} \\]</p>\n<p>Un punto de la recta es \\(P=(2,2,0)\\) y un vector director proporcional al obtenido es:</p>\n<p>\\[ \\vec v=(-2,-1,3) \\]</p>\n<p>También podemos escribir:</p>\n<p>\\[ r:\\;(x,y,z)=(2,2,0)+\\lambda(-2,-1,3) \\]</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 4. Plano general y plano paramétrico</strong></p>\n<p>Estudia la posición relativa de:</p>\n<p>\\[ \\pi_1:\\;x+2y-z=3 \\]</p>\n<p>\\[ \\pi_2:\\;(x,y,z)= (1,0,2)+s(1,1,0)+t(0,1,2) \\]</p>\n<p>Si son secantes, determina la recta de intersección.</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Obtenemos un vector normal de \\(\\pi_2\\).</strong></p>\n<p>Sus vectores directores son:</p>\n<p>\\[ \\vec u=(1,1,0),\\qquad \\vec v=(0,1,2) \\]</p>\n<p>Calculamos el producto vectorial:</p>\n<p>\\[ \\vec n_2=\\vec u\\times\\vec v =(2,-2,1) \\]</p>\n<p>La ecuación de \\(\\pi_2\\) es:</p>\n<p>\\[ 2(x-1)-2y+(z-2)=0 \\]</p>\n<p>\\[ \\pi_2:\\;2x-2y+z=4 \\]</p>\n<p><strong>2. Posición relativa:</strong></p>\n<p>\\[ \\vec n_1=(1,2,-1),\\qquad \\vec n_2=(2,-2,1) \\]</p>\n<p>Los vectores normales no son proporcionales.</p>\n<p>Por tanto, los planos son <strong>secantes</strong>.</p>\n<p><strong>3. Hallamos la recta de intersección.</strong></p>\n<p>Tomamos \\(y=t\\).</p>\n<p>\\[ \\begin{cases} x-z=3-2t\\\\ 2x+z=4+2t \\end{cases} \\]</p>\n<p>Sumamos:</p>\n<p>\\[ 3x=7 \\Rightarrow x=\\frac73 \\]</p>\n<p>De la primera ecuación:</p>\n<p>\\[ z=\\frac73-3+2t =-\\frac23+2t \\]</p>\n<p><strong>Recta de intersección:</strong></p>\n<p>\\[ r:\\begin{cases} x=\\dfrac73\\\\ y=t\\\\ z=-\\dfrac23+2t \\end{cases} \\]</p>\n<p>En forma vectorial:</p>\n<p>\\[ r:\\;(x,y,z)= \\left(\\frac73,0,-\\frac23\\right) +t(0,1,2) \\]</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 5. Plano definido por tres puntos</strong></p>\n<p>El plano \\(\\pi_1\\) pasa por los puntos:</p>\n<p>\\[ A=(1,0,1),\\quad B=(2,1,1),\\quad C=(1,1,2) \\]</p>\n<p>El segundo plano tiene ecuación:</p>\n<p>\\[ \\pi_2:\\;x-y+z=1 \\]</p>\n<p>Estudia la posición relativa de los dos planos. Si son secantes, determina la recta de intersección.</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>1. Calculamos la ecuación de \\(\\pi_1\\).</strong></p>\n<p>Construimos dos vectores del plano:</p>\n<p>\\[ \\overrightarrow{AB}=(1,1,0) \\]</p>\n<p>\\[ \\overrightarrow{AC}=(0,1,1) \\]</p>\n<p>Su producto vectorial es:</p>\n<p>\\[ \\vec n_1= \\overrightarrow{AB}\\times\\overrightarrow{AC} =(1,-1,1) \\]</p>\n<p>Utilizamos el punto \\(A=(1,0,1)\\):</p>\n<p>\\[ (x-1)-y+(z-1)=0 \\]</p>\n<p>\\[ \\pi_1:\\;x-y+z=2 \\]</p>\n<p><strong>2. Comparamos con el segundo plano:</strong></p>\n<p>\\[ \\pi_1:\\;x-y+z=2 \\]</p>\n<p>\\[ \\pi_2:\\;x-y+z=1 \\]</p>\n<p>Los dos planos tienen el mismo vector normal:</p>\n<p>\\[ \\vec n_1=\\vec n_2=(1,-1,1) \\]</p>\n<p>Sin embargo, los términos independientes son diferentes.</p>\n<p><strong>Conclusión:</strong> los planos son <strong>paralelos distintos</strong>.</p>\n<p>No existe recta de intersección.</p>\n</details></li>\n<li>\n<p><strong>Ejercicio 6. Recta de intersección mediante producto vectorial</strong></p>\n<p>Se consideran los planos:</p>\n<p>\\[ \\pi_1:\\;x+y+z=3 \\]</p>\n<p>\\[ \\pi_2:\\;2x-y+z=0 \\]</p>\n<p>a) Estudia su posición relativa.</p>\n<p>b) Si son secantes, calcula un vector director de la recta de intersección mediante el producto vectorial de los vectores normales.</p>\n<p>c) Encuentra un punto común y escribe la ecuación vectorial de la recta de intersección.</p>\n<details>\n<summary>Ver solución</summary>\n<p><strong>a) Posición relativa</strong></p>\n<p>Los vectores normales son:</p>\n<p>\\[ \\vec n_1=(1,1,1),\\qquad \\vec n_2=(2,-1,1) \\]</p>\n<p>No son proporcionales.</p>\n<p>Los planos son <strong>secantes</strong>.</p>\n<p><strong>b) Vector director de la intersección</strong></p>\n<p>\\[ \\vec v_r=\\vec n_1\\times\\vec n_2 \\]</p>\n<p>\\[ \\vec v_r= \\begin{vmatrix} \\vec i&amp;\\vec j&amp;\\vec k\\\\ 1&amp;1&amp;1\\\\ 2&amp;-1&amp;1 \\end{vmatrix} =(2,1,-3) \\]</p>\n<p><strong>c) Buscamos un punto común.</strong></p>\n<p>Tomamos \\(z=0\\).</p>\n<p>\\[ \\begin{cases} x+y=3\\\\ 2x-y=0 \\end{cases} \\]</p>\n<p>Sumando:</p>\n<p>\\[ 3x=3\\Rightarrow x=1 \\]</p>\n<p>\\[ y=2 \\]</p>\n<p>Un punto común es:</p>\n<p>\\[ P=(1,2,0) \\]</p>\n<p>Por tanto, la recta de intersección es:</p>\n<p>\\[ \\boxed{ r:\\;(x,y,z)=(1,2,0)+t(2,1,-3) } \\]</p>\n<p><strong>Comprobación:</strong> el vector director es perpendicular a ambos vectores normales:</p>\n<p>\\[ (2,1,-3)\\cdot(1,1,1)=0 \\]</p>\n<p>\\[ (2,1,-3)\\cdot(2,-1,1)=0 \\]</p>\n</details></li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+      <odeBlockId>block-mwu6zoes-58a23lsst</odeBlockId>
+      <blockName>Puntos colineales - coplanarios</blockName>
+      <iconName>udl_exp_lee</iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mw038n2u-o7hhtelns</odePageId>
+          <odeBlockId>block-mwu6zoes-58a23lsst</odeBlockId>
+          <odeIdeviceId>idevice-1795494372435-zsyh6q86t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><iframe width="420" height="263" style="border: 0; overflow: hidden;" src="https://mediateca.educa.madrid.org/video/6mleav7p4njm8m7v/fs" frameborder="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe></p>
+<h3>Puntos colineales y coplanarios</h3>
+<p>Un conjunto de puntos es <strong>colineal</strong> si todos están en una misma recta, y es <strong>coplanario</strong> si todos están en un mismo plano.</p>
+<p>Dos puntos distintos determinan siempre una recta, y tres puntos no colineales determinan siempre un plano.</p>
+<p>La pregunta interesante es cuándo un tercer punto está en la recta, o un cuarto punto está en el plano.</p>
+<div style="text-align: center; margin-bottom: 15px;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 180" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;" role="img" aria-label="Puntos colineales, no colineales, coplanarios y no coplanarios"> <!-- Colineales --> <g transform="translate(0,0)"> <line x1="15" y1="122" x2="135" y2="47" stroke="#d62828" stroke-width="2.5" stroke-linecap="round"></line> <circle cx="35" cy="109.5" r="4.5" fill="#000000"></circle> <circle cx="80" cy="81.4" r="4.5" fill="#000000"></circle> <circle cx="120" cy="56.4" r="4.5" fill="#000000"></circle> <text x="22" y="100" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">A</text> <text x="68" y="72" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">B</text> <text x="108" y="48" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">C</text> <text x="75" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Colineales</text> </g> <!-- No colineales --> <g transform="translate(150,0)"> <polygon points="30,120 120,100 75,45" fill="#fde68a" fill-opacity="0.5" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,4"></polygon> <circle cx="30" cy="120" r="4.5" fill="#000000"></circle> <circle cx="120" cy="100" r="4.5" fill="#000000"></circle> <circle cx="75" cy="45" r="4.5" fill="#000000"></circle> <text x="14" y="133" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">A</text> <text x="126" y="110" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">B</text> <text x="82" y="42" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">C</text> <text x="75" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">No colineales</text> </g> <!-- Coplanarios --> <g transform="translate(300,0)"> <polygon points="10,135 125,135 148,90 33,90" fill="#dbeafe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="1.5"></polygon> <circle cx="40" cy="125" r="4.5" fill="#000000"></circle> <circle cx="105" cy="125" r="4.5" fill="#000000"></circle> <circle cx="125" cy="100" r="4.5" fill="#000000"></circle> <circle cx="62" cy="100" r="4.5" fill="#000000"></circle> <text x="28" y="124" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">A</text> <text x="98" y="148" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">B</text> <text x="132" y="110" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">C</text> <text x="52" y="114" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">D</text> <text x="75" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">Coplanarios</text> </g> <!-- No coplanarios --> <g transform="translate(450,0)"> <polygon points="10,135 125,135 148,90 33,90" fill="#dbeafe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="1.5"></polygon> <line x1="75" y1="40" x2="75" y2="105" stroke="#888888" stroke-width="1.5" stroke-dasharray="5,4"></line> <circle cx="40" cy="125" r="4.5" fill="#000000"></circle> <circle cx="105" cy="125" r="4.5" fill="#000000"></circle> <circle cx="125" cy="100" r="4.5" fill="#000000"></circle> <circle cx="75" cy="40" r="4.5" fill="#d62828"></circle> <text x="28" y="124" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">A</text> <text x="98" y="148" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">B</text> <text x="132" y="110" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#000000">C</text> <text x="84" y="44" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#d62828">D</text> <text x="75" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#000000">No coplanarios</text> </g> </svg></div>
+<h3>Método</h3>
+<p>Fijamos un punto, \(A\), y construimos los vectores que lo unen con los demás: \(\overrightarrow{AB}\), \(\overrightarrow{AC}\) y, si hay cuatro puntos, \(\overrightarrow{AD}\).</p>
+<p><strong>Tres puntos colineales.</strong> \(A\), \(B\) y \(C\) están alineados si \(\overrightarrow{AB}\) y \(\overrightarrow{AC}\) tienen la misma dirección, es decir, si son <strong>proporcionales</strong>:</p>
+<p>\[ \boxed{ \overrightarrow{AC}=k\,\overrightarrow{AB} \quad\Longleftrightarrow\quad \frac{x_{AC}}{x_{AB}}=\frac{y_{AC}}{y_{AB}}=\frac{z_{AC}}{z_{AB}} } \]</p>
+<p>En \(\mathbb{R}^3\), también se cumple \(\overrightarrow{AB}\times\overrightarrow{AC}=\vec{0}\). En \(\mathbb{R}^2\), basta con que el determinante de los dos vectores sea cero:</p>
+<p>\[ \begin{vmatrix} x_{AB} &amp; y_{AB}\\ x_{AC} &amp; y_{AC} \end{vmatrix}=0 \]</p>
+<p><strong>Cuatro puntos coplanarios.</strong> \(A\), \(B\), \(C\) y \(D\) están en un mismo plano si los tres vectores \(\overrightarrow{AB}\), \(\overrightarrow{AC}\) y \(\overrightarrow{AD}\) son <strong>linealmente dependientes</strong>, es decir, si su determinante (que se calcula con la regla de Sarrus) es cero:</p>
+<p>\[ \boxed{ \begin{vmatrix} x_{AB} &amp; y_{AB} &amp; z_{AB}\\ x_{AC} &amp; y_{AC} &amp; z_{AC}\\ x_{AD} &amp; y_{AD} &amp; z_{AD} \end{vmatrix}=0 } \]</p>
+<p>Si el determinante es distinto de cero, los cuatro puntos <strong>no son coplanarios</strong> y forman un tetraedro, cuyo volumen es \(V=\dfrac{|\det|}{6}\).</p>
+<p><strong>Otro método:</strong> calcular el plano que pasa por \(A\), \(B\) y \(C\) y comprobar si \(D\) lo cumple.</p>
+<h3>Ejemplos</h3>
+<div class="exe-fx exe-tabs">
+<h2>1. Colineales</h2>
+<p>Puntos \(A=(1,2,3)\), \(B=(3,1,4)\) y \(C=(7,-1,6)\).</p>
+<p>\[ \overrightarrow{AB}=(2,-1,1) \qquad\qquad \overrightarrow{AC}=(6,-3,3) \]</p>
+<p><strong>¿Son proporcionales?</strong></p>
+<p>\[ \frac{6}{2}=\frac{-3}{-1}=\frac{3}{1}=3 \]</p>
+<p>Las tres razones coinciden: \(\overrightarrow{AC}=3\,\overrightarrow{AB}\). Los puntos son <strong>colineales</strong>.</p>
+<p><em>Comprobación:</em> \(\overrightarrow{AB}\times\overrightarrow{AC}=(0,0,0)\).</p>
+<p><strong>En \(\mathbb{R}^2\)</strong>, con \(A=(1,1)\), \(B=(3,2)\) y \(C=(7,4)\): \(\overrightarrow{AB}=(2,1)\) y \(\overrightarrow{AC}=(6,3)\).</p>
+<p>\[ \begin{vmatrix} 2 &amp; 1\\ 6 &amp; 3 \end{vmatrix}=2\cdot3-6\cdot1=0 \]</p>
+<p>El determinante es 0, luego también son <strong>colineales</strong>.</p>
+<h2>2. No colineales</h2>
+<p>Puntos \(A=(1,0,2)\), \(B=(2,1,4)\) y \(C=(0,3,1)\).</p>
+<p>\[ \overrightarrow{AB}=(1,1,2) \qquad\qquad \overrightarrow{AC}=(-1,3,-1) \]</p>
+<p><strong>¿Son proporcionales?</strong></p>
+<p>\[ \frac{1}{-1}=-1 \;\neq\; \frac{1}{3} \]</p>
+<p>No lo son, luego los puntos <strong>no son colineales</strong>. Por tanto, determinan un plano, cuya normal es:</p>
+<p>\[ \vec{n}=\overrightarrow{AB}\times\overrightarrow{AC}=\begin{vmatrix} \vec{i} &amp; \vec{j} &amp; \vec{k}\\ 1 &amp; 1 &amp; 2\\ -1 &amp; 3 &amp; -1 \end{vmatrix}=(-7,-1,4) \]</p>
+<p>Imponiendo que pase por \(A\), el plano es:</p>
+<p>\[ 7x+y-4z+1=0 \]</p>
+<p><em>Comprobación:</em> \(B\): \(14+1-16+1=0\) ✓ y \(C\): \(0+3-4+1=0\) ✓.</p>
+<h2>3. Coplanarios</h2>
+<p>Puntos \(A=(1,0,0)\), \(B=(0,1,0)\), \(C=(0,0,1)\) y \(D=(1,1,-1)\).</p>
+<p>\[ \overrightarrow{AB}=(-1,1,0) \qquad \overrightarrow{AC}=(-1,0,1) \qquad \overrightarrow{AD}=(0,1,-1) \]</p>
+<p><strong>Determinante</strong> (por Sarrus):</p>
+<p>\[ \begin{vmatrix} -1 &amp; 1 &amp; 0\\ -1 &amp; 0 &amp; 1\\ 0 &amp; 1 &amp; -1 \end{vmatrix} = \big(0+0+0\big)-\big(0+(-1)+1\big)=0 \]</p>
+<p>El determinante es 0, luego los vectores son linealmente dependientes y los cuatro puntos son <strong>coplanarios</strong>.</p>
+<p><em>Comprobación:</em> \(A\), \(B\) y \(C\) determinan el plano \(x+y+z=1\), y \(D\) lo cumple: \(1+1-1=1\). ✓</p>
+<h2>4. No coplanarios</h2>
+<p>Puntos \(A=(1,0,0)\), \(B=(0,1,0)\), \(C=(0,0,1)\) y \(D=(1,1,1)\).</p>
+<p>\[ \overrightarrow{AB}=(-1,1,0) \qquad \overrightarrow{AC}=(-1,0,1) \qquad \overrightarrow{AD}=(0,1,1) \]</p>
+<p><strong>Determinante</strong> (por Sarrus):</p>
+<p>\[ \begin{vmatrix} -1 &amp; 1 &amp; 0\\ -1 &amp; 0 &amp; 1\\ 0 &amp; 1 &amp; 1 \end{vmatrix} = \big(0+0+0\big)-\big(0+(-1)+(-1)\big)=2\neq0 \]</p>
+<p>El determinante es distinto de 0, luego los cuatro puntos <strong>no son coplanarios</strong>. Forman un tetraedro de volumen:</p>
+<p>\[ V=\frac{|2|}{6}=\frac13 \]</p>
+<p><em>Comprobación:</em> \(A\), \(B\) y \(C\) determinan el plano \(x+y+z=1\), y \(D\) no lo cumple: \(1+1+1=3\neq1\). ✓</p>
+</div>
+<p><br /></p>
+<div style="border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;">
+<p style="margin: 0 0 8px 0;"><strong style="color: #c62828;">Idea clave</strong></p>
+<div style="text-align: center;"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 600 210" width="100%" style="max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;" role="img" aria-label="Diagramas de decisión para puntos colineales y coplanarios"> <defs> <marker id="pcFlecha" markerwidth="10" markerheight="8" refx="9" refy="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#555555"></path></marker> </defs> <!-- Conexiones --> <g stroke="#555555" stroke-width="1.8" fill="none" marker-end="url(#pcFlecha)"> <line x1="110" y1="56" x2="82" y2="118"></line> <line x1="190" y1="56" x2="218" y2="118"></line> <line x1="410" y1="56" x2="382" y2="118"></line> <line x1="490" y1="56" x2="518" y2="118"></line> </g> <!-- Etiquetas Sí / No --> <g font-family="Georgia, serif" font-size="15" font-weight="bold"> <text x="78" y="92" fill="#2e9e1f">Sí</text> <text x="208" y="92" fill="#c62828">No</text> <text x="378" y="92" fill="#2e9e1f">Sí</text> <text x="508" y="92" fill="#c62828">No</text> </g> <!-- Decisiones --> <g font-family="Georgia, serif" font-size="14" fill="#000000" text-anchor="middle"> <rect x="20" y="10" width="260" height="46" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="150" y="28">Tres puntos A, B, C:</text> <text x="150" y="46">¿AB y AC proporcionales?</text> <rect x="320" y="10" width="260" height="46" rx="22" fill="#ffffff" stroke="#c62828" stroke-width="2"></rect> <text x="450" y="28">Cuatro puntos A, B, C, D:</text> <text x="450" y="46">¿det(AB, AC, AD) = 0?</text> </g> <!-- Resultados --> <g font-family="Georgia, serif" text-anchor="middle" fill="#000000"> <rect x="20" y="120" width="125" height="76" rx="8" fill="#dcfce7" stroke="#2e9e1f" stroke-width="2"></rect> <text x="82" y="144" font-size="16" font-weight="bold">Colineales</text> <text x="82" y="165" font-size="12">AC = k · AB</text> <text x="82" y="183" font-size="12">AB × AC = 0</text> <rect x="160" y="120" width="125" height="76" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"></rect> <text x="222" y="144" font-size="15" font-weight="bold">No colineales</text> <text x="222" y="165" font-size="12">determinan</text> <text x="222" y="183" font-size="12">un plano</text> <rect x="320" y="120" width="125" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"></rect> <text x="382" y="144" font-size="16" font-weight="bold">Coplanarios</text> <text x="382" y="165" font-size="12">AB, AC, AD</text> <text x="382" y="183" font-size="12">dependientes</text> <rect x="460" y="120" width="125" height="76" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"></rect> <text x="522" y="144" font-size="15" font-weight="bold">No coplanarios</text> <text x="522" y="165" font-size="12">tetraedro</text> <text x="522" y="183" font-size="12">V = |det| / 6</text> </g> </svg></div>
+<p style="margin: 8px 0px 0px; text-align: center;">Aquí \(AB\), \(AC\) y \(AD\) son los vectores \(\overrightarrow{AB}\), \(\overrightarrow{AC}\) y \(\overrightarrow{AD}\).</p>
+</div>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795494372435-zsyh6q86t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><iframe width=\"420\" height=\"263\" style=\"border: 0; overflow: hidden;\" src=\"https://mediateca.educa.madrid.org/video/6mleav7p4njm8m7v/fs\" frameborder=\"0\" scrolling=\"no\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<h3>Puntos colineales y coplanarios</h3>\n<p>Un conjunto de puntos es <strong>colineal</strong> si todos están en una misma recta, y es <strong>coplanario</strong> si todos están en un mismo plano.</p>\n<p>Dos puntos distintos determinan siempre una recta, y tres puntos no colineales determinan siempre un plano.</p>\n<p>La pregunta interesante es cuándo un tercer punto está en la recta, o un cuarto punto está en el plano.</p>\n<div style=\"text-align: center; margin-bottom: 15px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 180\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #cccccc; border-radius: 4px;\" role=\"img\" aria-label=\"Puntos colineales, no colineales, coplanarios y no coplanarios\"> <!-- Colineales --> <g transform=\"translate(0,0)\"> <line x1=\"15\" y1=\"122\" x2=\"135\" y2=\"47\" stroke=\"#d62828\" stroke-width=\"2.5\" stroke-linecap=\"round\"></line> <circle cx=\"35\" cy=\"109.5\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"80\" cy=\"81.4\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"120\" cy=\"56.4\" r=\"4.5\" fill=\"#000000\"></circle> <text x=\"22\" y=\"100\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">A</text> <text x=\"68\" y=\"72\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">B</text> <text x=\"108\" y=\"48\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">C</text> <text x=\"75\" y=\"165\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Colineales</text> </g> <!-- No colineales --> <g transform=\"translate(150,0)\"> <polygon points=\"30,120 120,100 75,45\" fill=\"#fde68a\" fill-opacity=\"0.5\" stroke=\"#d97706\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"></polygon> <circle cx=\"30\" cy=\"120\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"120\" cy=\"100\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"75\" cy=\"45\" r=\"4.5\" fill=\"#000000\"></circle> <text x=\"14\" y=\"133\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">A</text> <text x=\"126\" y=\"110\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">B</text> <text x=\"82\" y=\"42\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">C</text> <text x=\"75\" y=\"165\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">No colineales</text> </g> <!-- Coplanarios --> <g transform=\"translate(300,0)\"> <polygon points=\"10,135 125,135 148,90 33,90\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></polygon> <circle cx=\"40\" cy=\"125\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"105\" cy=\"125\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"125\" cy=\"100\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"62\" cy=\"100\" r=\"4.5\" fill=\"#000000\"></circle> <text x=\"28\" y=\"124\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">A</text> <text x=\"98\" y=\"148\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">B</text> <text x=\"132\" y=\"110\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">C</text> <text x=\"52\" y=\"114\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">D</text> <text x=\"75\" y=\"165\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">Coplanarios</text> </g> <!-- No coplanarios --> <g transform=\"translate(450,0)\"> <polygon points=\"10,135 125,135 148,90 33,90\" fill=\"#dbeafe\" fill-opacity=\"0.8\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"></polygon> <line x1=\"75\" y1=\"40\" x2=\"75\" y2=\"105\" stroke=\"#888888\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"></line> <circle cx=\"40\" cy=\"125\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"105\" cy=\"125\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"125\" cy=\"100\" r=\"4.5\" fill=\"#000000\"></circle> <circle cx=\"75\" cy=\"40\" r=\"4.5\" fill=\"#d62828\"></circle> <text x=\"28\" y=\"124\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">A</text> <text x=\"98\" y=\"148\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">B</text> <text x=\"132\" y=\"110\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#000000\">C</text> <text x=\"84\" y=\"44\" font-family=\"Georgia, serif\" font-size=\"16\" font-style=\"italic\" fill=\"#d62828\">D</text> <text x=\"75\" y=\"165\" text-anchor=\"middle\" font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\">No coplanarios</text> </g> </svg></div>\n<h3>Método</h3>\n<p>Fijamos un punto, \\(A\\), y construimos los vectores que lo unen con los demás: \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AC}\\) y, si hay cuatro puntos, \\(\\overrightarrow{AD}\\).</p>\n<p><strong>Tres puntos colineales.</strong> \\(A\\), \\(B\\) y \\(C\\) están alineados si \\(\\overrightarrow{AB}\\) y \\(\\overrightarrow{AC}\\) tienen la misma dirección, es decir, si son <strong>proporcionales</strong>:</p>\n<p>\\[ \\boxed{ \\overrightarrow{AC}=k\\,\\overrightarrow{AB} \\quad\\Longleftrightarrow\\quad \\frac{x_{AC}}{x_{AB}}=\\frac{y_{AC}}{y_{AB}}=\\frac{z_{AC}}{z_{AB}} } \\]</p>\n<p>En \\(\\mathbb{R}^3\\), también se cumple \\(\\overrightarrow{AB}\\times\\overrightarrow{AC}=\\vec{0}\\). En \\(\\mathbb{R}^2\\), basta con que el determinante de los dos vectores sea cero:</p>\n<p>\\[ \\begin{vmatrix} x_{AB} &amp; y_{AB}\\\\ x_{AC} &amp; y_{AC} \\end{vmatrix}=0 \\]</p>\n<p><strong>Cuatro puntos coplanarios.</strong> \\(A\\), \\(B\\), \\(C\\) y \\(D\\) están en un mismo plano si los tres vectores \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AC}\\) y \\(\\overrightarrow{AD}\\) son <strong>linealmente dependientes</strong>, es decir, si su determinante (que se calcula con la regla de Sarrus) es cero:</p>\n<p>\\[ \\boxed{ \\begin{vmatrix} x_{AB} &amp; y_{AB} &amp; z_{AB}\\\\ x_{AC} &amp; y_{AC} &amp; z_{AC}\\\\ x_{AD} &amp; y_{AD} &amp; z_{AD} \\end{vmatrix}=0 } \\]</p>\n<p>Si el determinante es distinto de cero, los cuatro puntos <strong>no son coplanarios</strong> y forman un tetraedro, cuyo volumen es \\(V=\\dfrac{|\\det|}{6}\\).</p>\n<p><strong>Otro método:</strong> calcular el plano que pasa por \\(A\\), \\(B\\) y \\(C\\) y comprobar si \\(D\\) lo cumple.</p>\n<h3>Ejemplos</h3>\n<div class=\"exe-fx exe-tabs\">\n<h2>1. Colineales</h2>\n<p>Puntos \\(A=(1,2,3)\\), \\(B=(3,1,4)\\) y \\(C=(7,-1,6)\\).</p>\n<p>\\[ \\overrightarrow{AB}=(2,-1,1) \\qquad\\qquad \\overrightarrow{AC}=(6,-3,3) \\]</p>\n<p><strong>¿Son proporcionales?</strong></p>\n<p>\\[ \\frac{6}{2}=\\frac{-3}{-1}=\\frac{3}{1}=3 \\]</p>\n<p>Las tres razones coinciden: \\(\\overrightarrow{AC}=3\\,\\overrightarrow{AB}\\). Los puntos son <strong>colineales</strong>.</p>\n<p><em>Comprobación:</em> \\(\\overrightarrow{AB}\\times\\overrightarrow{AC}=(0,0,0)\\).</p>\n<p><strong>En \\(\\mathbb{R}^2\\)</strong>, con \\(A=(1,1)\\), \\(B=(3,2)\\) y \\(C=(7,4)\\): \\(\\overrightarrow{AB}=(2,1)\\) y \\(\\overrightarrow{AC}=(6,3)\\).</p>\n<p>\\[ \\begin{vmatrix} 2 &amp; 1\\\\ 6 &amp; 3 \\end{vmatrix}=2\\cdot3-6\\cdot1=0 \\]</p>\n<p>El determinante es 0, luego también son <strong>colineales</strong>.</p>\n<h2>2. No colineales</h2>\n<p>Puntos \\(A=(1,0,2)\\), \\(B=(2,1,4)\\) y \\(C=(0,3,1)\\).</p>\n<p>\\[ \\overrightarrow{AB}=(1,1,2) \\qquad\\qquad \\overrightarrow{AC}=(-1,3,-1) \\]</p>\n<p><strong>¿Son proporcionales?</strong></p>\n<p>\\[ \\frac{1}{-1}=-1 \\;\\neq\\; \\frac{1}{3} \\]</p>\n<p>No lo son, luego los puntos <strong>no son colineales</strong>. Por tanto, determinan un plano, cuya normal es:</p>\n<p>\\[ \\vec{n}=\\overrightarrow{AB}\\times\\overrightarrow{AC}=\\begin{vmatrix} \\vec{i} &amp; \\vec{j} &amp; \\vec{k}\\\\ 1 &amp; 1 &amp; 2\\\\ -1 &amp; 3 &amp; -1 \\end{vmatrix}=(-7,-1,4) \\]</p>\n<p>Imponiendo que pase por \\(A\\), el plano es:</p>\n<p>\\[ 7x+y-4z+1=0 \\]</p>\n<p><em>Comprobación:</em> \\(B\\): \\(14+1-16+1=0\\) ✓ y \\(C\\): \\(0+3-4+1=0\\) ✓.</p>\n<h2>3. Coplanarios</h2>\n<p>Puntos \\(A=(1,0,0)\\), \\(B=(0,1,0)\\), \\(C=(0,0,1)\\) y \\(D=(1,1,-1)\\).</p>\n<p>\\[ \\overrightarrow{AB}=(-1,1,0) \\qquad \\overrightarrow{AC}=(-1,0,1) \\qquad \\overrightarrow{AD}=(0,1,-1) \\]</p>\n<p><strong>Determinante</strong> (por Sarrus):</p>\n<p>\\[ \\begin{vmatrix} -1 &amp; 1 &amp; 0\\\\ -1 &amp; 0 &amp; 1\\\\ 0 &amp; 1 &amp; -1 \\end{vmatrix} = \\big(0+0+0\\big)-\\big(0+(-1)+1\\big)=0 \\]</p>\n<p>El determinante es 0, luego los vectores son linealmente dependientes y los cuatro puntos son <strong>coplanarios</strong>.</p>\n<p><em>Comprobación:</em> \\(A\\), \\(B\\) y \\(C\\) determinan el plano \\(x+y+z=1\\), y \\(D\\) lo cumple: \\(1+1-1=1\\). ✓</p>\n<h2>4. No coplanarios</h2>\n<p>Puntos \\(A=(1,0,0)\\), \\(B=(0,1,0)\\), \\(C=(0,0,1)\\) y \\(D=(1,1,1)\\).</p>\n<p>\\[ \\overrightarrow{AB}=(-1,1,0) \\qquad \\overrightarrow{AC}=(-1,0,1) \\qquad \\overrightarrow{AD}=(0,1,1) \\]</p>\n<p><strong>Determinante</strong> (por Sarrus):</p>\n<p>\\[ \\begin{vmatrix} -1 &amp; 1 &amp; 0\\\\ -1 &amp; 0 &amp; 1\\\\ 0 &amp; 1 &amp; 1 \\end{vmatrix} = \\big(0+0+0\\big)-\\big(0+(-1)+(-1)\\big)=2\\neq0 \\]</p>\n<p>El determinante es distinto de 0, luego los cuatro puntos <strong>no son coplanarios</strong>. Forman un tetraedro de volumen:</p>\n<p>\\[ V=\\frac{|2|}{6}=\\frac13 \\]</p>\n<p><em>Comprobación:</em> \\(A\\), \\(B\\) y \\(C\\) determinan el plano \\(x+y+z=1\\), y \\(D\\) no lo cumple: \\(1+1+1=3\\neq1\\). ✓</p>\n</div>\n<p><br /></p>\n<div style=\"border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;\">\n<p style=\"margin: 0 0 8px 0;\"><strong style=\"color: #c62828;\">Idea clave</strong></p>\n<div style=\"text-align: center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 600 210\" width=\"100%\" style=\"max-width: 620px; background: #ffffff; border: 1px solid #e0b4b4; border-radius: 6px;\" role=\"img\" aria-label=\"Diagramas de decisión para puntos colineales y coplanarios\"> <defs> <marker id=\"pcFlecha\" markerwidth=\"10\" markerheight=\"8\" refx=\"9\" refy=\"4\" orient=\"auto\"><path d=\"M0,0 L10,4 L0,8 Z\" fill=\"#555555\"></path></marker> </defs> <!-- Conexiones --> <g stroke=\"#555555\" stroke-width=\"1.8\" fill=\"none\" marker-end=\"url(#pcFlecha)\"> <line x1=\"110\" y1=\"56\" x2=\"82\" y2=\"118\"></line> <line x1=\"190\" y1=\"56\" x2=\"218\" y2=\"118\"></line> <line x1=\"410\" y1=\"56\" x2=\"382\" y2=\"118\"></line> <line x1=\"490\" y1=\"56\" x2=\"518\" y2=\"118\"></line> </g> <!-- Etiquetas Sí / No --> <g font-family=\"Georgia, serif\" font-size=\"15\" font-weight=\"bold\"> <text x=\"78\" y=\"92\" fill=\"#2e9e1f\">Sí</text> <text x=\"208\" y=\"92\" fill=\"#c62828\">No</text> <text x=\"378\" y=\"92\" fill=\"#2e9e1f\">Sí</text> <text x=\"508\" y=\"92\" fill=\"#c62828\">No</text> </g> <!-- Decisiones --> <g font-family=\"Georgia, serif\" font-size=\"14\" fill=\"#000000\" text-anchor=\"middle\"> <rect x=\"20\" y=\"10\" width=\"260\" height=\"46\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"150\" y=\"28\">Tres puntos A, B, C:</text> <text x=\"150\" y=\"46\">¿AB y AC proporcionales?</text> <rect x=\"320\" y=\"10\" width=\"260\" height=\"46\" rx=\"22\" fill=\"#ffffff\" stroke=\"#c62828\" stroke-width=\"2\"></rect> <text x=\"450\" y=\"28\">Cuatro puntos A, B, C, D:</text> <text x=\"450\" y=\"46\">¿det(AB, AC, AD) = 0?</text> </g> <!-- Resultados --> <g font-family=\"Georgia, serif\" text-anchor=\"middle\" fill=\"#000000\"> <rect x=\"20\" y=\"120\" width=\"125\" height=\"76\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#2e9e1f\" stroke-width=\"2\"></rect> <text x=\"82\" y=\"144\" font-size=\"16\" font-weight=\"bold\">Colineales</text> <text x=\"82\" y=\"165\" font-size=\"12\">AC = k · AB</text> <text x=\"82\" y=\"183\" font-size=\"12\">AB × AC = 0</text> <rect x=\"160\" y=\"120\" width=\"125\" height=\"76\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"></rect> <text x=\"222\" y=\"144\" font-size=\"15\" font-weight=\"bold\">No colineales</text> <text x=\"222\" y=\"165\" font-size=\"12\">determinan</text> <text x=\"222\" y=\"183\" font-size=\"12\">un plano</text> <rect x=\"320\" y=\"120\" width=\"125\" height=\"76\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"></rect> <text x=\"382\" y=\"144\" font-size=\"16\" font-weight=\"bold\">Coplanarios</text> <text x=\"382\" y=\"165\" font-size=\"12\">AB, AC, AD</text> <text x=\"382\" y=\"183\" font-size=\"12\">dependientes</text> <rect x=\"460\" y=\"120\" width=\"125\" height=\"76\" rx=\"8\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"></rect> <text x=\"522\" y=\"144\" font-size=\"15\" font-weight=\"bold\">No coplanarios</text> <text x=\"522\" y=\"165\" font-size=\"12\">tetraedro</text> <text x=\"522\" y=\"183\" font-size=\"12\">V = |det| / 6</text> </g> </svg></div>\n<p style=\"margin: 8px 0px 0px; text-align: center;\">Aquí \\(AB\\), \\(AC\\) y \\(AD\\) son los vectores \\(\\overrightarrow{AB}\\), \\(\\overrightarrow{AC}\\) y \\(\\overrightarrow{AD}\\).</p>\n</div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
           </odeComponentsProperties>
         </odeComponent>
       </odeComponents>
