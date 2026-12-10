@@ -237,8 +237,8 @@ window.__ELPX_MANIFEST__={
     "content/resources/Imagen de ChatGPT 2 oct 2026, 09_13_08.jpg",
     "content/resources/Infografía de ecuaciones de la recta en R³.jpg",
     "content/resources/Ecuaciones del plano en R³.jpg",
-    "content/resources/Posición relativa de recta y plano.png",
-    "content/resources/blobid0.png",
+    "content/resources/Posición relativa de recta y plano.jpg",
+    "content/resources/blobid0.jpg",
     "libs/elpx-manifest.js"
   ],
   "projectTitle": "S7 - Matemáticas 5p"
