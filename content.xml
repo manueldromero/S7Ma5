@@ -56,7 +56,7 @@
   </odeProperty>
   <odeProperty>
     <key>pp_modified</key>
-    <value>1796886772068</value>
+    <value>1797197580709</value>
   </odeProperty>
   <odeProperty>
     <key>pp_addExeLink</key>
@@ -663,7 +663,7 @@
     <odePagStructure>
       <odePageId>page-mqkx76g1-5miuw3eiy</odePageId>
       <odeBlockId>block-mqkx76g6-n8eoj1y2o</odeBlockId>
-      <blockName>En este tema se abordan los siguientes contenidos</blockName>
+      <blockName></blockName>
       <iconName></iconName>
       <odePagStructureOrder>0</odePagStructureOrder>
       <odePagStructureProperties>
@@ -677,7 +677,7 @@
         </odePagStructureProperty>
         <odePagStructureProperty>
           <key>allowToggle</key>
-          <value>true</value>
+          <value>false</value>
         </odePagStructureProperty>
         <odePagStructureProperty>
           <key>minimized</key>
@@ -703,10 +703,21 @@ $("p.toggle-idevice a").click();
 </script>
 </p>
 <h4><a href="https://manueldromero.github.io/S6Ma5_25-26/index.html" title="">Accede a la web de S6</a></h4>
-<p>En esta sección se irán subiendo contenidos de repaso del curso anterior</p>
-<p><img src="{{context_path}}/content/resources/underconstruction.png" title="Under construction" width="600" height="250" alt="Under construction" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Contenidos de S6 a repasar de cara al PREBAC:</p>
+<ul>
+<li>Sucesiones
+<ul>
+<li>Saber representar una sucesión de forma gráfica</li>
+<li>Saber calcular términos de una sucesión dada su término general o una expresión recurrente</li>
+<li>Saber calcular e interpretar el límite de una sucesión típica (racional, con raíces...)</li>
+<li>Saber demostrar que una sucesión es creciente o decreciente (restando \(a_n-a_{n-1}\), por ejemplo).</li>
+</ul>
+</li>
+<li>Probabilidad</li>
+</ul>
+<p><br /></p>
 </div>]]></htmlView>
-          <jsonProperties><![CDATA[{"ideviceId":"idevice-mqkx76g6-psatslykh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>\n<script>\n$(function() {\n$(\"p.toggle-idevice a\").click();\n});\n</script>\n</p>\n<h4><a href=\"https://manueldromero.github.io/S6Ma5_25-26/index.html\" title=\"\">Accede a la web de S6</a></h4>\n<p>En esta sección se irán subiendo contenidos de repaso del curso anterior</p>\n<p><img src=\"{{context_path}}/content/resources/underconstruction.png\" title=\"Under construction\" width=\"600\" height=\"250\" alt=\"Under construction\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mqkx76g6-psatslykh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>\n<script>\n$(function() {\n$(\"p.toggle-idevice a\").click();\n});\n</script>\n</p>\n<h4><a href=\"https://manueldromero.github.io/S6Ma5_25-26/index.html\" title=\"\">Accede a la web de S6</a></h4>\n<p>Contenidos de S6 a repasar de cara al PREBAC:</p>\n<ul>\n<li>Sucesiones\n<ul>\n<li>Saber representar una sucesión de forma gráfica</li>\n<li>Saber calcular términos de una sucesión dada su término general o una expresión recurrente</li>\n<li>Saber calcular e interpretar el límite de una sucesión típica (racional, con raíces...)</li>\n<li>Saber demostrar que una sucesión es creciente o decreciente (restando \\(a_n-a_{n-1}\\), por ejemplo).</li>\n</ul>\n</li>\n<li>Probabilidad</li>\n</ul>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
           <odeComponentsOrder>0</odeComponentsOrder>
           <odeComponentsProperties>
             <odeComponentsProperty>
@@ -721,6 +732,354 @@ $("p.toggle-idevice a").click();
               <key>cssClass</key>
               <value></value>
             </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mqkx76g1-5miuw3eiy</odePageId>
+      <odeBlockId>block-mxmda21k-f805igiq1</odeBlockId>
+      <blockName>Sucesiones</blockName>
+      <iconName>udl_rep_lee</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqkx76g1-5miuw3eiy</odePageId>
+          <odeBlockId>block-mxmda21k-f805igiq1</odeBlockId>
+          <odeIdeviceId>idevice-1797197987286-86rbt306e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>Resumen de teoría</h3>
+<div class="exe-fx exe-tabs">
+<h2>1. Concepto y gráfica</h2>
+<p>Una <strong>sucesión</strong> es una lista ordenada de números reales \(a_1, a_2, a_3,\dots\), es decir, una función que a cada número natural \(n\) le asigna un número \(a_n\). Se escribe \((a_n)\).</p>
+<ul>
+<li>\(a_n\) es el <strong>término general</strong> y \(n\) es el lugar (o índice) que ocupa el término.</li>
+<li><strong>Representación gráfica:</strong> se dibujan los puntos aislados \((n,\,a_n)\) en unos ejes cartesianos. Como \(n\) solo toma valores naturales, <strong>los puntos no se unen</strong> con una línea.</li>
+<li>La gráfica muestra a simple vista si la sucesión crece, decrece, oscila o se acerca a un valor.</li>
+</ul>
+<table style="border-collapse: collapse; margin: 10px auto; text-align: center;">
+<tbody>
+<tr style="background: #f1f1f1;">
+<th style="border: 1px solid #999; padding: 6px 14px;">Sucesión</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Primeros términos</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Aspecto de la gráfica</th>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(a_n=2n-1\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(1,\,3,\,5,\,7,\dots\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Puntos alineados que suben</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(a_n=\dfrac1n\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(1,\,\tfrac12,\,\tfrac13,\,\tfrac14,\dots\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Puntos que bajan acercándose al eje</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(a_n=(-1)^n\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(-1,\,1,\,-1,\,1,\dots\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Puntos que saltan entre dos alturas</td>
+</tr>
+</tbody>
+</table>
+<h2>2. Calcular términos</h2>
+<p>Una sucesión puede venir dada de dos formas:</p>
+<ul>
+<li><strong>Término general:</strong> una fórmula en \(n\). Para obtener \(a_k\) se sustituye \(n=k\). Ejemplo: si \(a_n=\dfrac{n+1}{n^2}\), entonces \(a_3=\dfrac49\).</li>
+<li><strong>Expresión recurrente:</strong> se dan el primer término (o los primeros) y una regla que calcula cada término a partir de los anteriores. Ejemplo: \(a_1=3\), \(a_n=2a_{n-1}+1\) da \(a_2=7\), \(a_3=15\), \(a_4=31,\dots\)</li>
+</ul>
+<p>Para saber si un número \(c\) es término de la sucesión, se resuelve la ecuación \(a_n=c\): hay término si la solución es un <strong>natural</strong>.</p>
+<p>Con la recurrencia hay que calcular los términos <strong>en orden</strong>, uno tras otro, porque cada uno necesita el anterior.</p>
+<h2>3. Límite</h2>
+<p>\(\lim\limits_{n\to\infty}a_n=L\) significa que, al aumentar \(n\), los términos se acercan tanto como queramos a \(L\). Si \(L\) es un número, la sucesión es <strong>convergente</strong>; si el límite es \(\pm\infty\) o no existe, es <strong>divergente</strong> (o <strong>oscilante</strong> si salta sin estabilizarse).</p>
+<p><strong>Cociente de polinomios</strong> \(\dfrac{P(n)}{Q(n)}\): se comparan los grados.</p>
+<table style="border-collapse: collapse; margin: 10px auto; text-align: center;">
+<tbody>
+<tr style="background: #f1f1f1;">
+<th style="border: 1px solid #999; padding: 6px 14px;">Grados</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Límite</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">Ejemplo</th>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">grado \(P\) &lt; grado \(Q\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(0\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(\dfrac{n+1}{n^2}\to0\)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">grado \(P\) = grado \(Q\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Cociente de coeficientes principales</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(\dfrac{2n^2+1}{3n^2-n}\to\dfrac23\)</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">grado \(P\) &gt; grado \(Q\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(+\infty\) o \(-\infty\) (según los signos)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(\dfrac{n^3}{n^2+1}\to+\infty\)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Con raíces:</strong></p>
+<ul>
+<li>Si hay una raíz en un cociente, se divide numerador y denominador por la <strong>mayor potencia de \(n\)</strong> (dentro de la raíz, \(\sqrt{n^2}=n\)).</li>
+<li>Si aparece \(\infty-\infty\) (resta de raíces o de una raíz y un término), se multiplica y divide por el <strong>conjugado</strong>: \((\sqrt a-\sqrt b)(\sqrt a+\sqrt b)=a-b\).</li>
+</ul>
+<p><strong>Sucesiones geométricas</strong> \(r^n\): tienden a \(0\) si \(|r|&lt;1\), a \(+\infty\) si \(r&gt;1\) y no tienen límite si \(r\le-1\).</p>
+<h2>4. Monotonía</h2>
+<p>Para decidir si una sucesión crece o decrece se estudia el signo de la diferencia entre dos términos consecutivos, \(a_n-a_{n-1}\) (para \(n\ge2\)).</p>
+<table style="border-collapse: collapse; margin: 10px auto; text-align: center;">
+<tbody>
+<tr style="background: #f1f1f1;">
+<th style="border: 1px solid #999; padding: 6px 14px;">Signo de \(a_n-a_{n-1}\)</th>
+<th style="border: 1px solid #999; padding: 6px 14px;">La sucesión es</th>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(&gt;0\) para todo \(n\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Estrictamente creciente</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(&lt;0\) para todo \(n\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Estrictamente decreciente</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">\(=0\) para todo \(n\)</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">Constante</td>
+</tr>
+<tr>
+<td style="border: 1px solid #999; padding: 6px 14px;">Cambia de signo</td>
+<td style="border: 1px solid #999; padding: 6px 14px;">No monótona</td>
+</tr>
+</tbody>
+</table>
+<p>Pasos: <strong>1.</strong> Se escribe \(a_n\) y \(a_{n-1}\) (sustituyendo \(n\) por \(n-1\)). <strong>2.</strong> Se resta y se simplifica, sacando factor común o común denominador. <strong>3.</strong> Se estudia el signo del resultado para \(n\ge2\).</p>
+<p><strong>Cota:</strong> si \(a_n\le M\) para todo \(n\), la sucesión está acotada superiormente; si \(a_n\ge m\), inferiormente. Una sucesión creciente y acotada superiormente es convergente.</p>
+</div>
+<p><br /></p>
+<div style="border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;">
+<p style="margin: 0 0 6px 0;"><strong style="color: #c62828;">Errores frecuentes</strong></p>
+<p style="margin: 0;"><strong>1.</strong> Unir con una línea los puntos de la gráfica de una sucesión. <strong>2.</strong> Calcular \(a_n-a_{n-1}\) como \(a_n-a_n+1\) en lugar de sustituir \(n\) por \(n-1\) en toda la fórmula. <strong>3.</strong> Decir que \(\infty-\infty=0\): es una indeterminación y hay que resolverla. <strong>4.</strong> Dar por válido un \(n\) que no es natural al resolver \(a_n=c\).</p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797197987286-86rbt306e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>Resumen de teoría</h3>\n<div class=\"exe-fx exe-tabs\">\n<h2>1. Concepto y gráfica</h2>\n<p>Una <strong>sucesión</strong> es una lista ordenada de números reales \\(a_1, a_2, a_3,\\dots\\), es decir, una función que a cada número natural \\(n\\) le asigna un número \\(a_n\\). Se escribe \\((a_n)\\).</p>\n<ul>\n<li>\\(a_n\\) es el <strong>término general</strong> y \\(n\\) es el lugar (o índice) que ocupa el término.</li>\n<li><strong>Representación gráfica:</strong> se dibujan los puntos aislados \\((n,\\,a_n)\\) en unos ejes cartesianos. Como \\(n\\) solo toma valores naturales, <strong>los puntos no se unen</strong> con una línea.</li>\n<li>La gráfica muestra a simple vista si la sucesión crece, decrece, oscila o se acerca a un valor.</li>\n</ul>\n<table style=\"border-collapse: collapse; margin: 10px auto; text-align: center;\">\n<tbody>\n<tr style=\"background: #f1f1f1;\">\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Sucesión</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Primeros términos</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Aspecto de la gráfica</th>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(a_n=2n-1\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(1,\\,3,\\,5,\\,7,\\dots\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Puntos alineados que suben</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(a_n=\\dfrac1n\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(1,\\,\\tfrac12,\\,\\tfrac13,\\,\\tfrac14,\\dots\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Puntos que bajan acercándose al eje</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(a_n=(-1)^n\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(-1,\\,1,\\,-1,\\,1,\\dots\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Puntos que saltan entre dos alturas</td>\n</tr>\n</tbody>\n</table>\n<h2>2. Calcular términos</h2>\n<p>Una sucesión puede venir dada de dos formas:</p>\n<ul>\n<li><strong>Término general:</strong> una fórmula en \\(n\\). Para obtener \\(a_k\\) se sustituye \\(n=k\\). Ejemplo: si \\(a_n=\\dfrac{n+1}{n^2}\\), entonces \\(a_3=\\dfrac49\\).</li>\n<li><strong>Expresión recurrente:</strong> se dan el primer término (o los primeros) y una regla que calcula cada término a partir de los anteriores. Ejemplo: \\(a_1=3\\), \\(a_n=2a_{n-1}+1\\) da \\(a_2=7\\), \\(a_3=15\\), \\(a_4=31,\\dots\\)</li>\n</ul>\n<p>Para saber si un número \\(c\\) es término de la sucesión, se resuelve la ecuación \\(a_n=c\\): hay término si la solución es un <strong>natural</strong>.</p>\n<p>Con la recurrencia hay que calcular los términos <strong>en orden</strong>, uno tras otro, porque cada uno necesita el anterior.</p>\n<h2>3. Límite</h2>\n<p>\\(\\lim\\limits_{n\\to\\infty}a_n=L\\) significa que, al aumentar \\(n\\), los términos se acercan tanto como queramos a \\(L\\). Si \\(L\\) es un número, la sucesión es <strong>convergente</strong>; si el límite es \\(\\pm\\infty\\) o no existe, es <strong>divergente</strong> (o <strong>oscilante</strong> si salta sin estabilizarse).</p>\n<p><strong>Cociente de polinomios</strong> \\(\\dfrac{P(n)}{Q(n)}\\): se comparan los grados.</p>\n<table style=\"border-collapse: collapse; margin: 10px auto; text-align: center;\">\n<tbody>\n<tr style=\"background: #f1f1f1;\">\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Grados</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Límite</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Ejemplo</th>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">grado \\(P\\) &lt; grado \\(Q\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(0\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(\\dfrac{n+1}{n^2}\\to0\\)</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">grado \\(P\\) = grado \\(Q\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Cociente de coeficientes principales</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(\\dfrac{2n^2+1}{3n^2-n}\\to\\dfrac23\\)</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">grado \\(P\\) &gt; grado \\(Q\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(+\\infty\\) o \\(-\\infty\\) (según los signos)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(\\dfrac{n^3}{n^2+1}\\to+\\infty\\)</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Con raíces:</strong></p>\n<ul>\n<li>Si hay una raíz en un cociente, se divide numerador y denominador por la <strong>mayor potencia de \\(n\\)</strong> (dentro de la raíz, \\(\\sqrt{n^2}=n\\)).</li>\n<li>Si aparece \\(\\infty-\\infty\\) (resta de raíces o de una raíz y un término), se multiplica y divide por el <strong>conjugado</strong>: \\((\\sqrt a-\\sqrt b)(\\sqrt a+\\sqrt b)=a-b\\).</li>\n</ul>\n<p><strong>Sucesiones geométricas</strong> \\(r^n\\): tienden a \\(0\\) si \\(|r|&lt;1\\), a \\(+\\infty\\) si \\(r&gt;1\\) y no tienen límite si \\(r\\le-1\\).</p>\n<h2>4. Monotonía</h2>\n<p>Para decidir si una sucesión crece o decrece se estudia el signo de la diferencia entre dos términos consecutivos, \\(a_n-a_{n-1}\\) (para \\(n\\ge2\\)).</p>\n<table style=\"border-collapse: collapse; margin: 10px auto; text-align: center;\">\n<tbody>\n<tr style=\"background: #f1f1f1;\">\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">Signo de \\(a_n-a_{n-1}\\)</th>\n<th style=\"border: 1px solid #999; padding: 6px 14px;\">La sucesión es</th>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(&gt;0\\) para todo \\(n\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Estrictamente creciente</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(&lt;0\\) para todo \\(n\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Estrictamente decreciente</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">\\(=0\\) para todo \\(n\\)</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Constante</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">Cambia de signo</td>\n<td style=\"border: 1px solid #999; padding: 6px 14px;\">No monótona</td>\n</tr>\n</tbody>\n</table>\n<p>Pasos: <strong>1.</strong> Se escribe \\(a_n\\) y \\(a_{n-1}\\) (sustituyendo \\(n\\) por \\(n-1\\)). <strong>2.</strong> Se resta y se simplifica, sacando factor común o común denominador. <strong>3.</strong> Se estudia el signo del resultado para \\(n\\ge2\\).</p>\n<p><strong>Cota:</strong> si \\(a_n\\le M\\) para todo \\(n\\), la sucesión está acotada superiormente; si \\(a_n\\ge m\\), inferiormente. Una sucesión creciente y acotada superiormente es convergente.</p>\n</div>\n<p><br /></p>\n<div style=\"border: 2px solid #c62828; background: #fdecea; border-radius: 8px; padding: 12px 16px; margin: 16px 0;\">\n<p style=\"margin: 0 0 6px 0;\"><strong style=\"color: #c62828;\">Errores frecuentes</strong></p>\n<p style=\"margin: 0;\"><strong>1.</strong> Unir con una línea los puntos de la gráfica de una sucesión. <strong>2.</strong> Calcular \\(a_n-a_{n-1}\\) como \\(a_n-a_n+1\\) en lugar de sustituir \\(n\\) por \\(n-1\\) en toda la fórmula. <strong>3.</strong> Decir que \\(\\infty-\\infty=0\\): es una indeterminación y hay que resolverla. <strong>4.</strong> Dar por válido un \\(n\\) que no es natural al resolver \\(a_n=c\\).</p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mqkx76g1-5miuw3eiy</odePageId>
+      <odeBlockId>block-mxmddaj4-fii7hv1yg</odeBlockId>
+      <blockName>Repasando Sucesiones en la práctica</blockName>
+      <iconName>udl_sup_escribe</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mqkx76g1-5miuw3eiy</odePageId>
+          <odeBlockId>block-mxmddaj4-fii7hv1yg</odeBlockId>
+          <odeIdeviceId>idevice-1797198138255-0nb8dg28s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>A. Representación gráfica</h3>
+<div class="exe-fx exe-accordion">
+<h2>A1. De la fórmula a la gráfica</h2>
+<p>Calcula los seis primeros términos de \(a_n=\dfrac6n\), escribe los puntos \((n,a_n)\) y describe cómo es la gráfica.</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\[ a_1=6,\quad a_2=3,\quad a_3=2,\quad a_4=\tfrac32,\quad a_5=\tfrac65,\quad a_6=1 \]</p>
+<p>Puntos: \((1,6),\ (2,3),\ (3,2),\ (4,1{,}5),\ (5,1{,}2),\ (6,1)\), sin unirlos.</p>
+<p><em>Descripción:</em> los puntos bajan cada vez más despacio y se acercan al eje horizontal sin llegar a tocarlo: la sucesión es decreciente y parece tender a \(0\). ✓</p>
+</details>
+<h2>A2. De la gráfica a la fórmula</h2>
+<p>Una sucesión tiene por gráfica los puntos \((1,3),\ (2,5),\ (3,7),\ (4,9)\). Halla su término general y calcula \(a_{50}\).</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>Los términos son \(3,5,7,9\): cada uno es el anterior más \(2\). Es una progresión aritmética con \(a_1=3\) y diferencia \(d=2\):</p>
+<p>\[ a_n=3+(n-1)\cdot2=2n+1 \]</p>
+<p>\[ a_{50}=2\cdot50+1=101 \]</p>
+<p><em>Comprobación:</em> \(a_1=3\), \(a_2=5\), \(a_3=7\), \(a_4=9\). ✓</p>
+</details>
+<h2>A3. Interpretar una gráfica</h2>
+<p>Para \(a_n=(-1)^n\cdot\dfrac1n\), calcula \(a_1,\dots,a_6\) y explica qué ocurre con la gráfica: ¿es creciente, decreciente u oscilante? ¿Hacia dónde se acerca?</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\[ a_1=-1,\quad a_2=\tfrac12,\quad a_3=-\tfrac13,\quad a_4=\tfrac14,\quad a_5=-\tfrac15,\quad a_6=\tfrac16 \]</p>
+<p>Los puntos van alternando por encima y por debajo del eje horizontal (signo \(-,+,-,+,\dots\)), así que la sucesión <strong>no es monótona</strong>. Pero la distancia al eje \(\tfrac1n\) se hace cada vez menor: los puntos se acercan a \(0\) y \(\lim a_n=0\). ✓</p>
+</details></div>
+<p><br /></p>
+<h3>B. Calcular términos</h3>
+<div class="exe-fx exe-accordion">
+<h2>B1. Término general</h2>
+<p>Dada \(a_n=\dfrac{2n-1}{n^2+1}\), calcula \(a_1\), \(a_2\), \(a_3\) y \(a_{10}\).</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\[ a_1=\frac{1}{2},\qquad a_2=\frac{3}{5},\qquad a_3=\frac{5}{10}=\frac12,\qquad a_{10}=\frac{19}{101} \]</p>
+<p><em>Observación:</em> \(a_1=a_3\); una sucesión puede repetir valores.</p>
+</details>
+<h2>B2. Expresión recurrente</h2>
+<p>Una sucesión cumple \(a_1=2\) y \(a_n=3a_{n-1}-1\) para \(n\ge2\). Calcula los cinco primeros términos.</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\[ a_1=2,\quad a_2=3\cdot2-1=5,\quad a_3=3\cdot5-1=14,\quad a_4=3\cdot14-1=41,\quad a_5=3\cdot41-1=122 \]</p>
+</details>
+<h2>B3. De la recurrencia al término general</h2>
+<p>Sea \(a_1=4\) y \(a_n=a_{n-1}+3\). Escribe los primeros términos, halla una fórmula para \(a_n\) y calcula \(a_{20}\).</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>Términos: \(4,\,7,\,10,\,13,\dots\) Cada término suma \(3\) al anterior: progresión aritmética con \(a_1=4\) y \(d=3\).</p>
+<p>\[ a_n=4+(n-1)\cdot3=3n+1\qquad\Rightarrow\qquad a_{20}=3\cdot20+1=61 \]</p>
+<p><em>Comprobación:</em> \(3\cdot1+1=4\), \(3\cdot2+1=7\), \(3\cdot3+1=10\). ✓</p>
+</details>
+<h2>B4. ¿Es término de la sucesión?</h2>
+<p>Sea \(a_n=n^2-5n+4\). Averigua si \(-2\), \(10\) y \(-3\) son términos de la sucesión y, en caso afirmativo, qué lugar ocupan.</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p><strong>\(-2\):</strong> \(n^2-5n+4=-2\Rightarrow n^2-5n+6=0\Rightarrow n=2\) o \(n=3\). Sí: es \(a_2\) y también \(a_3\).</p>
+<p><strong>\(10\):</strong> \(n^2-5n-6=0\Rightarrow n=6\) o \(n=-1\). Solo vale \(n=6\) (natural): \(a_6=36-30+4=10\). ✓</p>
+<p><strong>\(-3\):</strong> \(n^2-5n+7=0\), con discriminante \(25-28=-3&lt;0\). No tiene solución real: <strong>no es término</strong>.</p>
+</details></div>
+<p><br /></p>
+<h3>C. Límites</h3>
+<div class="exe-fx exe-accordion">
+<h2>C1. Cociente de polinomios</h2>
+<p>Calcula: a) \(\displaystyle\lim_{n\to\infty}\frac{3n^2-2n+1}{5n^2+4}\) b) \(\displaystyle\lim_{n\to\infty}\frac{4n+1}{n^2-3}\) c) \(\displaystyle\lim_{n\to\infty}\frac{n^3-2n}{2n^2+1}\)</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p><strong>a)</strong> Mismo grado (2): el límite es el cociente de los coeficientes principales, \(\dfrac35\).</p>
+<p><strong>b)</strong> Grado del numerador (1) menor que el del denominador (2): el límite es \(0\).</p>
+<p><strong>c)</strong> Grado del numerador (3) mayor que el del denominador (2), y coeficientes positivos: el límite es \(+\infty\).</p>
+</details>
+<h2>C2. Cociente con raíces</h2>
+<p>Calcula \(\displaystyle\lim_{n\to\infty}\frac{\sqrt{4n^2+1}}{n+3}\).</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>Se divide numerador y denominador por \(n\) (dentro de la raíz, por \(n^2\)):</p>
+<p>\[ \lim\frac{\sqrt{4+\frac1{n^2}}}{1+\frac3n}=\frac{\sqrt4}{1}=2 \]</p>
+</details>
+<h2>C3. Diferencia de raíces</h2>
+<p>Calcula: a) \(\displaystyle\lim_{n\to\infty}\left(\sqrt{n+1}-\sqrt n\right)\) b) \(\displaystyle\lim_{n\to\infty}\left(\sqrt{n^2+3n}-n\right)\)</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>Ambos son de la forma \(\infty-\infty\): se multiplica y divide por el conjugado.</p>
+<p><strong>a)</strong></p>
+<p>\[ \sqrt{n+1}-\sqrt n=\frac{(n+1)-n}{\sqrt{n+1}+\sqrt n}=\frac{1}{\sqrt{n+1}+\sqrt n}\ \longrightarrow\ 0 \]</p>
+<p><strong>b)</strong></p>
+<p>\[ \sqrt{n^2+3n}-n=\frac{3n}{\sqrt{n^2+3n}+n}=\frac{3}{\sqrt{1+\frac3n}+1}\ \longrightarrow\ \frac{3}{2} \]</p>
+</details>
+<h2>C4. Sucesiones geométricas</h2>
+<p>Calcula, si existe: a) \(\displaystyle\lim\left(\tfrac23\right)^n\) b) \(\displaystyle\lim 2^n\) c) \(\displaystyle\lim(-1)^n\)</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p><strong>a)</strong> \(|r|=\tfrac23&lt;1\): el límite es \(0\).</p>
+<p><strong>b)</strong> \(r=2&gt;1\): el límite es \(+\infty\).</p>
+<p><strong>c)</strong> Los términos alternan \(-1,1,-1,1,\dots\): <strong>no existe</strong> el límite (sucesión oscilante).</p>
+</details>
+<h2>C5. Interpretar el límite</h2>
+<p>Sea \(a_n=\dfrac{2n+1}{n+3}\). Calcula su límite \(L\) y halla a partir de qué término la distancia entre \(a_n\) y \(L\) es menor que \(0{,}01\).</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>Mismo grado: \(L=\dfrac21=2\).</p>
+<p>\[ |a_n-2|=\left|\frac{2n+1-2(n+3)}{n+3}\right|=\frac{5}{n+3} \]</p>
+<p>\[ \frac{5}{n+3}&lt;0{,}01\ \Rightarrow\ n+3&gt;500\ \Rightarrow\ n&gt;497 \]</p>
+<p>Desde \(n=498\) todos los términos distan de \(2\) menos de \(0{,}01\).</p>
+<p><em>Interpretación:</em> los términos se acercan a \(2\) tanto como queramos si \(n\) es suficientemente grande. ✓</p>
+</details></div>
+<p><br /></p>
+<h3>D. Monotonía</h3>
+<div class="exe-fx exe-accordion">
+<h2>D1. Sucesión lineal</h2>
+<p>Demuestra que \(a_n=3n-2\) es creciente.</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\(a_{n-1}=3(n-1)-2=3n-5\). Entonces</p>
+<p>\[ a_n-a_{n-1}=(3n-2)-(3n-5)=3&gt;0 \]</p>
+<p>La diferencia es positiva para todo \(n\ge2\): la sucesión es <strong>estrictamente creciente</strong>.</p>
+</details>
+<h2>D2. Sucesión racional creciente</h2>
+<p>Demuestra que \(a_n=\dfrac{n}{n+1}\) es creciente y calcula su límite. ¿Qué relación hay entre ambos resultados?</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\(a_{n-1}=\dfrac{n-1}{n}\). Entonces</p>
+<p>\[ a_n-a_{n-1}=\frac{n}{n+1}-\frac{n-1}{n}=\frac{n^2-(n^2-1)}{n(n+1)}=\frac{1}{n(n+1)}&gt;0 \]</p>
+<p>Es <strong>estrictamente creciente</strong>. Su límite es \(\lim\dfrac{n}{n+1}=1\).</p>
+<p><em>Relación:</em> \(a_n=1-\dfrac1{n+1}&lt;1\) para todo \(n\), así que la sucesión crece sin pasar de \(1\) y se acerca a él: es creciente y está acotada superiormente por \(1\), que además es su límite. ✓</p>
+</details>
+<h2>D3. Sucesión decreciente</h2>
+<p>Demuestra que \(a_n=\dfrac5n\) es decreciente.</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\(a_{n-1}=\dfrac5{n-1}\) (para \(n\ge2\)). Entonces</p>
+<p>\[ a_n-a_{n-1}=\frac5n-\frac5{n-1}=\frac{5(n-1)-5n}{n(n-1)}=\frac{-5}{n(n-1)}&lt;0 \]</p>
+<p>La diferencia es negativa para todo \(n\ge2\): la sucesión es <strong>estrictamente decreciente</strong>.</p>
+</details>
+<h2>D4. Sucesión que no es monótona desde el principio</h2>
+<p>Estudia la monotonía de \(a_n=n^2-6n\). Calcula los primeros términos para comprobarlo.</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p>\(a_{n-1}=(n-1)^2-6(n-1)=n^2-8n+7\). Entonces</p>
+<p>\[ a_n-a_{n-1}=(n^2-6n)-(n^2-8n+7)=2n-7 \]</p>
+<ul>
+<li>Si \(n\le3\): \(2n-7&lt;0\), la sucesión decrece.</li>
+<li>Si \(n\ge4\): \(2n-7&gt;0\), la sucesión crece.</li>
+</ul>
+<p>La diferencia cambia de signo: <strong>no es monótona</strong>, pero es creciente a partir de \(a_3\).</p>
+<p><em>Comprobación:</em> \(a_1=-5,\ a_2=-8,\ a_3=-9,\ a_4=-8,\ a_5=-5\). Baja hasta \(a_3\) y luego sube. ✓</p>
+</details>
+<h2>D5. Clasifica con criterio</h2>
+<p>Clasifica cada sucesión como creciente, decreciente o no monótona, justificando con \(a_n-a_{n-1}\) o con los primeros términos: a) \(a_n=n^2\) b) \(a_n=\dfrac{1}{2^n}\) c) \(a_n=(-1)^n\).</p>
+<details>
+<summary><strong>Ver solución</strong></summary>
+<p><strong>a)</strong> \(a_n-a_{n-1}=n^2-(n-1)^2=2n-1&gt;0\) para \(n\ge2\): <strong>creciente</strong>.</p>
+<p><strong>b)</strong> \(a_n-a_{n-1}=\dfrac1{2^n}-\dfrac1{2^{n-1}}=\dfrac{1-2}{2^n}=-\dfrac1{2^n}&lt;0\): <strong>decreciente</strong>.</p>
+<p><strong>c)</strong> Los términos son \(-1,1,-1,1,\dots\): la diferencia vale \(2\) y \(-2\) alternadamente. <strong>No es monótona</strong>.</p>
+</details></div>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797198138255-0nb8dg28s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>A. Representación gráfica</h3>\n<div class=\"exe-fx exe-accordion\">\n<h2>A1. De la fórmula a la gráfica</h2>\n<p>Calcula los seis primeros términos de \\(a_n=\\dfrac6n\\), escribe los puntos \\((n,a_n)\\) y describe cómo es la gráfica.</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\[ a_1=6,\\quad a_2=3,\\quad a_3=2,\\quad a_4=\\tfrac32,\\quad a_5=\\tfrac65,\\quad a_6=1 \\]</p>\n<p>Puntos: \\((1,6),\\ (2,3),\\ (3,2),\\ (4,1{,}5),\\ (5,1{,}2),\\ (6,1)\\), sin unirlos.</p>\n<p><em>Descripción:</em> los puntos bajan cada vez más despacio y se acercan al eje horizontal sin llegar a tocarlo: la sucesión es decreciente y parece tender a \\(0\\). ✓</p>\n</details>\n<h2>A2. De la gráfica a la fórmula</h2>\n<p>Una sucesión tiene por gráfica los puntos \\((1,3),\\ (2,5),\\ (3,7),\\ (4,9)\\). Halla su término general y calcula \\(a_{50}\\).</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>Los términos son \\(3,5,7,9\\): cada uno es el anterior más \\(2\\). Es una progresión aritmética con \\(a_1=3\\) y diferencia \\(d=2\\):</p>\n<p>\\[ a_n=3+(n-1)\\cdot2=2n+1 \\]</p>\n<p>\\[ a_{50}=2\\cdot50+1=101 \\]</p>\n<p><em>Comprobación:</em> \\(a_1=3\\), \\(a_2=5\\), \\(a_3=7\\), \\(a_4=9\\). ✓</p>\n</details>\n<h2>A3. Interpretar una gráfica</h2>\n<p>Para \\(a_n=(-1)^n\\cdot\\dfrac1n\\), calcula \\(a_1,\\dots,a_6\\) y explica qué ocurre con la gráfica: ¿es creciente, decreciente u oscilante? ¿Hacia dónde se acerca?</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\[ a_1=-1,\\quad a_2=\\tfrac12,\\quad a_3=-\\tfrac13,\\quad a_4=\\tfrac14,\\quad a_5=-\\tfrac15,\\quad a_6=\\tfrac16 \\]</p>\n<p>Los puntos van alternando por encima y por debajo del eje horizontal (signo \\(-,+,-,+,\\dots\\)), así que la sucesión <strong>no es monótona</strong>. Pero la distancia al eje \\(\\tfrac1n\\) se hace cada vez menor: los puntos se acercan a \\(0\\) y \\(\\lim a_n=0\\). ✓</p>\n</details></div>\n<p><br /></p>\n<h3>B. Calcular términos</h3>\n<div class=\"exe-fx exe-accordion\">\n<h2>B1. Término general</h2>\n<p>Dada \\(a_n=\\dfrac{2n-1}{n^2+1}\\), calcula \\(a_1\\), \\(a_2\\), \\(a_3\\) y \\(a_{10}\\).</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\[ a_1=\\frac{1}{2},\\qquad a_2=\\frac{3}{5},\\qquad a_3=\\frac{5}{10}=\\frac12,\\qquad a_{10}=\\frac{19}{101} \\]</p>\n<p><em>Observación:</em> \\(a_1=a_3\\); una sucesión puede repetir valores.</p>\n</details>\n<h2>B2. Expresión recurrente</h2>\n<p>Una sucesión cumple \\(a_1=2\\) y \\(a_n=3a_{n-1}-1\\) para \\(n\\ge2\\). Calcula los cinco primeros términos.</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\[ a_1=2,\\quad a_2=3\\cdot2-1=5,\\quad a_3=3\\cdot5-1=14,\\quad a_4=3\\cdot14-1=41,\\quad a_5=3\\cdot41-1=122 \\]</p>\n</details>\n<h2>B3. De la recurrencia al término general</h2>\n<p>Sea \\(a_1=4\\) y \\(a_n=a_{n-1}+3\\). Escribe los primeros términos, halla una fórmula para \\(a_n\\) y calcula \\(a_{20}\\).</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>Términos: \\(4,\\,7,\\,10,\\,13,\\dots\\) Cada término suma \\(3\\) al anterior: progresión aritmética con \\(a_1=4\\) y \\(d=3\\).</p>\n<p>\\[ a_n=4+(n-1)\\cdot3=3n+1\\qquad\\Rightarrow\\qquad a_{20}=3\\cdot20+1=61 \\]</p>\n<p><em>Comprobación:</em> \\(3\\cdot1+1=4\\), \\(3\\cdot2+1=7\\), \\(3\\cdot3+1=10\\). ✓</p>\n</details>\n<h2>B4. ¿Es término de la sucesión?</h2>\n<p>Sea \\(a_n=n^2-5n+4\\). Averigua si \\(-2\\), \\(10\\) y \\(-3\\) son términos de la sucesión y, en caso afirmativo, qué lugar ocupan.</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p><strong>\\(-2\\):</strong> \\(n^2-5n+4=-2\\Rightarrow n^2-5n+6=0\\Rightarrow n=2\\) o \\(n=3\\). Sí: es \\(a_2\\) y también \\(a_3\\).</p>\n<p><strong>\\(10\\):</strong> \\(n^2-5n-6=0\\Rightarrow n=6\\) o \\(n=-1\\). Solo vale \\(n=6\\) (natural): \\(a_6=36-30+4=10\\). ✓</p>\n<p><strong>\\(-3\\):</strong> \\(n^2-5n+7=0\\), con discriminante \\(25-28=-3&lt;0\\). No tiene solución real: <strong>no es término</strong>.</p>\n</details></div>\n<p><br /></p>\n<h3>C. Límites</h3>\n<div class=\"exe-fx exe-accordion\">\n<h2>C1. Cociente de polinomios</h2>\n<p>Calcula: a) \\(\\displaystyle\\lim_{n\\to\\infty}\\frac{3n^2-2n+1}{5n^2+4}\\) b) \\(\\displaystyle\\lim_{n\\to\\infty}\\frac{4n+1}{n^2-3}\\) c) \\(\\displaystyle\\lim_{n\\to\\infty}\\frac{n^3-2n}{2n^2+1}\\)</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p><strong>a)</strong> Mismo grado (2): el límite es el cociente de los coeficientes principales, \\(\\dfrac35\\).</p>\n<p><strong>b)</strong> Grado del numerador (1) menor que el del denominador (2): el límite es \\(0\\).</p>\n<p><strong>c)</strong> Grado del numerador (3) mayor que el del denominador (2), y coeficientes positivos: el límite es \\(+\\infty\\).</p>\n</details>\n<h2>C2. Cociente con raíces</h2>\n<p>Calcula \\(\\displaystyle\\lim_{n\\to\\infty}\\frac{\\sqrt{4n^2+1}}{n+3}\\).</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>Se divide numerador y denominador por \\(n\\) (dentro de la raíz, por \\(n^2\\)):</p>\n<p>\\[ \\lim\\frac{\\sqrt{4+\\frac1{n^2}}}{1+\\frac3n}=\\frac{\\sqrt4}{1}=2 \\]</p>\n</details>\n<h2>C3. Diferencia de raíces</h2>\n<p>Calcula: a) \\(\\displaystyle\\lim_{n\\to\\infty}\\left(\\sqrt{n+1}-\\sqrt n\\right)\\) b) \\(\\displaystyle\\lim_{n\\to\\infty}\\left(\\sqrt{n^2+3n}-n\\right)\\)</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>Ambos son de la forma \\(\\infty-\\infty\\): se multiplica y divide por el conjugado.</p>\n<p><strong>a)</strong></p>\n<p>\\[ \\sqrt{n+1}-\\sqrt n=\\frac{(n+1)-n}{\\sqrt{n+1}+\\sqrt n}=\\frac{1}{\\sqrt{n+1}+\\sqrt n}\\ \\longrightarrow\\ 0 \\]</p>\n<p><strong>b)</strong></p>\n<p>\\[ \\sqrt{n^2+3n}-n=\\frac{3n}{\\sqrt{n^2+3n}+n}=\\frac{3}{\\sqrt{1+\\frac3n}+1}\\ \\longrightarrow\\ \\frac{3}{2} \\]</p>\n</details>\n<h2>C4. Sucesiones geométricas</h2>\n<p>Calcula, si existe: a) \\(\\displaystyle\\lim\\left(\\tfrac23\\right)^n\\) b) \\(\\displaystyle\\lim 2^n\\) c) \\(\\displaystyle\\lim(-1)^n\\)</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p><strong>a)</strong> \\(|r|=\\tfrac23&lt;1\\): el límite es \\(0\\).</p>\n<p><strong>b)</strong> \\(r=2&gt;1\\): el límite es \\(+\\infty\\).</p>\n<p><strong>c)</strong> Los términos alternan \\(-1,1,-1,1,\\dots\\): <strong>no existe</strong> el límite (sucesión oscilante).</p>\n</details>\n<h2>C5. Interpretar el límite</h2>\n<p>Sea \\(a_n=\\dfrac{2n+1}{n+3}\\). Calcula su límite \\(L\\) y halla a partir de qué término la distancia entre \\(a_n\\) y \\(L\\) es menor que \\(0{,}01\\).</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>Mismo grado: \\(L=\\dfrac21=2\\).</p>\n<p>\\[ |a_n-2|=\\left|\\frac{2n+1-2(n+3)}{n+3}\\right|=\\frac{5}{n+3} \\]</p>\n<p>\\[ \\frac{5}{n+3}&lt;0{,}01\\ \\Rightarrow\\ n+3&gt;500\\ \\Rightarrow\\ n&gt;497 \\]</p>\n<p>Desde \\(n=498\\) todos los términos distan de \\(2\\) menos de \\(0{,}01\\).</p>\n<p><em>Interpretación:</em> los términos se acercan a \\(2\\) tanto como queramos si \\(n\\) es suficientemente grande. ✓</p>\n</details></div>\n<p><br /></p>\n<h3>D. Monotonía</h3>\n<div class=\"exe-fx exe-accordion\">\n<h2>D1. Sucesión lineal</h2>\n<p>Demuestra que \\(a_n=3n-2\\) es creciente.</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\(a_{n-1}=3(n-1)-2=3n-5\\). Entonces</p>\n<p>\\[ a_n-a_{n-1}=(3n-2)-(3n-5)=3&gt;0 \\]</p>\n<p>La diferencia es positiva para todo \\(n\\ge2\\): la sucesión es <strong>estrictamente creciente</strong>.</p>\n</details>\n<h2>D2. Sucesión racional creciente</h2>\n<p>Demuestra que \\(a_n=\\dfrac{n}{n+1}\\) es creciente y calcula su límite. ¿Qué relación hay entre ambos resultados?</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\(a_{n-1}=\\dfrac{n-1}{n}\\). Entonces</p>\n<p>\\[ a_n-a_{n-1}=\\frac{n}{n+1}-\\frac{n-1}{n}=\\frac{n^2-(n^2-1)}{n(n+1)}=\\frac{1}{n(n+1)}&gt;0 \\]</p>\n<p>Es <strong>estrictamente creciente</strong>. Su límite es \\(\\lim\\dfrac{n}{n+1}=1\\).</p>\n<p><em>Relación:</em> \\(a_n=1-\\dfrac1{n+1}&lt;1\\) para todo \\(n\\), así que la sucesión crece sin pasar de \\(1\\) y se acerca a él: es creciente y está acotada superiormente por \\(1\\), que además es su límite. ✓</p>\n</details>\n<h2>D3. Sucesión decreciente</h2>\n<p>Demuestra que \\(a_n=\\dfrac5n\\) es decreciente.</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\(a_{n-1}=\\dfrac5{n-1}\\) (para \\(n\\ge2\\)). Entonces</p>\n<p>\\[ a_n-a_{n-1}=\\frac5n-\\frac5{n-1}=\\frac{5(n-1)-5n}{n(n-1)}=\\frac{-5}{n(n-1)}&lt;0 \\]</p>\n<p>La diferencia es negativa para todo \\(n\\ge2\\): la sucesión es <strong>estrictamente decreciente</strong>.</p>\n</details>\n<h2>D4. Sucesión que no es monótona desde el principio</h2>\n<p>Estudia la monotonía de \\(a_n=n^2-6n\\). Calcula los primeros términos para comprobarlo.</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p>\\(a_{n-1}=(n-1)^2-6(n-1)=n^2-8n+7\\). Entonces</p>\n<p>\\[ a_n-a_{n-1}=(n^2-6n)-(n^2-8n+7)=2n-7 \\]</p>\n<ul>\n<li>Si \\(n\\le3\\): \\(2n-7&lt;0\\), la sucesión decrece.</li>\n<li>Si \\(n\\ge4\\): \\(2n-7&gt;0\\), la sucesión crece.</li>\n</ul>\n<p>La diferencia cambia de signo: <strong>no es monótona</strong>, pero es creciente a partir de \\(a_3\\).</p>\n<p><em>Comprobación:</em> \\(a_1=-5,\\ a_2=-8,\\ a_3=-9,\\ a_4=-8,\\ a_5=-5\\). Baja hasta \\(a_3\\) y luego sube. ✓</p>\n</details>\n<h2>D5. Clasifica con criterio</h2>\n<p>Clasifica cada sucesión como creciente, decreciente o no monótona, justificando con \\(a_n-a_{n-1}\\) o con los primeros términos: a) \\(a_n=n^2\\) b) \\(a_n=\\dfrac{1}{2^n}\\) c) \\(a_n=(-1)^n\\).</p>\n<details>\n<summary><strong>Ver solución</strong></summary>\n<p><strong>a)</strong> \\(a_n-a_{n-1}=n^2-(n-1)^2=2n-1&gt;0\\) para \\(n\\ge2\\): <strong>creciente</strong>.</p>\n<p><strong>b)</strong> \\(a_n-a_{n-1}=\\dfrac1{2^n}-\\dfrac1{2^{n-1}}=\\dfrac{1-2}{2^n}=-\\dfrac1{2^n}&lt;0\\): <strong>decreciente</strong>.</p>\n<p><strong>c)</strong> Los términos son \\(-1,1,-1,1,\\dots\\): la diferencia vale \\(2\\) y \\(-2\\) alternadamente. <strong>No es monótona</strong>.</p>\n</details></div>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
           </odeComponentsProperties>
         </odeComponent>
       </odeComponents>
